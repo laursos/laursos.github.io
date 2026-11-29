@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-11-29T07:28:57Z",
+  "actualizado": "2026-11-29T20:32:01Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-11-29T07:28:57Z",
+      "fecha": "2026-11-29T20:32:01Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -42,7 +42,7 @@
       "url": "https://agroautentico.com/2026/11/el-dano-por-parvispinus-deja-al-campo-en-carne-viva/",
       "imagen": "https://agroautentico.com/wp-content/uploads/2026/11/Jose-Luis-Martin-apodado-‘Nechite-agricultor-afectado-por-Parvispinus-525x315.webp",
       "categorias": [
-        "Hortalizas"
+        "General"
       ],
       "local": false
     },
