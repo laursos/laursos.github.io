@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-11-29T20:32:01Z",
+  "actualizado": "2026-11-30T08:24:56Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-11-29T20:32:01Z",
+      "fecha": "2026-11-30T08:24:56Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -15,6 +15,175 @@
         "PAC y ayudas"
       ],
       "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "3c6774c7f70b9222",
+      "titulo": "La plaga descontrolada de un insecto pone en jaque al pimiento de invernadero de Almería",
+      "extracto": "El thrips parvispinus continúa acechando al cultivo de pimiento almeriense Efeagro. / Angélica Quintana. El thrips parvispinus, un pequeño…",
+      "fecha": "2026-11-30T08:20:27Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/la-plaga-descontrolada-de-un-insecto-pone-en-jaque-al-pimiento-de-invernadero-de-almeria/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/07/pimiento2-1024x576-1.jpg",
+      "categorias": [
+        "Hortalizas",
+        "Fitosanitarios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "fadfe675d11e73ee",
+      "titulo": "AgroFresh en Interpoma: un socio estratégico para la industria de la manzana",
+      "extracto": "La compañía presenta Apple Complete, una propuesta integral que combina ciencia, innovación, verificación de la aplicación, asesoramiento…",
+      "fecha": "2026-11-30T07:47:19Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/agrofresh-en-interpoma-un-socio-estrategico-para-la-industria-de-la-manzana/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/11/Stand-AgroFresh-scaled.jpg",
+      "categorias": [
+        "Gestión de la explotación"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "e2aa5dbe081a54c7",
+      "titulo": "Intercitrus y el IVIA: un contrato para impulsar el futuro de la citricultura española",
+      "extracto": "Ambas entidades pretenden obtener y evaluar material vegetal y mejorar la respuesta frente al HLB, el cambio climático y las plagas…",
+      "fecha": "2026-11-30T07:07:03Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/intercitrus-y-el-ivia-un-contrato-para-impulsar-el-futuro-de-la-citricultura-espanola/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-16.36.27.jpeg",
+      "categorias": [
+        "Cítricos",
+        "Fitosanitarios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "c5ab319388ff6c39",
+      "titulo": "Buscamos nuevos socios estratégicos para crecer juntos en España y Europa",
+      "extracto": "Una categoría en auge La sección de frutas y hortalizas es el origen mismo de nuestro modelo comercial. Nuestra primera tienda fue…",
+      "fecha": "2026-11-30T07:01:27Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/buscamos-nuevos-socios-estrategicos-para-crecer-juntos-en-espana-y-europa/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/Lidl_origenes-fruteria.webp",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "84fa72525ee897f2",
+      "titulo": "AgroFresh en Interpoma, un socio estratégico para el sector de la manzana",
+      "extracto": "Detrás de cada manzana hay meses de trabajo, conocimiento e inversión. Su valor comercial va mucho más allá del coste de un tratamiento y…",
+      "fecha": "2026-11-30T07:00:43Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/agrofresh-en-interpoma-un-socio-estrategico-para-el-sector-de-la-manzana/",
+      "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png",
+      "categorias": [
+        "Modernización e inversiones",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "27592968bda9049f",
+      "titulo": "“En los últimos años hemos transformado nuestros procesos y la forma de trabajar la patata”",
+      "extracto": "Un producto fundamental La patata es un producto esencial en el surtido de fruta y verdura de Mercadona y representa ya una cuarta parte…",
+      "fecha": "2026-11-30T06:59:27Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/en-los-ultimos-anos-hemos-transformado-nuestros-procesos-y-la-forma-de-trabajar-la-patata/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/Mercadona-patata.webp",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "44fcbbeb1de807e2",
+      "titulo": "Intercitrus y el IVIA unen fuerzas para impulsar el futuro de la citricultura española",
+      "extracto": "Intercitrus, Interprofesional Citrícola Española, y el Instituto Valenciano de Investigaciones Agrarias (IVIA) han firmado un contrato…",
+      "fecha": "2026-11-30T06:59:14Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/intercitrus-y-el-ivia-unen-fuerzas-para-impulsar-el-futuro-de-la-citricultura-espanola/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/IVIA.webp",
+      "categorias": [
+        "Cítricos",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "4d6da55f12673453",
+      "titulo": "Freshuelva selecciona a 910 trabajadores en Marruecos y Sudamérica para la campaña de frutos rojos",
+      "extracto": "La Asociación ha completado también la selección de 132 personas en Paraguay y Ecuador y prepara nuevos procesos en Egipto y Mauritania…",
+      "fecha": "2026-11-30T06:55:59Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/freshuelva-selecciona-a-910-trabajadores-en-marruecos-y-sudamerica-para-la-campana-de-frutos-rojos/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/Seleccion_Marruecos_Freshuelva.webp",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "01bdcdb2fdb81f53",
+      "titulo": "El Grupo AN factura un 13,62 % más",
+      "extracto": "El Grupo AN creció en facturación, cooperativas socias, empleo y recursos propios en el ejercicio comprendido entre el 1 de julio de 2025 y…",
+      "fecha": "2026-11-30T06:54:38Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/el-grupo-an-factura-un-1362-mas/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/GRUPO-AN-1.webp",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "0865a97eae6f3c68",
+      "titulo": "Xtrema Fruit analizará en Don Benito los retos de la fruticultura",
+      "extracto": "Don Benito (Badajoz) acogerá el próximo 16 de diciembre la quinta edición del Foro Ibérico de Fruta de Hueso, Xtrema Fruit, un encuentro…",
+      "fecha": "2026-11-30T06:53:32Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/xtrema-fruit-analizara-en-don-benito-los-retos-de-la-fruticultura/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/Xtremafruit.webp",
+      "categorias": [
+        "Frutales",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "e0e74f11eaa0cfa5",
+      "titulo": "Deportes | Nueve puntos que marcarán el futuro de Martín Anselmi y el mercado de invierno del Elche CF",
+      "extracto": "Deportes: Nueve puntos que marcarán el futuro de Martín Anselmi y el mercado de invierno del Elche CF",
+      "fecha": "2026-11-29T23:00:06Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/deportesalicante/nueve-puntos-que-marcaran-el-futuro-de-martin-anselmi-y-el-mercado-de-invierno-del-elche-cf",
+      "imagen": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-1929468.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": true,
       "imagen_buscada": true
     },
     {
@@ -246,8 +415,7 @@
       "url": "https://revistamercados.com/la-planificacion-es-clave-para-asegurar-continuidad-con-calidad-y-frescura/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/Xavi-Navarro-Plusfresc.webp",
       "categorias": [
-        "Riego y agua",
-        "Mercados y precios"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
@@ -262,7 +430,7 @@
       "url": "https://revistamercados.com/la-dop-cereza-del-jerte-reclama-herramientas-para-mejorar-la-rentabilidad-del-cultivo/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/Jornadas-Tecnicas-Cereza-del-Jerte.webp",
       "categorias": [
-        "Mercados y precios"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
@@ -277,8 +445,7 @@
       "url": "https://revistamercados.com/bollo-lanza-una-campana-que-pone-en-valor-el-origen-y-el-sabor/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/IMG_8018-scaled.webp",
       "categorias": [
-        "Cítricos",
-        "Mercados y precios"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
@@ -293,8 +460,7 @@
       "url": "https://revistamercados.com/espana-lidera-la-produccion-europea-de-granada/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/Corona-de-queso-con-granada-y-miel.webp",
       "categorias": [
-        "Frutales",
-        "Mercados y precios"
+        "Frutales"
       ],
       "local": false,
       "imagen_buscada": true
@@ -309,7 +475,7 @@
       "url": "https://revistamercados.com/bejo-reune-al-sector-de-la-cebolla-en-su-segundo-simposio/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/cebolla_11zon.webp",
       "categorias": [
-        "Mercados y precios"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
@@ -324,8 +490,7 @@
       "url": "https://revistamercados.com/irritec-integra-analisis-de-datos-y-control-remoto-para-optimizar-el-riego-y-la-fertirrigacion/",
       "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png",
       "categorias": [
-        "Riego y agua",
-        "Mercados y precios"
+        "Riego y agua"
       ],
       "local": false
     },
@@ -339,8 +504,7 @@
       "url": "https://revistamercados.com/3-600-piezas-de-brocoli-y-alcachofa-en-la-gran-via-de-madrid/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/madrid_11zon.webp",
       "categorias": [
-        "Hortalizas",
-        "Mercados y precios"
+        "Hortalizas"
       ],
       "local": false,
       "imagen_buscada": true
@@ -1199,8 +1363,7 @@
       "url": "https://agroautentico.com/2026/11/jornada-de-tomate-de-gautier/",
       "imagen": "https://agroautentico.com/wp-content/uploads/2026/11/Gautier-tomate-315x315.webp",
       "categorias": [
-        "Hortalizas",
-        "Fitosanitarios"
+        "Hortalizas"
       ],
       "local": false
     },
