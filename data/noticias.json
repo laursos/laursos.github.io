@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-11-30T08:24:56Z",
+  "actualizado": "2026-12-01T02:05:35Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-11-30T08:24:56Z",
+      "fecha": "2026-12-01T02:05:35Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -13,6 +13,171 @@
       "categorias": [
         "Fertilización",
         "PAC y ayudas"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "fbae2a8789b6e7ae",
+      "titulo": "El ministerio aprueba un plan de actuación contra el virus de la clorosis nervial amarilla de los cítricos",
+      "extracto": "El Comité Fitosanitario Nacional, órgano de coordinación entre la Administración General del Estado y las comunidades autónomas en materia…",
+      "fecha": "2026-11-30T14:35:29Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/el-ministerio-aprueba-un-plan-de-actuacion-contra-el-virus-de-la-clorosis-nervial-amarilla-de-los-citricos",
+      "imagen": "https://phytoma.com/wp-content/uploads/2026/04/CYVCV-LNR.jpg",
+      "categorias": [
+        "Cítricos",
+        "Fitosanitarios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "796d3b16ca02c242",
+      "titulo": "La Fundación Miguel García organiza un curso gratuito sobre sanidad vegetal y manejo de cultivos hortícolas",
+      "extracto": "La formación tendrá lugar el próximo 15 de diciembre en Eurocastell Caña, con el patrocinio de Caja Rural de Granada y la participación de…",
+      "fecha": "2026-11-30T13:42:28Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/la-fundacion-miguel-garcia-organiza-un-curso-gratuito-sobre-sanidad-vegetal-y-manejo-de-cultivos-horticolas/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/11/La-Cana.jpg",
+      "categorias": [
+        "Hortalizas",
+        "Frutales",
+        "Fitosanitarios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "ca42e5e33e4d0072",
+      "titulo": "Día 2 de diciembre. Jornada ‘Agricultura Regenerativa con datos reales’",
+      "extracto": "La Estación Experimental Las Palmerillas, acoge una jornada de agricultura regenerativa presentando los resultados del proyecto Epigen…",
+      "fecha": "2026-11-30T12:33:07Z",
+      "fuente": "Agroauténtico",
+      "origen": "Agroauténtico",
+      "url": "https://agroautentico.com/2026/11/agricultura-regenerativa-con-datos-reales/",
+      "imagen": "https://agroautentico.com/wp-content/uploads/2026/11/Jornada-Agricultura-Regenerativa-288x315.webp",
+      "categorias": [
+        "Frutales"
+      ],
+      "local": false
+    },
+    {
+      "id": "c7f469c6dd8d6cca",
+      "titulo": "Testimonios de cuatro agricultores frente al T. parvispinus",
+      "extracto": "Bajo el título ‘Trips parvispinus: situación actual y experiencias de control’ se celebraba esta semana pasada en la Estación Experimental…",
+      "fecha": "2026-11-30T12:19:59Z",
+      "fuente": "Agroauténtico",
+      "origen": "Agroauténtico",
+      "url": "https://agroautentico.com/2026/11/testimonios-de-cuatro-agricultores-frente-al-t-parvispinus/",
+      "imagen": "https://agroautentico.com/wp-content/uploads/2026/11/Testimonios-y-experiencias-de-cuatro-agricultores-en-la-lucha-frente-al-T.-parvispinus-en-Almeria-525x315.webp",
+      "categorias": [
+        "Fitosanitarios"
+      ],
+      "local": false
+    },
+    {
+      "id": "8a79ae88a86559b7",
+      "titulo": "Alicante | FGV pone a prueba sus oficinas del Tram en La Marina con un simulacro de incendio",
+      "extracto": "Alicante: FGV pone a prueba sus oficinas del Tram en La Marina con un simulacro de incendio",
+      "fecha": "2026-11-30T12:11:35Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/alicante/fgv-pone-a-prueba-sus-oficinas-del-tram-en-la-marina-con-un-simulacro-de-incendio",
+      "imagen": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-1978671.jpg",
+      "categorias": [
+        "Daños y siniestros"
+      ],
+      "local": true,
+      "imagen_buscada": true
+    },
+    {
+      "id": "aa05ee8c227a1f5c",
+      "titulo": "El Niño podría reducir hasta un 45% la producción peruana de aguacate Hass en 2027",
+      "extracto": "La Asociación de Productores y Exportadores de Palta Hass del Perú (ProHass) advierte de que las altas temperaturas registradas durante…",
+      "fecha": "2026-11-30T11:50:55Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/el-nino-podria-reducir-hasta-un-45-la-produccion-peruana-de-aguacate-hass-en-2027/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2025/05/Aguacate-Mexico-01.jpeg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "910e2c31e9eefa6e",
+      "titulo": "El campo murciano opta por autorregular su producción de lechugas y destruye hasta un 30% del cultivo para frenar la caída de precios",
+      "extracto": "La Asociación de Organizaciones de Productores de Frutas y Hortalizas de la Región de Murcia (Proexport-AOPFH) y la Federación de…",
+      "fecha": "2026-11-30T10:54:24Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/el-campo-murciano-opta-por-autorregular-su-produccion-de-lechugas-y-destruye-hasta-un-30-del-cultivo-para-frenar-la-caida-de-precios/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/11/DESTRUIR-HASTA-UN-30-DEL-CULTIVO-DE-LEGHUGAS-BAJO-PRECIO-PROEXPORT-150x150.jpg",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "ed89d86f0de4b2a1",
+      "titulo": "Exigen a la Administración que actúe sobre los focos de proliferación de conejos y no trasladar responsabilidad y más costes a los agricultores",
+      "extracto": "ASAJA Castilla-La Mancha ha denunciado la ineficacia de las medidas adoptadas por la Administración regional para hacer frente a la…",
+      "fecha": "2026-11-30T10:38:56Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/exigen-a-la-administracion-que-actue-sobre-los-focos-de-proliferacion-de-conejos-y-no-trasladar-responsabilidad-y-mas-costes-a-los-agricultores/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/11/PROLIFERACION-DE-CONEJOS-ASAJA-CLM-150x150.jpg",
+      "categorias": [
+        "Caza"
+      ],
+      "local": false
+    },
+    {
+      "id": "a054b55239ab9c73",
+      "titulo": "El trasvase Tajo-Segura alcanza los 22 m3/s tras consolidar la buena respuesta del canal tras su reapertura el pasado 23 de noviembre",
+      "extracto": "El Trasvase Tajo-Segura está funcionando actualmente con un caudal de 22 m³/s, una cifra que consolida la recuperación gradual de la…",
+      "fecha": "2026-11-30T10:26:41Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/el-trasvase-tajo-segura-alcanza-los-22-m3-s-tras-consolidar-la-buena-respuesta-del-canal-tras-su-reapertura-el-pasado-23-de-noviembre/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/11/TRASVASE-TAJO-SEGURA-ALCANZA-LOS-22-M3-S--150x150.jpg",
+      "categorias": [
+        "Riego y agua"
+      ],
+      "local": false
+    },
+    {
+      "id": "a8c9cf91506effbf",
+      "titulo": "Intercitrus destina recursos a la investigación para mejorar la competitividad y sanidad de los cítricos",
+      "extracto": "Intercitrus, Interprofesional Citrícola Española, y el Instituto Valenciano de Investigaciones Agrarias (IVIA) han firmado un contrato…",
+      "fecha": "2026-11-30T09:52:51Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/intercitrus-destina-recursos-a-la-investigacion-para-mejorar-la-competitividad-y-sanidad-de-los-citricos",
+      "imagen": "https://phytoma.com/wp-content/uploads/2026/11/IVIA-Intercitrus.jpg",
+      "categorias": [
+        "Cítricos"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "a5831461ab4c0656",
+      "titulo": "Los productores murcianos destruyen hasta un 30% de las lechugas para frenar la caída de precios",
+      "extracto": "Productores de Proexport-AOPFH y Fecoam autorregulan su producción de lechugas en todas sus variedades para evitar vender por debajo de…",
+      "fecha": "2026-11-30T09:19:22Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/los-productores-murcianos-destruyen-hasta-un-30-de-las-lechugas-para-frenar-la-caida-de-precios/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/03/Lechuga.jpg",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
       ],
       "local": false,
       "imagen_buscada": true
@@ -74,8 +239,7 @@
       "url": "https://revistamercados.com/buscamos-nuevos-socios-estrategicos-para-crecer-juntos-en-espana-y-europa/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/Lidl_origenes-fruteria.webp",
       "categorias": [
-        "Hortalizas",
-        "Mercados y precios"
+        "Hortalizas"
       ],
       "local": false
     },
@@ -89,8 +253,7 @@
       "url": "https://revistamercados.com/agrofresh-en-interpoma-un-socio-estrategico-para-el-sector-de-la-manzana/",
       "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png",
       "categorias": [
-        "Modernización e inversiones",
-        "Mercados y precios"
+        "Modernización e inversiones"
       ],
       "local": false
     },
@@ -119,8 +282,7 @@
       "url": "https://revistamercados.com/intercitrus-y-el-ivia-unen-fuerzas-para-impulsar-el-futuro-de-la-citricultura-espanola/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/IVIA.webp",
       "categorias": [
-        "Cítricos",
-        "Mercados y precios"
+        "Cítricos"
       ],
       "local": false,
       "imagen_buscada": true
@@ -135,7 +297,7 @@
       "url": "https://revistamercados.com/freshuelva-selecciona-a-910-trabajadores-en-marruecos-y-sudamerica-para-la-campana-de-frutos-rojos/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/Seleccion_Marruecos_Freshuelva.webp",
       "categorias": [
-        "Mercados y precios"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
@@ -150,7 +312,7 @@
       "url": "https://revistamercados.com/el-grupo-an-factura-un-1362-mas/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/GRUPO-AN-1.webp",
       "categorias": [
-        "Mercados y precios"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
@@ -165,8 +327,7 @@
       "url": "https://revistamercados.com/xtrema-fruit-analizara-en-don-benito-los-retos-de-la-fruticultura/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/Xtremafruit.webp",
       "categorias": [
-        "Frutales",
-        "Mercados y precios"
+        "Frutales"
       ],
       "local": false,
       "imagen_buscada": true
@@ -326,7 +487,7 @@
       "url": "https://agroinformacion.com/azucarera-eleva-esta-campana-a-43e-t-su-oferta-para-mejorar-la-rentabilidad-de-la-remolacha-en-castilla-y-leon-y-asumira-nuevos-costes/",
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/11/RENTABILIDAD-DE-LA-REMOLACHA-43-EUROS-AZUCARERA-150x150.jpg",
       "categorias": [
-        "Mercados y precios"
+        "General"
       ],
       "local": false
     },
@@ -384,8 +545,7 @@
       "url": "https://revistamercados.com/calibre-homogeneo-durante-toda-la-campana-la-apuesta-de-vilmorin-mikado-2/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/Turing-2-pimiento-VIlmorin-1.webp",
       "categorias": [
-        "Hortalizas",
-        "Mercados y precios"
+        "Hortalizas"
       ],
       "local": false
     },
@@ -399,8 +559,7 @@
       "url": "https://revistamercados.com/la-demanda-de-frutas-y-hortalizas-en-alemania-resiste-pese-a-la-presion-inflacionista/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/11/Koch_Michael_Alemania.webp",
       "categorias": [
-        "Hortalizas",
-        "Mercados y precios"
+        "Hortalizas"
       ],
       "local": false,
       "imagen_buscada": true
@@ -1465,9 +1624,7 @@
       "url": "https://phytoma.com/noticias/la-ingenieria-agricola-situa-el-criterio-profesional-en-el-centro-de-la-transformacion-del-sector-agroalimentario",
       "imagen": "https://phytoma.com/wp-content/uploads/2026/11/mesa-colegiados-congreso-ingenieros-agricolas-cordoba.jpg",
       "categorias": [
-        "Modernización e inversiones",
-        "Fitosanitarios",
-        "Fertilización"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
