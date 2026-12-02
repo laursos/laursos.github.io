@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-01T02:05:35Z",
+  "actualizado": "2026-12-02T02:32:58Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-01T02:05:35Z",
+      "fecha": "2026-12-02T02:32:58Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -16,6 +16,325 @@
       ],
       "local": false,
       "imagen_buscada": true
+    },
+    {
+      "id": "a9bf1195625fd143",
+      "titulo": "Agroseguro abona 20 millones de euros a los productores de caqui",
+      "extracto": "Agroseguro ha abonado 20,1 millones de euros en indemnizaciones a los productores de caqui asegurados por los siniestros registrados…",
+      "fecha": "2026-12-01T16:05:37Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/agroseguro-abona-20-millones-de-euros-a-los-productores-de-caqui",
+      "imagen": "https://phytoma.com/wp-content/uploads/2026/12/08.Agosto_Caqui-Valencia_20-08-26-4.jpeg",
+      "categorias": [
+        "Frutales",
+        "Fertilización",
+        "Gestión de la explotación"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "f84a641a73b49fa1",
+      "titulo": "Deportes | Antiviolencia propone multar con 60.001 euros a un aficionado por saltarse una prohibición de acceso en el CD Eldense-Granada CF",
+      "extracto": "Deportes: Antiviolencia propone multar con 60.001 euros a un aficionado por saltarse una prohibición de acceso en el CD Eldense-Granada CF",
+      "fecha": "2026-12-01T15:37:57Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/deportesalicante/antiviolencia-propone-multar-con-60001-euros-a-un-aficionado-por-saltarse-una-prohibicion-de-acceso-en-el-cd-eldense-granada-cf",
+      "imagen": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-1979428.jpg",
+      "categorias": [
+        "Frutales"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "9c34034fbf4ea642",
+      "titulo": "marinabaixa | Llega el bono consumo de Benidorm: 143 comercios y 1,5 millones, a partir del 15 de diciembre",
+      "extracto": "marinabaixa: Llega el bono consumo de Benidorm: 143 comercios y 1,5 millones, a partir del 15 de diciembre",
+      "fecha": "2026-12-01T15:24:32Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/marinabaixa/llega-el-bono-consumo-de-benidorm-142-comercios-y-15-millones-a-partir-del-15-de-diciembre",
+      "imagen": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-1979422.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "f579f13680f4d08d",
+      "titulo": "Empresas | FOPA reclama un impulso a la inversión autonómica y estatal en Alicante \"en mínimos desde hace 15 años\"",
+      "extracto": "Empresas: FOPA reclama un impulso a la inversión autonómica y estatal en Alicante \"en mínimos desde hace 15 años\"",
+      "fecha": "2026-12-01T15:24:22Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/empresas/fopa-reclama-un-impulso-a-la-inversion-autonomica-y-estatal-en-alicante-en-minimos-desde-hace-15-anos",
+      "imagen": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-1979421.jpg",
+      "categorias": [
+        "Modernización e inversiones"
+      ],
+      "local": true,
+      "imagen_buscada": true
+    },
+    {
+      "id": "22cc35bfb63bf02d",
+      "titulo": "Lonja Valencia. Precios Mesa Cítricos y agrarios, del 23 de noviembre de 2026",
+      "extracto": "Lonja de Valencia Información de la Mesa de Precios de Cítricos y agrarios del Consulado de la Lonja de Valencia, del día 23 de…",
+      "fecha": "2026-12-01T12:00:00Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/lonja-valencia-precios-mesa-citricos-agrarios-23-noviembre-2026/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/01/Lonja-Valencia.jpg",
+      "categorias": [
+        "Cítricos",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "524c83e2bc6a9942",
+      "titulo": "Cláusulas de salvaguardia: critican el doble rasero de la CE que actúa de oficio para proteger la llegada de coches pero deja la agraria a la deriva",
+      "extracto": "Unión de Uniones, tras la reciente aprobación del Reglamento de Ejecución (UE) 2026/2614, de 23 de noviembre, por el que la Comisión…",
+      "fecha": "2026-12-01T11:59:04Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/clausulas-de-salvaguardia-critican-el-doble-rasero-de-la-ce-que-actua-de-oficio-para-proteger-la-llegada-de-coches-pero-deja-la-agraria-a-la-deriva/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/CLAUSULAS-DE-SALVAGUARDIA-CE-COCHES-AGRARIA-UNION-UNIONES-150x150.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "54ee7ea2fa3500cf",
+      "titulo": "Lonja de Córdoba. Precios de la Mesa de Cítricos, del 24 de noviembre de 2026",
+      "extracto": "Lonja de Córdoba. Precios de la Mesa Cítricos de la Lonja de Contratación de productos agrarios, del 24 de noviembre de 2026. Precios…",
+      "fecha": "2026-12-01T11:30:00Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/lonja-cordoba-precios-mesa-citricos-24-noviembre-2026/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2017/05/lonja_cordoba.jpg",
+      "categorias": [
+        "Cítricos",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "56902bb94d482a25",
+      "titulo": "Pizarra de Precios de Almería, del 28 de noviembre de 2026",
+      "extracto": "Pizarra de Precios de Almería. Información de la Pizarra de Precios de Almería, del 28 de noviembre de 2026. Información facilitada por…",
+      "fecha": "2026-12-01T11:00:00Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/pizarra-precios-almeria-28-noviembre-2026/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/04/Pizarra-precios-almeria.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "7940e1c2dbb2ffeb",
+      "titulo": "Viaje esta semana a Bruselas para trabajar con las instituciones europeas en un momento clave en las negociaciones por el futuro de la PAC",
+      "extracto": "Una delegación de la Unión de Pequeños Agricultores y Ganaderos (UPA) realizará un viaje de trabajo esta semana a las instituciones…",
+      "fecha": "2026-12-01T10:56:57Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/viaje-esta-semana-a-bruselas-para-trabajar-con-las-instituciones-europeas-en-un-momento-clave-en-las-negociaciones-por-el-futuro-de-la-pac/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/NEGOCIACIONES-POR-EL-FUTURO-DE-LA-PAC-BRUSELAS-UPA-150x150.jpg",
+      "categorias": [
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "28e87d2f17d8e511",
+      "titulo": "Mercavalència. Precios de frutas y hortalizas, del 20 al 24 de noviembre de 2026",
+      "extracto": "Mercavalència. Información de precios de frutas y hortalizas, referidos a la semana del 20 al 24 de noviembre de 2026, comercializados en…",
+      "fecha": "2026-12-01T10:30:00Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/mercavalencia-precios-frutas-hortalizas-20-24-noviembre-2026/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/01/Mercavalencia.jpg",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "2d0bb69365a1fff3",
+      "titulo": "“Las plagas y las enfermedades no piden visado para pasar de un país a otro”",
+      "extracto": "El simposio internacional Retos del control fitosanitario y oportunidades de colaboración en la región mediterránea, organizado por el…",
+      "fecha": "2026-12-01T09:43:07Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/las-plagas-y-las-enfermedades-no-piden-visado-para-pasar-de-un-pais-a-otro",
+      "imagen": "https://phytoma.com/wp-content/uploads/2026/12/CIHEAM-Mesa.jpg",
+      "categorias": [
+        "Fitosanitarios"
+      ],
+      "local": false
+    },
+    {
+      "id": "63d2c2e8d22c1802",
+      "titulo": "Las estadísticas confirman el enfado del sector: los costes agrícolas han subido un 34% desde 2020 frente al 20% de los precios en origen",
+      "extracto": "Los costes de producción o los precios pagados por los agricultores y ganaderos para su actividad han subido un 34,47% desde 2020 mientras…",
+      "fecha": "2026-12-01T09:37:02Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/las-estadisticas-confirman-el-enfado-del-sector-los-costes-agricolas-han-subido-un-34-desde-2020-frente-al-20-de-los-precios-en-origen/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LOS-COSTES-AGRICOLAS-SUBEN-34_-150x150.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "ca7c8c11feedabf1",
+      "titulo": "Mercasevilla. Precios de frutas y hortalizas, del 23 al 29 de noviembre de 2026",
+      "extracto": "Mercasevilla. Información de precios de frutas y hortalizas, referidos a la semana del 23 al 29 de noviembre de 2026, comercializados en el…",
+      "fecha": "2026-12-01T09:30:00Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/mercasevilla-precios-frutas-ortalizas-23-29-noviembre-2026/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/01/Mercasevilla.jpg",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "c9a18a7a5d3688dd",
+      "titulo": "Primeros deberes antes de entrar: exigen al nuevo Gobierno que active las ayudas al gasóleo y a los fertilizantes que Bruselas ha prorrogado",
+      "extracto": "La Comisión Europea ha prorrogado seis meses, hasta el 30 de junio de 2027, el marco temporal de ayudas de Estado por la crisis de Oriente…",
+      "fecha": "2026-12-01T09:12:02Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/primeros-deberes-antes-de-entrar-exigen-al-nuevo-gobierno-que-active-las-ayudas-al-gasoleo-y-a-los-fertilizantes-que-bruselas-ha-prorrogado/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/NUEVO-GOBIERNO-AYUDAS-GASOLEO-FERTILIZANTES-ASAJA-150x150.jpg",
+      "categorias": [
+        "Fertilización",
+        "PAC y ayudas",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "3499938a332f53d6",
+      "titulo": "Mercamurcia. Precios de frutas, hortalizas y patatas, del 23 de noviembre de 2026",
+      "extracto": "Mercamurcia. Precios correspondientes al mercado de frutas y hortalizas, del 23 de noviembre de 2026. Información facilitada por Mercados…",
+      "fecha": "2026-12-01T09:00:00Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/mercamurcia-precios-frutas-hortalizas-patatas-23-noviembre-2026/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/01/Mercamurcia.jpg",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "9fd16cc042244504",
+      "titulo": "Hortyfruta desactiva la Extensión de Norma para la berenjena larga tras once días y ahora la prealerta se centra en el pimiento italiano rojo",
+      "extracto": "La Organización Interprofesional de Frutas y Hortalizas de Andalucía, Hortyfruta, ha desactivado la Extensión de Norma para la berenjena…",
+      "fecha": "2026-12-01T08:49:52Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/hortyfruta-desactiva-la-extension-de-norma-para-la-berenjena-larga-tras-once-dias-y-ahora-la-prealerta-se-centra-en-el-pimiento-italiano-rojo/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2023/10/BERENJENA-NEGRA-LARGA-HORTYFRUTA-150x150.jpg",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "fddafc451cc8bef0",
+      "titulo": "Los costes agrarios suben un 34% desde 2020",
+      "extracto": "Los precios en origen se han incrementado un 20% en el mismo periodo Efeagro. Los costes o precios pagados por los agricultores y…",
+      "fecha": "2026-12-01T08:45:21Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/costes-agrarios-suben-34-2020/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2022/10/tractor-Albacete-EFE-Manu.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "38057d0f1a6d4ab6",
+      "titulo": "Mercamadrid. Precios de frutas y hortalizas, del 20 al 24 de noviembre de 2026",
+      "extracto": "Mercamadrid. Precios de frutas y hortalizas, referidos a la semana del 20 al 24 de noviembre de 2026, comercializados en el Mercado Central…",
+      "fecha": "2026-12-01T08:30:00Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/mercamadrid-precios-frutas-hortalizas-20-24-noviembre-2026/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/01/Mercamadrid.jpg",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "85bd56f1b79d8b66",
+      "titulo": "I COPA SAN HUBERTO MAZARRÓN 2026",
+      "extracto": "El pasado sábado, 28 de noviembre, Mazarrón acogió la celebración de la I Copa San Huberto Mazarrón 2026, una jornada en la que los…",
+      "fecha": "2026-12-01T08:27:31Z",
+      "fuente": "Federación de Caza Región de Murcia",
+      "origen": "Federación de Caza Región de Murcia",
+      "url": "https://www.federacioncaza.com/i-copa-san-huberto-mazarron-2026/?utm_source=rss&utm_medium=rss&utm_campaign=i-copa-san-huberto-mazarron-2026",
+      "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f3c6.png",
+      "categorias": [
+        "Caza"
+      ],
+      "local": false
+    },
+    {
+      "id": "79a4a6ddc222a92f",
+      "titulo": "Las segundas categorías de berenjena negra de Andalucía vuelven al mercado",
+      "extracto": "Hortyfruta desactiva la Extensión de Norma para berenjena tras once días Valencia Fruits. Redacción. El pasado 19 de noviembre, la…",
+      "fecha": "2026-12-01T08:16:25Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/las-segundas-categorias-de-berenjena-negra-de-andalucia-vuelven-al-mercado/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/11/Berenjena.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "1259761c9bf2e421",
+      "titulo": "La nueva formulación líquida de Teldor mejora la eficacia frente a Botrytis cinerea",
+      "extracto": "Botrytis cinerea en hortícolas de invernadero: Estrategias de control con la nueva formulación de Teldor® SC La protección de cultivos en…",
+      "fecha": "2026-12-01T05:00:22Z",
+      "fuente": "Agroauténtico",
+      "origen": "Agroauténtico",
+      "url": "https://agroautentico.com/2026/12/la-nueva-formulacion-liquida-de-teldor-mejora-la-eficacia-frente-a-botrytis-cinerea/",
+      "imagen": "https://agroautentico.com/wp-content/uploads/2026/11/Botrytis-cinerea-en-horticolas-de-invernadero-con-BAYER-600x296.webp",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false
     },
     {
       "id": "fbae2a8789b6e7ae",
@@ -678,7 +997,6 @@
       "url": "https://valenciafruits.com/juan-antonio-martinez-tonifruit-eliminar-10-iva-productos-ecologicos-seria-medida-reducir-precio-final-fomentar-consumo/",
       "imagen": "https://valenciafruits.com/wp-content/uploads/2026/11/FS18_3170.jpg",
       "categorias": [
-        "Cítricos",
         "Agricultura ecológica",
         "Mercados y precios"
       ],
