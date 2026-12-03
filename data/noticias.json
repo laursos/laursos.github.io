@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-02T02:32:58Z",
+  "actualizado": "2026-12-03T07:23:48Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-02T02:32:58Z",
+      "fecha": "2026-12-03T07:23:48Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -16,6 +16,357 @@
       ],
       "local": false,
       "imagen_buscada": true
+    },
+    {
+      "id": "008a0bdb5369f6ce",
+      "titulo": "Portavoz impulsa la transformación de DELSO",
+      "extracto": "Cuando una empresa cambia, su marca también necesita reflejarlo. Ese era el reto de DELSO, compañía vinculada a la nutrición vegetal que ha…",
+      "fecha": "2026-12-03T06:59:41Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/portavoz-impulsa-la-transformacion-de-delso/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/DelsoXPortavoz.webp",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "86adfc09921f99de",
+      "titulo": "Denuncian que más de 9.000 explotaciones de comunidades de bienes y sociedades civiles siguen sin respuesta en las ayudas por las borrascas",
+      "extracto": "ASAJA Andalucía ha reclamado al Ministerio de Agricultura, Pesca y Alimentación (MAPA) y al Fondo Español de Garantía Agraria (Fega) la…",
+      "fecha": "2026-12-03T06:51:14Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/denuncian-que-mas-de-9-000-explotaciones-de-comunidades-de-bienes-y-sociedades-civiles-siguen-sin-respuesta-en-las-ayudas-por-las-borrascas/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/SIN-RESPUESTA-EN-LAS-AYUDAS-POR-LAS-BORRASCAS-ASAJA-ANDALUCIA-150x150.jpg",
+      "categorias": [
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "682290766681edeb",
+      "titulo": "Castilla y León publica el estudio de costes de producción de remolacha azucarera con ocho escenarios según el sistema de riego y tipo de cultivo",
+      "extracto": "La Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental ha publicado el Estudio sobre los costes de producción de…",
+      "fecha": "2026-12-02T17:37:27Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/castilla-y-leon-publica-el-estudio-de-costes-de-produccion-de-remolacha-azucarera-con-ocho-escenarios-segun-el-sistema-de-riego-y-tipo-de-cultivo/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/COSTES-DE-PRODUCCION-DE-REMOLACHA-AZUCARERA-JUNTA-CYL-150x150.jpg",
+      "categorias": [
+        "Riego y agua"
+      ],
+      "local": false
+    },
+    {
+      "id": "5f7261ea6e496d49",
+      "titulo": "Robroy, el tomate cocktail en ramo resistente al rugoso de CapGen Seeds",
+      "extracto": "Robroy, el tomate cocktail en ramo resistente al rugoso de CapGen Seeds, se estrena en Níjar Carga y uniformidad «en toda la caña», frutos…",
+      "fecha": "2026-12-02T15:26:34Z",
+      "fuente": "Agroauténtico",
+      "origen": "Agroauténtico",
+      "url": "https://agroautentico.com/2026/12/robroy-el-tomate-cocktail-en-ramo-resistente-al-rugoso-de-capgen-seeds/",
+      "imagen": "https://agroautentico.com/wp-content/uploads/2026/12/Robroy-el-tomate-cocktail-en-ramo-resistente-al-rugoso-de-CapGen-Seeds-5-473x315.webp",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "dd3b56a5dfa50f6c",
+      "titulo": "El sector no puede aguantar más: aconsejarán a los agricultores extremeños no sembrar tomate si no se garantiza la rentabilidad del cultivo",
+      "extracto": "APAG Extremadura Asaja y Agryga han advertido de la dramática situación económica que atraviesan los productores de tomate, como…",
+      "fecha": "2026-12-02T11:34:59Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/el-sector-no-puede-aguantar-mas-aconsejaran-a-los-agricultores-extremenos-no-sembrar-tomate-si-no-se-garantiza-la-rentabilidad-del-cultivo/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/NO-SEMBRAR-TOMATE-BAJOS-PRECIOS-APAG-EXTREMADURA-AGRYPGA-150x150.jpg",
+      "categorias": [
+        "Hortalizas",
+        "Fitosanitarios",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "f1e5515756b20bd8",
+      "titulo": "Elevan los daños agrarios de la DANA Adam a 45 millones y critica las «insuficientes y ridículas» ayudas en comparación con las de 2024",
+      "extracto": "La Asociación Valenciana de Agricultores (AVA-ASAJA) cuantifica en 45 millones de euros las pérdidas estimadas en el sector agrario a causa…",
+      "fecha": "2026-12-02T10:56:36Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/elevan-los-danos-agrarios-de-la-dana-adam-a-45-millones-y-critica-las-insuficientes-y-ridiculas-ayudas-en-comparacion-con-las-de-2024/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/DANOS-AGRARIOS-DE-LA-DANA-ADAM-ACA-ASAJA-150x150.jpg",
+      "categorias": [
+        "Daños y siniestros",
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "ce2094066f6f9afc",
+      "titulo": "Del liderazgo en feromonas al biocontrol del futuro: Cristina Alfaro hace balance de Suterra",
+      "extracto": "Más de cuatro décadas de innovación, una posición de liderazgo mundial desarrollando nuevas tecnologías de feromonas y una apuesta clara…",
+      "fecha": "2026-12-02T10:13:41Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/del-liderazgo-en-feromonas-al-biocontrol-del-futuro-cristina-alfaro-hace-balance-de-suterra",
+      "imagen": "https://www.suterra.com/hs-fs/hubfs/maxresdefaultYoutube%20Thumbnail.jpg?width=1280&height=720&name=maxresdefaultYoutube%20Thumbnail.jpg",
+      "categorias": [
+        "Fitosanitarios"
+      ],
+      "local": false
+    },
+    {
+      "id": "4a245f88f4aeb52e",
+      "titulo": "La mosca blanca espinosa de los cítricos se instala en el centro de Madrid",
+      "extracto": "La Organización Europea y Mediterránea para la Protección de las Plantas (EPPO) ha notificado la primera detección oficial en territorio…",
+      "fecha": "2026-12-02T09:58:00Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/la-mosca-blanca-espinosa-de-los-citricos-se-instala-en-el-centro-de-madrid",
+      "imagen": "https://phytoma.com/wp-content/uploads/2026/01/Aleurocanthus_spiniferus_Italia.jpg",
+      "categorias": [
+        "Cítricos",
+        "Frutales",
+        "Fitosanitarios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "30284e6296a7733f",
+      "titulo": "Se mantiene el pulso con el consejero de Agricultura de CyL, al denunciar que no tienen conocimiento del proceso de interlocución anunciado",
+      "extracto": "ASAJA León desconoce si la Junta de Castilla y León ha iniciado el “proceso de interlocución abierto”, respecto al proyecto de reparto de…",
+      "fecha": "2026-12-02T08:36:49Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/se-mantiene-el-pulso-con-el-consejero-de-agricultura-de-cyl-al-denunciar-que-no-tienen-conocimiento-del-proceso-de-interlocucion-anunciado/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/PROCESO-DE-INTERLOCUCION-ASAJA-LEON-150x150.jpg",
+      "categorias": [
+        "Fertilización",
+        "PAC y ayudas",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "2b652dc7b612a10d",
+      "titulo": "Queda la esperanza de que el cambio político sea para mejor",
+      "extracto": "José Antonio Turrado. / Secretario general de ASAJA de Castilla y León Más allá del proceso electoral concluido el pasado 29 de noviembre…",
+      "fecha": "2026-12-02T08:20:41Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/queda-la-esperanza-de-que-el-cambio-politico-sea-para-mejor/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/QUE-EL-CAMBIO-POLITICO-SEA-PARA-MEJOR-J-A-TURRADO-150x150.jpg",
+      "categorias": [
+        "PAC y ayudas",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "e631c75effad1389",
+      "titulo": "Cataluña destina 2,17 millones a compensar el encarecimiento de los fertilizantes",
+      "extracto": "Las compensaciones serán de 92,50 euros por hectárea de regadío y 38,33 euros por hectárea de secano Efeagro. El Departamento de…",
+      "fecha": "2026-12-02T08:07:28Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/cataluna-destina-217-millones-a-compensar-el-encarecimiento-de-los-fertilizantes/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/05/Fertilizantes.jpg",
+      "categorias": [
+        "Fertilización"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "728bc2da1550d0ae",
+      "titulo": "Las importaciones hortofrutícolas de países terceros a la UE crecen más que las comunitarias",
+      "extracto": "Las compras españolas a proveedores extracomunitarios aumentan un 5% en volumen y un 7% en valor hasta septiembre, hasta alcanzar 1,91…",
+      "fecha": "2026-12-02T07:58:24Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/las-importaciones-hortofruticolas-de-paises-tercerosa-la-ue-crecen-mas-que-las-comunitarias/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2023/06/frutas-scaled.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "4cf2de35866f9f2f",
+      "titulo": "El CEBAS-CSIC estudia cómo mejorar la disponibilidad de fósforo y la salud del suelo",
+      "extracto": "Una investigación desarrollada en el Centro de Edafología y Biología Aplicada del Segura (CEBAS-CSIC) ha demostrado que determinados…",
+      "fecha": "2026-12-02T07:53:00Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/el-cebas-csic-estudia-como-mejorar-la-disponibilidad-de-fosforo-y-la-salud-del-suelo",
+      "imagen": "https://phytoma.com/wp-content/uploads/2026/12/CEBAS-SUELO.jpg",
+      "categorias": [
+        "Fertilización"
+      ],
+      "local": false
+    },
+    {
+      "id": "58f43768b30df249",
+      "titulo": "CapGen Seeds presenta Robroy, su nueva apuesta en tomate cóctel en ramo para ciclos largos",
+      "extracto": "Guada Quesada En una campaña en la que la planificación de los ciclos de cultivo y la rentabilidad marcan las decisiones de los…",
+      "fecha": "2026-12-02T07:00:45Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/capgen-seeds-presenta-robroy-su-nueva-apuesta-en-tomate-coctel-en-ramo-para-ciclos-largos/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/robroy.webp",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "52c840be80b3b010",
+      "titulo": "Andalucía prevé un 12,7 % más de cítricos pese al retraso de la campaña",
+      "extracto": "Andalucía afronta la campaña citrícola 2026/27 con una previsión de producción de 2,11 millones de toneladas, un 12,7 % más que en la…",
+      "fecha": "2026-12-02T06:57:32Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/andalucia-preve-un-127-mas-de-citricos-pese-al-retraso-de-la-campana/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Naranjas-brillantes-bajo-el-solેદ-1.webp",
+      "categorias": [
+        "Cítricos",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "48dd582e93767df8",
+      "titulo": "Agroponiente reivindica el origen del tomate RAF de Almería",
+      "extracto": "Grupo Agroponiente ha lanzado «El valor de un buen origen», una campaña que dará protagonismo durante todo el año a la procedencia de sus…",
+      "fecha": "2026-12-02T06:52:07Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/agroponiente-reivindica-el-origen-del-tomate-raf-de-almeria/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Agroponiente_Tomate_RAF_Origen_Almeria_.webp",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "96506c18d8cf450c",
+      "titulo": "Automatización, trips e innovación genética protagonizan el nuevo número de la Revista Mercados",
+      "extracto": "Revista Mercados publica hoy su nuevo número, un despliegue editorial imprescindible que recorre la actualidad de los cultivos de temporada…",
+      "fecha": "2026-12-02T06:51:38Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/automatizacion-trips-e-innovacion-genetica-protagonizan-el-nuevo-numero-de-la-revista-mercados/",
+      "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f4d6.png",
+      "categorias": [
+        "Fitosanitarios",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "770c3c13f25aa04e",
+      "titulo": "Interpoma cierra con éxito 2026 y se traslada a China en 2027",
+      "extracto": "También en 2026, Interpoma confirma su éxito, con un público de calidad procedente de todo el mundo. La 14ª edición de la feria…",
+      "fecha": "2026-12-02T06:50:34Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/interpoma-cierra-con-exito-2026-y-se-traslada-a-china-en-2027/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Interpoma-25.11.2026-Ph.FieraMesse-Parisi-Prisma-2-1_11zon.webp",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "47f918273970d933",
+      "titulo": "Torres y xExprimir se unen para impulsar los zumos 100 % frescos",
+      "extracto": "Frutas Torres, marca perteneciente al grupo Iberian Premium Fruits, y la empresa familiar riojana xExprimir anuncian la puesta en marcha de…",
+      "fecha": "2026-12-02T06:45:31Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/torres-y-xexprimir-se-unen-para-impulsar-los-zumos-100-frescos-en-espana/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/torres_11zon.webp",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "9fd031a72e4a97da",
+      "titulo": "Agroseguro indemniza con 20 millones de euros a los productores de caqui por los siniestros de 2026",
+      "extracto": "Agroseguro abona esta semana 20,1 millones de euros en indemnizaciones a los productores de caqui asegurados por los siniestros registrados…",
+      "fecha": "2026-12-02T06:25:58Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/agroseguro-indemniza-con-20-millones-de-euros-a-los-productores-de-caqui-por-los-siniestros-de-2026/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/08.Agosto_Caqui-Valencia_20-08-26-4_11zon.webp",
+      "categorias": [
+        "Frutales",
+        "Gestión de la explotación",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "576df695071863f2",
+      "titulo": "El Niño pone en riesgo las cosechas mundiales y amenaza con encarecer los alimentos",
+      "extracto": "El fenómeno meteorológico de El Niño podría perturbar gravemente la producción agrícola de varias economías importantes durante los…",
+      "fecha": "2026-12-02T06:10:54Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/el-nino-pone-en-riesgo-las-cosechas-mundiales-y-amenaza-con-encarecer-los-alimentos-en-2027/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Maizal-reseco-bajo-el-cielo-azul_11zon.webp",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "b4245fcf90367a89",
+      "titulo": "FEPEX reclama un marco normativo que garantice la competitividad hortofrutícola",
+      "extracto": "La Comisión de Gobierno de FEPEX, reunida ayer en Madrid, ha analizado las principales novedades regulatorias que están condicionando la…",
+      "fecha": "2026-12-02T06:10:34Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/fepex-reclama-un-marco-normativo-que-garantice-la-competitividad-hortofruticola/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/fepex1_11zon.webp",
+      "categorias": [
+        "PAC y ayudas",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "1985d516172bf03e",
+      "titulo": "Gautier rompe el mercado con el primer marmande altamente resistente a rugoso",
+      "extracto": "Gautier da un salto cualitativo obteniendo la alta resistencia al virus del rugoso en tomate, con genética propia y una HR poligénica La…",
+      "fecha": "2026-12-02T05:00:10Z",
+      "fuente": "Agroauténtico",
+      "origen": "Agroauténtico",
+      "url": "https://agroautentico.com/2026/12/gautier-rompe-el-mercado-con-el-primer-marmande-altamente-resistente-a-rugoso/",
+      "imagen": "https://agroautentico.com/wp-content/uploads/2026/12/DCRA892-pertenecie-es-la-primera-variedad-marmande-o-tomate-asurcado-con-alta-resistencia-a-rugoso-2-525x315.webp",
+      "categorias": [
+        "Hortalizas",
+        "Fitosanitarios",
+        "Mercados y precios"
+      ],
+      "local": false
     },
     {
       "id": "a9bf1195625fd143",
@@ -105,7 +456,7 @@
       "url": "https://agroinformacion.com/clausulas-de-salvaguardia-critican-el-doble-rasero-de-la-ce-que-actua-de-oficio-para-proteger-la-llegada-de-coches-pero-deja-la-agraria-a-la-deriva/",
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/CLAUSULAS-DE-SALVAGUARDIA-CE-COCHES-AGRARIA-UNION-UNIONES-150x150.jpg",
       "categorias": [
-        "Mercados y precios"
+        "General"
       ],
       "local": false
     },
@@ -256,8 +607,7 @@
       "url": "https://agroinformacion.com/hortyfruta-desactiva-la-extension-de-norma-para-la-berenjena-larga-tras-once-dias-y-ahora-la-prealerta-se-centra-en-el-pimiento-italiano-rojo/",
       "imagen": "https://agroinformacion.com/wp-content/uploads/2023/10/BERENJENA-NEGRA-LARGA-HORTYFRUTA-150x150.jpg",
       "categorias": [
-        "Hortalizas",
-        "Mercados y precios"
+        "Hortalizas"
       ],
       "local": false
     },
@@ -1013,7 +1363,7 @@
       "url": "https://agroautentico.com/2026/11/la-nueva-cebolla-de-basf-nunhems-es-labomba/",
       "imagen": "https://agroautentico.com/wp-content/uploads/2026/11/YDRAY-Evento-Labomba-BASF-Nunhems-4-525x315.webp",
       "categorias": [
-        "Mercados y precios"
+        "General"
       ],
       "local": false
     },
@@ -1275,7 +1625,7 @@
       "url": "https://phytoma.com/noticias/aguacateforum-estrecha-alianzas-para-consolidar-el-crecimiento-del-cultivo",
       "imagen": "https://phytoma.com/wp-content/uploads/2026/11/aguacateforum.jpg",
       "categorias": [
-        "Mercados y precios"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
