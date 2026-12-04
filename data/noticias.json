@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-04T07:56:39Z",
+  "actualizado": "2026-12-04T20:52:06Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-04T07:56:39Z",
+      "fecha": "2026-12-04T20:52:06Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -13,6 +13,198 @@
       "categorias": [
         "Fertilización",
         "PAC y ayudas"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "072a7ddfe96c5132",
+      "titulo": "VINALOPÓ | Villena busca abrir mercado en China para sus bodegas y productores de aceite",
+      "extracto": "VINALOPÓ: Villena busca abrir mercado en China para sus bodegas y productores de aceite",
+      "fecha": "2026-12-04T17:50:25Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/elda-vinalopo-mitja/villena-busca-abrir-mercado-en-china-para-sus-bodegas-y-productores-de-aceite",
+      "imagen": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-1982584.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "e5843e1495ee0510",
+      "titulo": "Sakata introduce Dexiré en medio-tardío para reforzar su apuesta por Almería",
+      "extracto": "Dexiré F1 aporta seguridad y rendimiento en las principales zonas productoras de pimiento La nueva variedad de California rojo de Sakata…",
+      "fecha": "2026-12-04T14:52:42Z",
+      "fuente": "Agroauténtico",
+      "origen": "Agroauténtico",
+      "url": "https://agroautentico.com/2026/12/sakata-introduce-dexire-en-medio-tardio/",
+      "imagen": "https://agroautentico.com/wp-content/uploads/2026/12/Dexire-F1-aporta-seguridad-y-rendimiento-en-las-principales-zonas-productoras-de-pimiento-2-525x315.webp",
+      "categorias": [
+        "Hortalizas"
+      ],
+      "local": false
+    },
+    {
+      "id": "0e243cb09658ffa5",
+      "titulo": "AVA-Asaja denuncia las ofertas abusivas de Lidl, Aldi y Edeka en Alemania con mandarinas y naranjas españolas",
+      "extracto": "La organización agraria considera que con esos precios de venta en destino es imposible cubrir los costes de todos los eslabones de la…",
+      "fecha": "2026-12-04T11:49:52Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/ava-asaja-denuncia-las-ofertas-abusivas-de-lidl-aldi-y-edeka-en-alemania-con-mandarinas-y-naranjas-espanolas/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/12/Alemania_mandarinas.jpg",
+      "categorias": [
+        "Cítricos",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "14e22a5dd7943b9b",
+      "titulo": "Primeros signos de agotamiento: el mercado de cereales amenaza con posibles bajadas a pesar de las subidas en las lonjas de todo el país",
+      "extracto": "Poco dura la alegría en casa del pobre. Se empiezan a notar los primeros signos de agotamiento que provocan una situación en el que el…",
+      "fecha": "2026-12-04T11:36:13Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/primeros-signos-de-agotamiento-el-mercado-de-cereales-amenaza-con-posibles-bajadas-a-pesar-de-las-subidas-en-las-lonjas-de-todo-el-pais/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/MERCADO-DE-CEREALES-AMENAZA-CON-POSIBLES-BAJADAS-ABASTORES-150x150.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "da2c55bdf65d42e7",
+      "titulo": "La campaña de cítricos en Andalucía se frena con pocas operaciones por el calor, los bajos precios en origen y la competencia",
+      "extracto": "El inicio de la campaña de cítricos 2026/27 en Andalucía se ha visto marcado por un ritmo comercial más lento de lo habitual, con pocas…",
+      "fecha": "2026-12-04T11:15:36Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/la-campana-de-citricos-en-andalucia-se-frena-con-pocas-operaciones-por-el-calor-los-bajos-recios-en-origen-y-la-competencia/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/CAMPANA-DE-CITRICOS-EN-ANDALUCIA-2026-150x150.jpg",
+      "categorias": [
+        "Cítricos",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "9e4dd1a2b8c2b5b8",
+      "titulo": "Enfado tras prolongar la UE hasta 2036 las importaciones ecológicas sin exigir las mismas normas que a los productores europeos",
+      "extracto": "LA UNIÓ Llauradora denuncia la falta de reciprocidad de la Unión Europea en materia de producción ecológica tras la aprobación por el…",
+      "fecha": "2026-12-04T11:01:29Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/enfado-tras-prolongar-la-ue-hasta-2036-las-importaciones-ecologicas-sin-exigir-las-mismas-normas-que-a-los-productores-europeos/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/IMPORTACIONES-ECOLOGICAS-ENFADO-UNIO-LLAURADORA-150x150.jpg",
+      "categorias": [
+        "Agricultura ecológica",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "368db2cb243a4895",
+      "titulo": "Los beneficiarios de la última resolución de la ayuda a fertilizantes cobrarán en unas semanas y recuerdan la obligación de conservar las facturas",
+      "extracto": "ASAJA Córdoba informa de que el Fondo Español de Garantía Agraria (Fega) ha publicado la segunda y última resolución de concesión de las…",
+      "fecha": "2026-12-04T10:36:05Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/los-beneficiarios-de-la-ultima-resolucion-de-la-ayuda-a-fertilizantes-cobraran-en-unas-semanas-y-recuerdan-la-obligacion-de-conservar-las-facturas/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/CONSERVAR-LAS-FACTURAS-AYUDAS-FERTILIZANTES-ASAJA-CORDOBA-150x150.jpg",
+      "categorias": [
+        "Fertilización",
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "1dee28c39ceb8c39",
+      "titulo": "Denuncian las ofertas en Alemania de Lidl, ALdi y Edeka con las mandarinas y naranjas españolas con presunta venta a pérdidas",
+      "extracto": "La Asociación Valenciana de Agricultores (AVA-ASAJA) ha denunciado ante las administraciones y las organizaciones de consumidores las…",
+      "fecha": "2026-12-04T10:09:42Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/denuncian-las-ofertas-en-alemania-de-lidl-aldi-y-edeka-con-las-mandarinas-y-naranjas-espanolas-con-presunta-venta-a-perdidas/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/MANDARINAS-Y-NARAJAS-ESPANOLAS-OFERTAS-AVA-ASAJA-150x150.jpg",
+      "categorias": [
+        "Cítricos"
+      ],
+      "local": false
+    },
+    {
+      "id": "5a26e80d60932455",
+      "titulo": "La expansión de Thrips parvispinus se acelera en el Pacífico mexicano",
+      "extracto": "Thrips parvispinus no está siendo un dolor de cabeza solo para los productores de pimiento del sureste peninsular. En un periodo de dos…",
+      "fecha": "2026-12-04T10:06:17Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/la-expansion-de-thrips-parvispinus-se-acelera-en-el-pacifico-mexicano",
+      "imagen": "https://phytoma.com/wp-content/uploads/2026/12/Thrips-parvispinus-Mexico-sintomas.jpg",
+      "categorias": [
+        "Hortalizas"
+      ],
+      "local": false
+    },
+    {
+      "id": "db7bf49b4738f8f3",
+      "titulo": "La crisis del tomate español en un solo dato: la UE importó 55.000 toneladas de tomate de terceros países en septiembre, un 52% más que en 2025",
+      "extracto": "El tomate español está viviendo una crisis sin precedentes, con una falta de rentabilidad por los bajos precios que está provocando que se…",
+      "fecha": "2026-12-04T09:42:51Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/la-crisis-del-tomate-espanol-en-un-solo-dato-la-ue-importo-casi-55-000-toneladas-de-tomate-en-septiembre-un-52-mas-que-en-2025/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/TONNELADAS-DE-TOMATE-IMPORTADAS-UE-150x150.jpg",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "156e9bf9ea4fb713",
+      "titulo": "El campo español se va a Bruselas porque ahora «es el momento de apretar en la UE para lograr que no se recorte la PAC»",
+      "extracto": "Las instituciones europeas bullen de actividad para definir el presupuesto de la Unión Europea para los próximos años. Por ello, la…",
+      "fecha": "2026-12-04T08:51:50Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/el-campo-espanol-se-va-a-bruselas-porque-ahora-es-el-momento-de-apretar-en-la-ue-para-lograr-que-no-se-recorte-la-pac/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LOGRAR-QUE-NO-SE-RECORTE-LA-PAC-UPA-150x150.jpg",
+      "categorias": [
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "65a83dfaac3b5780",
+      "titulo": "La UE importó en septiembre un 52% más de tomate que en el mismo mes de 2025",
+      "extracto": "Según el MAPA, el principal motivo de este aumento son las importaciones procedentes de Turquía que se duplicaron respecto de septiembre de…",
+      "fecha": "2026-12-04T08:15:23Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/ue-importo-52-mas-tomate-septiembre-2025/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2025/09/tomate-óscar.jpg",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "0ab7cfe9643225c7",
+      "titulo": "España agranda su déficit agroalimentario con Mercosur",
+      "extracto": "El déficit en el comercio de alimentos y de bebidas con Mercosur se ha incrementado un 25% en los cinco primeros meses desde la entrada…",
+      "fecha": "2026-12-04T07:58:30Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/espana-agranda-su-deficit-agroalimentario-con-mercosur/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2019/03/Aceite.jpg",
+      "categorias": [
+        "Mercados y precios"
       ],
       "local": false,
       "imagen_buscada": true
@@ -49,6 +241,52 @@
       "imagen_buscada": true
     },
     {
+      "id": "008a0bdb5369f6ce",
+      "titulo": "Portavoz impulsa la transformación de DELSO",
+      "extracto": "Cuando una empresa cambia, su marca también necesita reflejarlo. Ese era el reto de DELSO, compañía vinculada a la nutrición vegetal que ha…",
+      "fecha": "2026-12-04T07:01:41Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/portavoz-impulsa-la-transformacion-de-delso/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/DelsoXPortavoz.webp",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "3812525cc4b74137",
+      "titulo": "Rijk Zwaan refuerza su catálogo con resistencias al rugoso",
+      "extracto": "Guada Quesada Rijk Zwaan ha celebrado en Níjar (Almería) sus tradicionales jornadas de tomate, una cita que cada año reúne a productores…",
+      "fecha": "2026-12-04T07:00:03Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/rijk-zwaan-refuerza-su-catalogo-de-tomate-con-nuevas-soluciones-con-resistencia-al-rugoso/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/rijk-zwaan_pera-1_11zon-1.webp",
+      "categorias": [
+        "Hortalizas",
+        "Fitosanitarios",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "d73c2bd49430b8ae",
+      "titulo": "“La cebolla española tiene que mejorar su logística”",
+      "extracto": "Mercados potenciales La internacionalización continúa siendo una de las principales oportunidades de crecimiento para el sector español de…",
+      "fecha": "2026-12-04T06:55:08Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/la-cebolla-espanola-tiene-que-mejorar-su-logistica/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/almacen-cebollas-consuay.webp",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
       "id": "78ade68cf874927c",
       "titulo": "DEXIRÉ F1 destaca por su seguridad y rendimiento en las principales zonas productoras de pimiento",
       "extracto": "Sakata ha presentado Dexiré F1, su nueva variedad de pimiento california rojo para el segmento medio-tardío, ante productores y técnicos de…",
@@ -58,7 +296,98 @@
       "url": "https://revistamercados.com/dexire-f1-destaca-por-su-seguridad-y-rendimiento-en-las-principales-zonas-productoras-de-pimiento/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/DEXIRE-1-1.webp",
       "categorias": [
+        "Hortalizas"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "05e33ce47d9ce50f",
+      "titulo": "DEXIRÉ F1 destaca por su seguridad y rendimiento",
+      "extracto": "Sakata ha presentado Dexiré F1, su nueva variedad de pimiento california rojo para el segmento medio-tardío, ante productores y técnicos de…",
+      "fecha": "2026-12-04T06:50:33Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/dexire-f1-destaca-por-su-seguridad-y-rendimiento/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/DEXIRE-1-1.webp",
+      "categorias": [
         "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "be4579fa433e1287",
+      "titulo": "Quince años de innovación para transformar la nutrición vegetal",
+      "extracto": "La inauguración de las nuevas instalaciones de TIMAC AGRO en Lodosa (Navarra) representa la culminación de un proyecto industrial que…",
+      "fecha": "2026-12-04T06:45:56Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/quince-anos-de-innovacion-para-transformar-la-nutricion-vegetal/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/TIMAC-Ricardo.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "86e91964a4028874",
+      "titulo": "Stefan Nicolodi asumirá la dirección de VOG",
+      "extracto": "El Consejo de Administración del Consorcio de Cooperativas Hortofrutícolas de Tirol del Sur – Südtirol (VOG) nombró por unanimidad a Stefan…",
+      "fecha": "2026-12-04T06:40:07Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/stefan-nicolodi-asumira-la-direccion-de-vog/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Stefan-Nicolodi-Harald-Weis-1_11zon.webp",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "8b17be0c36bc2dcb",
+      "titulo": "Producción, manejo y mercado centran el debate sobre la cebolla en Valladolid",
+      "extracto": "Bejo celebró el pasado 2 de diciembre en Medina del Campo (Valladolid) el Simposio de Cebolla, una jornada técnica que completó su aforo y…",
+      "fecha": "2026-12-04T06:30:25Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/produccion-manejo-y-mercado-centran-el-debate-sobre-la-cebolla-en-valladolid/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/bejo_cebolla_11zon.webp",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "fddb469802dbaff8",
+      "titulo": "«Productores de bienestar» trae productos de Costa Rica",
+      "extracto": "Tras los buenos resultados de su primera edición, la campaña “Productores de Bienestar”, que promueve productos agrícolas costarricense en…",
+      "fecha": "2026-12-04T06:20:07Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/productores-de-bienestar-vuelve-para-acercar-la-pina-la-yuca-y-la-banana-de-costa-rica/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/costa-rica_11zon.webp",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "4e3ffcccb83f4c5c",
+      "titulo": "EF Polymer mejora el peso y la uniformidad de la cebolla",
+      "extracto": "EF Polymer, compañía indo-japonesa especializada en tecnologías de retención de agua para agricultura, avanza en su implantación en España…",
+      "fecha": "2026-12-04T06:20:05Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/ef-polymer-mejora-el-peso-y-la-uniformidad-de-la-cebolla/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/EF-Polymer_cebolla_11zon.webp",
+      "categorias": [
+        "Riego y agua",
         "Mercados y precios"
       ],
       "local": false,
@@ -206,8 +535,7 @@
       "url": "https://revistamercados.com/marruecos-y-la-ue-entre-los-intereses-geopoliticos-y-la-defensa-del-productor-europeo/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/casi-1.webp",
       "categorias": [
-        "Fitosanitarios",
-        "Mercados y precios"
+        "General"
       ],
       "local": false
     },
@@ -250,7 +578,7 @@
       "url": "https://agroinformacion.com/solicitan-a-la-confederacion-hidrografica-del-segura-el-levantamiento-de-las-medidas-cautelares-en-el-campo-de-cartagena/",
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LEVANTAMIENTO-DE-LAS-MEDIDAS-CAUTELARES-CHS-CARTAGENA-COAG-MURCIA-150x150.jpg",
       "categorias": [
-        "Fertilización"
+        "General"
       ],
       "local": false
     },
@@ -320,27 +648,11 @@
       "fuente": "Phytoma",
       "origen": "Phytoma",
       "url": "https://phytoma.com/noticias/el-consejo-de-la-ue-aprueba-la-simplificacion-normativa-para-fertilizantes",
-      "imagen": "https://phytoma.com/wp-content/uploads/2026/01/AEFA_ETIQUETADO_DIGITAL_070324-1.jpg",
+      "imagen": "https://phytoma.com/wp-content/uploads/2026/12/Banner-Suscribete-Newsletter-800x200_041226.jpg",
       "categorias": [
         "Fertilización"
       ],
-      "local": false,
-      "imagen_buscada": true
-    },
-    {
-      "id": "008a0bdb5369f6ce",
-      "titulo": "Portavoz impulsa la transformación de DELSO",
-      "extracto": "Cuando una empresa cambia, su marca también necesita reflejarlo. Ese era el reto de DELSO, compañía vinculada a la nutrición vegetal que ha…",
-      "fecha": "2026-12-03T07:01:41Z",
-      "fuente": "Revista Mercados",
-      "origen": "Revista Mercados",
-      "url": "https://revistamercados.com/portavoz-impulsa-la-transformacion-de-delso/",
-      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/DelsoXPortavoz.webp",
-      "categorias": [
-        "Mercados y precios"
-      ],
-      "local": false,
-      "imagen_buscada": true
+      "local": false
     },
     {
       "id": "26b92e7d611e9d51",
@@ -352,8 +664,7 @@
       "url": "https://revistamercados.com/gautier-reivindica-el-sabor-del-tomate-en-sus-nuevas-variedades-resistentes-al-rugoso/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/tomate-cherry_gautier-1_11zon-1.webp",
       "categorias": [
-        "Hortalizas",
-        "Mercados y precios"
+        "General"
       ],
       "local": false
     },
@@ -367,7 +678,7 @@
       "url": "https://revistamercados.com/manzana-de-alcobaca-igp-el-sabor-del-atlantico-y-su-apuesta-por-la-agroecologia/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/manzana-Alcobaca.png",
       "categorias": [
-        "Mercados y precios"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
@@ -382,7 +693,7 @@
       "url": "https://revistamercados.com/go-sinema-suma-esfuerzos-con-otros-13-grupos-operativos/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Javier-Aritzmendi-ZERYA-presentando-GO-SINEMA-1.webp",
       "categorias": [
-        "Mercados y precios"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
@@ -427,7 +738,7 @@
       "url": "https://revistamercados.com/los-incendios-e-inundaciones-de-2026-danaron-mas-de-250-000-hectareas-y-cerca-de-25-000-fincas/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/incendios_11zon.webp",
       "categorias": [
-        "Mercados y precios"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
@@ -512,14 +823,13 @@
       "fuente": "Phytoma",
       "origen": "Phytoma",
       "url": "https://phytoma.com/noticias/la-mosca-blanca-espinosa-de-los-citricos-se-instala-en-el-centro-de-madrid",
-      "imagen": "https://phytoma.com/wp-content/uploads/2026/01/Aleurocanthus_spiniferus_Italia.jpg",
+      "imagen": "http://phytoma.com/wp-content/uploads/2026/12/Banner-Suscribete-Newsletter-800x200_041226.jpg",
       "categorias": [
         "Cítricos",
         "Frutales",
         "Fitosanitarios"
       ],
-      "local": false,
-      "imagen_buscada": true
+      "local": false
     },
     {
       "id": "30284e6296a7733f",
@@ -587,7 +897,7 @@
       "fuente": "Phytoma",
       "origen": "Phytoma",
       "url": "https://phytoma.com/noticias/el-cebas-csic-estudia-como-mejorar-la-disponibilidad-de-fosforo-y-la-salud-del-suelo",
-      "imagen": "https://phytoma.com/wp-content/uploads/2026/12/CEBAS-SUELO.jpg",
+      "imagen": "http://phytoma.com/wp-content/uploads/2026/11/BANNER_800x200-AGROMURCIA-2027-1024x256.jpg",
       "categorias": [
         "Fertilización"
       ],
@@ -752,14 +1062,13 @@
       "fuente": "Phytoma",
       "origen": "Phytoma",
       "url": "https://phytoma.com/noticias/agroseguro-abona-20-millones-de-euros-a-los-productores-de-caqui",
-      "imagen": "https://phytoma.com/wp-content/uploads/2026/12/08.Agosto_Caqui-Valencia_20-08-26-4.jpeg",
+      "imagen": "http://phytoma.com/wp-content/uploads/2026/12/Banner-Suscribete-Newsletter-800x200_041226.jpg",
       "categorias": [
         "Frutales",
         "Fertilización",
         "Gestión de la explotación"
       ],
-      "local": false,
-      "imagen_buscada": true
+      "local": false
     },
     {
       "id": "f84a641a73b49fa1",
@@ -1070,13 +1379,12 @@
       "fuente": "Phytoma",
       "origen": "Phytoma",
       "url": "https://phytoma.com/noticias/el-ministerio-aprueba-un-plan-de-actuacion-contra-el-virus-de-la-clorosis-nervial-amarilla-de-los-citricos",
-      "imagen": "https://phytoma.com/wp-content/uploads/2026/04/CYVCV-LNR.jpg",
+      "imagen": "http://phytoma.com/wp-content/uploads/2026/11/BANNER_800x200-AGROMURCIA-2027-1024x256.jpg",
       "categorias": [
         "Cítricos",
         "Fitosanitarios"
       ],
-      "local": false,
-      "imagen_buscada": true
+      "local": false
     },
     {
       "id": "796d3b16ca02c242",
@@ -1204,12 +1512,11 @@
       "fuente": "Phytoma",
       "origen": "Phytoma",
       "url": "https://phytoma.com/noticias/intercitrus-destina-recursos-a-la-investigacion-para-mejorar-la-competitividad-y-sanidad-de-los-citricos",
-      "imagen": "https://phytoma.com/wp-content/uploads/2026/11/IVIA-Intercitrus.jpg",
+      "imagen": "http://phytoma.com/wp-content/uploads/2026/12/Banner-Suscribete-Newsletter-800x200_041226.jpg",
       "categorias": [
         "Cítricos"
       ],
-      "local": false,
-      "imagen_buscada": true
+      "local": false
     },
     {
       "id": "a5831461ab4c0656",
@@ -3938,20 +4245,6 @@
       "fuente": "Federación de Caza Región de Murcia",
       "origen": "Federación de Caza Región de Murcia",
       "url": "https://www.federacioncaza.com/mazarron-acogio-el-xxi-campeonato-autonomico-de-cetreria/?utm_source=rss&utm_medium=rss&utm_campaign=mazarron-acogio-el-xxi-campeonato-autonomico-de-cetreria",
-      "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f44f.png",
-      "categorias": [
-        "Caza"
-      ],
-      "local": false
-    },
-    {
-      "id": "548d645a84b6d71a",
-      "titulo": "🐾🏆 LA SELECCIÓN MURCIANA DE AGILITY, PRESENTE EN EL XII CAMPEONATO DE ESPAÑA",
-      "extracto": "Del 30 de octubre al 1 de noviembre, Arcos de la Frontera (Cádiz) acogió el XII Campeonato de España de Agility, en el que los…",
-      "fecha": "2026-11-04T09:24:47Z",
-      "fuente": "Federación de Caza Región de Murcia",
-      "origen": "Federación de Caza Región de Murcia",
-      "url": "https://www.federacioncaza.com/%f0%9f%90%be%f0%9f%8f%86-la-seleccion-murciana-de-agility-presente-en-el-xii-campeonato-de-espana/?utm_source=rss&utm_medium=rss&utm_campaign=%25f0%259f%2590%25be%25f0%259f%258f%2586-la-seleccion-murciana-de-agility-presente-en-el-xii-campeonato-de-espana",
       "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f44f.png",
       "categorias": [
         "Caza"
