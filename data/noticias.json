@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-03T07:23:48Z",
+  "actualizado": "2026-12-04T07:56:39Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-03T07:23:48Z",
+      "fecha": "2026-12-04T07:56:39Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -18,15 +18,386 @@
       "imagen_buscada": true
     },
     {
+      "id": "c979cbc0ad797218",
+      "titulo": "Cherry fresa, corazón invertido, San Marzano o marmandes de colores en el pódium de las especialidades con Naturinda",
+      "extracto": "Naturinda reina en el segmento de especialidades llevando los colores a los asurcados (amarillo, rosa, rojo y violeta) Otras novedades como…",
+      "fecha": "2026-12-04T07:33:47Z",
+      "fuente": "Agroauténtico",
+      "origen": "Agroauténtico",
+      "url": "https://agroautentico.com/2026/12/cherry-fresa-corazon-invertido-san-marzano-o-marmandes-de-colores-en-el-podium-de-las-especialidades-con-naturinda/",
+      "imagen": "https://agroautentico.com/wp-content/uploads/2026/12/especialidades-con-Naturinda-14-525x315.webp",
+      "categorias": [
+        "Cítricos",
+        "Hortalizas"
+      ],
+      "local": false
+    },
+    {
+      "id": "87485cfc109e9fa8",
+      "titulo": "Volumen récord de importaciones en la UE: 2,4 millones de toneladas de cítricos",
+      "extracto": "La pasada campaña citrícola experimentó “la mayor cifra de la serie histórica” en importaciones de países terceros, según el MAPA Efeagro…",
+      "fecha": "2026-12-04T07:28:38Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/volumen-record-importaciones-ue-24-millones-toneladas-citricos/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2024/01/Naranjas.jpg",
+      "categorias": [
+        "Cítricos",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "78ade68cf874927c",
+      "titulo": "DEXIRÉ F1 destaca por su seguridad y rendimiento en las principales zonas productoras de pimiento",
+      "extracto": "Sakata ha presentado Dexiré F1, su nueva variedad de pimiento california rojo para el segmento medio-tardío, ante productores y técnicos de…",
+      "fecha": "2026-12-04T06:50:33Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/dexire-f1-destaca-por-su-seguridad-y-rendimiento-en-las-principales-zonas-productoras-de-pimiento/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/DEXIRE-1-1.webp",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "04abb0c1304d0bbd",
+      "titulo": "Pimiento Sulis es el nuevo amarillo tardío de HM.Clause que se adapta a agosto",
+      "extracto": "Pimiento Sulis es la nueva variedad para el tardío amarillo de HM.Clause. Un complemento a Biblos. Y para ciclo medio Taramis e Ilusion…",
+      "fecha": "2026-12-04T04:45:15Z",
+      "fuente": "Agroauténtico",
+      "origen": "Agroauténtico",
+      "url": "https://agroautentico.com/2026/12/pimiento-sulis-es-el-nuevo-amarillo-tardio-de-hm-clause-que-se-adapta-a-agosto/",
+      "imagen": "https://agroautentico.com/wp-content/uploads/2026/12/Ricardo-Lopez-con-pimiento-Sulis-525x315.webp",
+      "categorias": [
+        "Hortalizas"
+      ],
+      "local": false
+    },
+    {
+      "id": "cb8156c1445cd73b",
+      "titulo": "El aguacate registra un crecimiento de valor del 5% en Europa",
+      "extracto": "Italia y España se posicionan como los mercados europeos con mayor potencial y crecimiento en la categoría de aguacate Óscar Orzanco…",
+      "fecha": "2026-12-03T22:40:00Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/el-aguacate-registra-un-crecimiento-de-valor-del-5-en-europa/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/12/Cristina-Tenorio01.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "0885f624a25fe03a",
+      "titulo": "Elche | Synergym abrirá un nuevo gimnasio en Elche, en la zona de Travalón, con una inversión superior al millón",
+      "extracto": "Elche: Synergym abrirá un nuevo gimnasio en Elche, en la zona de Travalón, con una inversión superior al millón",
+      "fecha": "2026-12-03T18:14:31Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/elcheplaza/synergym-abrira-un-nuevo-gimnasio-en-elche-en-la-zona-de-travalon-con-una-inversion-superior-al-millon",
+      "imagen": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-1981423.jpg",
+      "categorias": [
+        "Modernización e inversiones"
+      ],
+      "local": true,
+      "imagen_buscada": true
+    },
+    {
+      "id": "7c094e6494f38f8b",
+      "titulo": "Las exportaciones hortofrutícolas fuera de Europa crecen un 20%, pero solo representan el 3% del volumen",
+      "extracto": "Los envíos españoles a destinos extracomunitarios alcanzaron las 246.730 toneladas y generaron 341 millones de euros, con Brasil como uno…",
+      "fecha": "2026-12-03T13:03:16Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/las-exportaciones-hortofruticolas-fuera-de-europa-crecen-un-20-pero-solo-representan-el-3-del-volumen/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2023/07/puerto-cartagena.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "0f1b2a1cfe2bd853",
+      "titulo": "EuFruitBasket acerca los kakis y los kiwis al consumidor",
+      "extracto": "La campaña EuFruitBasket está llevando a cabo un total de 100 jornadas de degustación e información en 13 mercados de Madrid, Sevilla…",
+      "fecha": "2026-12-03T11:41:04Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/eufruitbasket-acerca-los-kakis-y-los-kiwis-al-consumidor/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/12/EufruitBasket.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "fe084d04d8e53e9d",
+      "titulo": "📢 Comunicado Oficial | Federación de Caza de la Región de Murcia",
+      "extracto": "The post 📢 Comunicado Oficial | Federación de Caza de la Región de Murcia appeared first on Federación de Caza de la Región de Murcia .",
+      "fecha": "2026-12-03T10:56:43Z",
+      "fuente": "Federación de Caza Región de Murcia",
+      "origen": "Federación de Caza Región de Murcia",
+      "url": "https://www.federacioncaza.com/%f0%9f%93%a2-comunicado-oficial-federacion-de-caza-de-la-region-de-murcia-3/?utm_source=rss&utm_medium=rss&utm_campaign=%25f0%259f%2593%25a2-comunicado-oficial-federacion-de-caza-de-la-region-de-murcia-3",
+      "imagen": "https://www.federacioncaza.com/wp-content/uploads/2026/12/Copia-de-Copia-de-Copia-de-Copia-de-Copia-de-NOTA-DE-PRENSA-2.png",
+      "categorias": [
+        "Caza"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "995bd31f98c2bea0",
+      "titulo": "El Ministerio abona 21,4 millones de la ayuda para la compra de fertilizantes a 8.661 agricultores: 92,5€ por hectárea en regadío y a 38,33 en secano",
+      "extracto": "El Ministerio de Agricultura, Pesca y Alimentación inicia a partir de este jueves 3 un nuevo pago de la ayuda extraordinaria para la compra…",
+      "fecha": "2026-12-03T10:28:51Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/el-ministerio-abona-214-millones-de-la-ayuda-para-la-compra-de-fertilizantes-a-8-661-agricultores-925e-por-hectarea-en-regadio-y-a-3833-en-secano/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/AYUDA-PARA-LA-COMPRA-DE-FERTILIZANTES-PAGO-MAPA-150x150.jpg",
+      "categorias": [
+        "Fertilización",
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "ee234bd1bd4e4f63",
+      "titulo": "Los jóvenes andaluces que trabajan en agricultura alcanzan el 24%, el doble de la media europea y por encima de la media nacional",
+      "extracto": "La Comunidad Autónoma andaluza tiene un escenario más favorable que la media de Europa en materia de relevo generacional, ya que el 24% de…",
+      "fecha": "2026-12-03T10:18:24Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/los-jovenes-andaluces-que-trabajan-en-agricultura-alcanzan-el-24-el-doble-de-la-media-europea-y-por-encima-de-la-media-nacional/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LOS-JOVENES-ANDALUCES-AGRICULTURADOBLE-MEDIA-EUROPEA-150x150.jpg",
+      "categorias": [
+        "Jóvenes agricultores"
+      ],
+      "local": false
+    },
+    {
+      "id": "cdab7f9744e30faa",
+      "titulo": "Varapalo europeo: denuncian que el acuerdo sobre el CBAM deja sin protección real a los agricultores frente al encarecimiento de los fertilizantes",
+      "extracto": "ASAJA lamenta el resultado de la reunión final del trílogo sobre la revisión del Mecanismo de Ajuste en Frontera por Carbono (CBAM )…",
+      "fecha": "2026-12-03T09:27:21Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/varapalo-europeo-denuncian-que-el-acuerdo-sobre-el-cbam-deja-sin-proteccion-real-a-los-agricultores-frente-al-encarecimiento-de-los-fertilizantes/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/ENCARECIMIENTO-DE-LOS-FERTILIZANTES-CBAM-ASAJA-150x150.jpg",
+      "categorias": [
+        "Fertilización"
+      ],
+      "local": false
+    },
+    {
+      "id": "a22272d242af1f3d",
+      "titulo": "Marruecos y la UE: entre los intereses geopolíticos y la defensa del productor europeo",
+      "extracto": "La relación comercial entre la Unión Europea y Marruecos lleva años generando inquietud entre los productores hortofrutícolas españoles. El…",
+      "fecha": "2026-12-03T09:19:34Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/marruecos-y-la-ue-entre-los-intereses-geopoliticos-y-la-defensa-del-productor-europeo/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/casi-1.webp",
+      "categorias": [
+        "Fitosanitarios",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "4b106ff6bb2b5bf7",
+      "titulo": "El 47% de los ganaderos afronta la renovación de sus contratos lácteos con una subida del 16% en los costes e imposiciones de precios a la baja",
+      "extracto": "La Coordinadora de Organizaciones de Agricultores y Ganaderos (COAG) denuncia la crítica situación de asfixia económica que atraviesan las…",
+      "fecha": "2026-12-03T09:14:31Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/el-47-de-los-ganaderos-afronta-la-renovacion-de-sus-contratos-lacteos-con-una-subida-del-16-en-los-costes-e-imposiciones-de-precios-a-la-baja/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/RENOVACION-DE-LOS-CONTRATOS-LACTEOS-A-LA-BAJA-COAG-150x150.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "2e207426d92e4395",
+      "titulo": "Programas de actuación para zonas vulnerables a la contaminación por nitratos de origen agrario en Murcia",
+      "extracto": "La tramitación finaliza con esta orden tras obtener el visto bueno de los consejos consultivos y los dictámenes del Consejo Económico y…",
+      "fecha": "2026-12-03T09:11:25Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/programas-de-actuacion-para-zonas-vulnerables-a-la-contaminacion-por-nitratos-de-origen-agrario-en-murcia/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/12/Estacion.jpg",
+      "categorias": [
+        "Fertilización"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "d0d32e356dd0ea0c",
+      "titulo": "Solicitan a la Confederación Hidrográfica del Segura el levantamiento de las medidas cautelares en el Campo de Cartagena",
+      "extracto": "COAG Murcia ha solicitado por escrito al presidente de la Confederación Hidrográfica del Segura (CHS), Mario Urrea, el levantamiento de las…",
+      "fecha": "2026-12-03T08:59:42Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/solicitan-a-la-confederacion-hidrografica-del-segura-el-levantamiento-de-las-medidas-cautelares-en-el-campo-de-cartagena/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LEVANTAMIENTO-DE-LAS-MEDIDAS-CAUTELARES-CHS-CARTAGENA-COAG-MURCIA-150x150.jpg",
+      "categorias": [
+        "Fertilización"
+      ],
+      "local": false
+    },
+    {
+      "id": "8ebe28605add50df",
+      "titulo": "La constante realidad que no cesa: alertan del fuerte incremento de importaciones de Mercosur y reclaman mecanismos de protección",
+      "extracto": "Unión de Uniones, ante la celebración este jueves 3 en Montevideo (Uruguay) del primer Consejo de Comercio UE-Mercosur, hace una valoración…",
+      "fecha": "2026-12-03T08:57:31Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/la-constante-realidad-que-no-cesa-alertan-del-fuerte-incremento-de-importaciones-de-mercosur-y-reclaman-mecanismos-de-proteccion/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/MECANISMOS-DE-PROTECCION-MERCOSUR-UNION-UNIONES-150x150.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "84250796d7f850be",
+      "titulo": "La reforma de la PAC deja pendientes cuestiones clave para el sector hortofrutícola",
+      "extracto": "Fepex reclama una financiación estable para garantizar la competitividad del sector hortofrutícola en la futura PAC Efeagro. La federación…",
+      "fecha": "2026-12-03T08:11:56Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/la-reforma-de-la-pac-deja-pendientes-cuestiones-clave-para-el-sector-hortofruticola/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/02/Campos-768x421-1.jpg",
+      "categorias": [
+        "PAC y ayudas"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "f489e4d84b07c392",
+      "titulo": "La Federación de Caza atiende a más de 300 cazadores en las reuniones comarcales celebradas en la provincia de Castellón",
+      "extracto": "La delegación provincial ha recorrido seis localidades durante los meses de octubre y noviembre para acercar la actualidad de la entidad…",
+      "fecha": "2026-12-03T08:09:29Z",
+      "fuente": "Federación de Caza Comunidad Valenciana",
+      "origen": "Federación de Caza Comunidad Valenciana",
+      "url": "https://federacioncazacv.com/prensa/federacion-caza-atiende-mas-300-cazadores-reuniones-comarcales-castellon/",
+      "imagen": "https://federacioncazacv.com/wp-content/uploads/2026/12/nota.jpeg",
+      "categorias": [
+        "Caza"
+      ],
+      "local": false
+    },
+    {
+      "id": "2c7e5b45a08d3ab3",
+      "titulo": "Temu y ASAJA se alían para impulsar la digitalización del sector agrario y acercar sus productos a los consumidores y acceder a nuevos mercados",
+      "extracto": "Temu, plataforma global de comercio electrónico, y ASAJA han firmado un memorando de entendimiento (MoU, por sus siglas en inglés) para…",
+      "fecha": "2026-12-03T07:56:53Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/temu-y-asaja-se-alian-para-impulsar-la-digitalizacion-del-sector-agrario-y-acercar-sus-productos-a-los-consumidores-y-acceder-a-nuevos-mercados/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/TEMU-Y-ASAJA-ACUERDO-150x150.jpg",
+      "categorias": [
+        "Modernización e inversiones",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "024ee7e42285d898",
+      "titulo": "El consejo de la UE aprueba la simplificación normativa para fertilizantes",
+      "extracto": "El Consejo de la Unión Europea ha aprobado el nuevo reglamento que simplifica y agiliza la normativa aplicable a los productos…",
+      "fecha": "2026-12-03T07:39:00Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/el-consejo-de-la-ue-aprueba-la-simplificacion-normativa-para-fertilizantes",
+      "imagen": "https://phytoma.com/wp-content/uploads/2026/01/AEFA_ETIQUETADO_DIGITAL_070324-1.jpg",
+      "categorias": [
+        "Fertilización"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
       "id": "008a0bdb5369f6ce",
       "titulo": "Portavoz impulsa la transformación de DELSO",
       "extracto": "Cuando una empresa cambia, su marca también necesita reflejarlo. Ese era el reto de DELSO, compañía vinculada a la nutrición vegetal que ha…",
-      "fecha": "2026-12-03T06:59:41Z",
+      "fecha": "2026-12-03T07:01:41Z",
       "fuente": "Revista Mercados",
       "origen": "Revista Mercados",
       "url": "https://revistamercados.com/portavoz-impulsa-la-transformacion-de-delso/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/DelsoXPortavoz.webp",
       "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "26b92e7d611e9d51",
+      "titulo": "Gautier reivindica el sabor en sus nuevas variedades resistentes al rugoso",
+      "extracto": "Guada Quesada Gautier Semences ha celebrado sus Discovery Days en Níjar (Almería), una jornada a la que hemos asistido para conocer de…",
+      "fecha": "2026-12-03T07:00:51Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/gautier-reivindica-el-sabor-del-tomate-en-sus-nuevas-variedades-resistentes-al-rugoso/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/tomate-cherry_gautier-1_11zon-1.webp",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "cf5ec938d934706a",
+      "titulo": "Manzana de Alcobaça IGP: el sabor del Atlántico y su apuesta por la agroecología",
+      "extracto": "En el oeste de Portugal, entre la influencia del océano Atlántico y las sierras de la región, se produce la Manzana de Alcobaça IGP…",
+      "fecha": "2026-12-03T06:58:16Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/manzana-de-alcobaca-igp-el-sabor-del-atlantico-y-su-apuesta-por-la-agroecologia/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/manzana-Alcobaca.png",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "be7ea341cf0af5ee",
+      "titulo": "GO SINEMA suma esfuerzos con otros 13 Grupos Operativos",
+      "extracto": "El Centro Tecnológico Nacional Agroalimentario Extremadura (CTAEX) reunió el pasado 24 de noviembre a 14 Grupos Operativos, entre ellos GO…",
+      "fecha": "2026-12-03T06:57:47Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/go-sinema-suma-esfuerzos-con-otros-13-grupos-operativos/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Javier-Aritzmendi-ZERYA-presentando-GO-SINEMA-1.webp",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "91b9a59947001349",
+      "titulo": "Brasil impulsa las exportaciones hortofrutícolas fuera de Europa",
+      "extracto": "Las exportaciones españolas de frutas y hortalizas a destinos situados fuera de Europa evolucionaron de forma más dinámica que el conjunto…",
+      "fecha": "2026-12-03T06:55:46Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/brasil-impulsa-las-exportaciones-hortofruticolas-fuera-de-europa/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Fepex-exportaciones.jpg",
+      "categorias": [
+        "Hortalizas",
         "Mercados y precios"
       ],
       "local": false,
@@ -45,6 +416,21 @@
         "PAC y ayudas"
       ],
       "local": false
+    },
+    {
+      "id": "df71ffae98176b77",
+      "titulo": "Los incendios e inundaciones dañaron más de 250.000 ha y cerca de 25.000 fincas",
+      "extracto": "El Colegio de Registradores ha presentado en el Congreso Nacional del Medio Ambiente (CONAMA) su propuesta en materia de emergencias y…",
+      "fecha": "2026-12-03T06:45:38Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/los-incendios-e-inundaciones-de-2026-danaron-mas-de-250-000-hectareas-y-cerca-de-25-000-fincas/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/incendios_11zon.webp",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
     },
     {
       "id": "682290766681edeb",
@@ -85,9 +471,7 @@
       "url": "https://agroinformacion.com/el-sector-no-puede-aguantar-mas-aconsejaran-a-los-agricultores-extremenos-no-sembrar-tomate-si-no-se-garantiza-la-rentabilidad-del-cultivo/",
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/NO-SEMBRAR-TOMATE-BAJOS-PRECIOS-APAG-EXTREMADURA-AGRYPGA-150x150.jpg",
       "categorias": [
-        "Hortalizas",
-        "Fitosanitarios",
-        "Mercados y precios"
+        "Hortalizas"
       ],
       "local": false
     },
@@ -147,9 +531,7 @@
       "url": "https://agroinformacion.com/se-mantiene-el-pulso-con-el-consejero-de-agricultura-de-cyl-al-denunciar-que-no-tienen-conocimiento-del-proceso-de-interlocucion-anunciado/",
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/PROCESO-DE-INTERLOCUCION-ASAJA-LEON-150x150.jpg",
       "categorias": [
-        "Fertilización",
-        "PAC y ayudas",
-        "Mercados y precios"
+        "General"
       ],
       "local": false
     },
@@ -163,8 +545,7 @@
       "url": "https://agroinformacion.com/queda-la-esperanza-de-que-el-cambio-politico-sea-para-mejor/",
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/QUE-EL-CAMBIO-POLITICO-SEA-PARA-MEJOR-J-A-TURRADO-150x150.jpg",
       "categorias": [
-        "PAC y ayudas",
-        "Mercados y precios"
+        "General"
       ],
       "local": false
     },
@@ -222,8 +603,7 @@
       "url": "https://revistamercados.com/capgen-seeds-presenta-robroy-su-nueva-apuesta-en-tomate-coctel-en-ramo-para-ciclos-largos/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/robroy.webp",
       "categorias": [
-        "Hortalizas",
-        "Mercados y precios"
+        "Hortalizas"
       ],
       "local": false
     },
@@ -237,8 +617,7 @@
       "url": "https://revistamercados.com/andalucia-preve-un-127-mas-de-citricos-pese-al-retraso-de-la-campana/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Naranjas-brillantes-bajo-el-solેદ-1.webp",
       "categorias": [
-        "Cítricos",
-        "Mercados y precios"
+        "Cítricos"
       ],
       "local": false,
       "imagen_buscada": true
@@ -253,8 +632,7 @@
       "url": "https://revistamercados.com/agroponiente-reivindica-el-origen-del-tomate-raf-de-almeria/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Agroponiente_Tomate_RAF_Origen_Almeria_.webp",
       "categorias": [
-        "Hortalizas",
-        "Mercados y precios"
+        "Hortalizas"
       ],
       "local": false,
       "imagen_buscada": true
@@ -284,7 +662,7 @@
       "url": "https://revistamercados.com/interpoma-cierra-con-exito-2026-y-se-traslada-a-china-en-2027/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Interpoma-25.11.2026-Ph.FieraMesse-Parisi-Prisma-2-1_11zon.webp",
       "categorias": [
-        "Mercados y precios"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
@@ -299,7 +677,7 @@
       "url": "https://revistamercados.com/torres-y-xexprimir-se-unen-para-impulsar-los-zumos-100-frescos-en-espana/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/torres_11zon.webp",
       "categorias": [
-        "Mercados y precios"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
@@ -315,8 +693,7 @@
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/08.Agosto_Caqui-Valencia_20-08-26-4_11zon.webp",
       "categorias": [
         "Frutales",
-        "Gestión de la explotación",
-        "Mercados y precios"
+        "Gestión de la explotación"
       ],
       "local": false,
       "imagen_buscada": true
@@ -346,8 +723,7 @@
       "url": "https://revistamercados.com/fepex-reclama-un-marco-normativo-que-garantice-la-competitividad-hortofruticola/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/fepex1_11zon.webp",
       "categorias": [
-        "PAC y ayudas",
-        "Mercados y precios"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
@@ -1523,7 +1899,7 @@
       "url": "https://phytoma.com/noticias/agromurcia-2027-responde-al-desafio-de-producir-mas-con-menos-herramientas",
       "imagen": "https://phytoma.com/wp-content/uploads/2026/11/AGROMURCIA27-imagen-portada-noticia.png",
       "categorias": [
-        "Riego y agua"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
