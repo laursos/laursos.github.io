@@ -28,22 +28,20 @@ FICHA = "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/{}"
 HEADERS = {"User-Agent": "Mozilla/5.0 (aviso de ayudas agrarias; GitHub Actions)", "Accept": "application/json"}
 
 FINALIDAD_AGRICULTURA = 12
-REGIONES = {54: "Comunitat Valenciana", 55: "Provincia de Alicante"}
-MURCIA = 72  # Murcia: solo lo que afecte a la zona limítrofe con la Vega Baja
+REGIONES = {54: "Comunitat Valenciana", 55: "Provincia de Alicante", 72: "Región de Murcia"}
 
-# Zona de trabajo: provincia de Alicante, sobre todo Vega Baja, Elche y Crevillent
+# Zona de trabajo: provincia de Alicante y Región de Murcia
 ZONA = re.compile(
     r"vega baja|bajo segura|orihuela|callosa|almorad|dolores|catral|\bcox\b|redov[aá]n|rafal|benej[uú]zar|"
     r"benferri|bigastro|jacarilla|algorfa|daya|formentera del segura|rojales|guardamar|torrevieja|"
     r"pilar de la horadada|san fulgencio|benij[oó]far|granja de rocamora|albatera|san isidro|"
-    r"crevillen|elche|\belx\b|alicante|alacant|segura", re.I)
-# Murcia limítrofe con la Vega Baja
-LIMITROFE = re.compile(r"vega baja|vega media|beniel|santomera|abanilla|fortuna|r[ií]o segura|bajo segura", re.I)
+    r"crevillen|elche|\belx\b|alicante|alacant|segura|"
+    r"murcia|cartagena|lorca|molina de segura|alhama|totana|mazarr[oó]n|[aá]guilas|cieza|jumilla|yecla|caravaca|mula\b|campo de cartagena|mar menor|torre.pacheco|san javier|fuente [aá]lamo|las torres de cotillas|alcantarilla|vega media|beniel|santomera|abanilla|fortuna", re.I)
 # Ayudas de la Generalitat limitadas a otras comarcas (se descartan si no citan la zona)
 OTRAS_ZONAS = re.compile(
     r"provincia de val[eè]ncia|provincia de castell|castell[oó]n|huerta de val|horta de val|l'horta|"
     r"albufera|arroz|arr[oò]s|ribera|safor|maestrat|els ports|vall d'albaida|requena|utiel", re.I)
-# Entidades locales de interés (Diputación y municipios de la zona)
+# Entidades locales de interés (Diputación de Alicante y municipios de Alicante y Murcia)
 LOCALES = re.compile(r"diputaci[oó]n.*alicante|diputaci[oó]n.*alacant|" + ZONA.pattern, re.I)
 DIAS_BUSQUEDA = 150      # convocatorias publicadas en los últimos N días
 DIAS_SIN_FECHA = 45      # cuánto se muestra una convocatoria con plazo solo en texto
@@ -141,14 +139,6 @@ def candidatas():
         for palabra in ("caza", "cinegética") + SINIESTROS:
             for c in _buscar(descripcion=palabra, regiones=region):
                 add(c, nombre)
-    # Murcia: solo siniestros o ayudas que citen la zona limítrofe con la Vega Baja
-    for c in _buscar(finalidad=FINALIDAD_AGRICULTURA, regiones=MURCIA):
-        if LIMITROFE.search(c.get("descripcion") or ""):
-            add(c, "Región de Murcia (zona limítrofe)")
-    for palabra in SINIESTROS:
-        for c in _buscar(descripcion=palabra, regiones=MURCIA):
-            if LIMITROFE.search(c.get("descripcion") or ""):
-                add(c, "Región de Murcia (zona limítrofe)")
     # Estado: maquinaria, jóvenes, modernización, seguros... y siniestros solo si citan la zona
     for c in _buscar(finalidad=FINALIDAD_AGRICULTURA):
         if c.get("nivel1") == "ESTATAL":
@@ -164,7 +154,7 @@ def candidatas():
             continue
         if c.get("nivel1") == "LOCAL" and not LOCALES.search(organo):
             continue
-        if c.get("nivel1") == "AUTONOMICA" and OTRAS_ZONAS.search(txt) and not ZONA.search(txt):
+        if c["_ambito"] != "Región de Murcia" and c.get("nivel1") == "AUTONOMICA" and OTRAS_ZONAS.search(txt) and not ZONA.search(txt):
             continue
         siniestro = re.search(CATEGORIAS[0][1], txt, re.I)
         if c["_ambito"] == "Estatal" and siniestro and not (ZONA.search(txt) or re.search(r"valenciana", txt, re.I)):

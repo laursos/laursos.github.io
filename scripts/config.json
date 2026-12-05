@@ -83,8 +83,7 @@
       "categoria_por_defecto": "General",
       "solo_si_contiene": [
         "Agua, Agricultura, Ganadería y Pesca"
-      ],
-      "solo_zona": true
+      ]
     },
     {
       "nombre": "Valencia Fruits",
@@ -146,7 +145,8 @@
         "valencian",
         "alicante",
         "alacant",
-        "comunitat"
+        "comunitat",
+        "murcia"
       ]
     }
   ],
@@ -346,7 +346,7 @@
   "_ayuda": "Palabras clave: sin asterisco = palabra exacta; con * al final = cualquier palabra que empiece así. Una noticia recibe TODAS las categorías que coincidan; si no coincide ninguna, recibe 'General'.",
   "_ayuda_exclusion": "excluir_si_contiene: noticias que se descartan (salvo si son de Caza). ignorar_frases: textos que se borran antes de comprobar (nombres de ministerios/consejerías que incluyen 'Pesca').",
   "_ayuda_fuentes": "descartar_general: true = solo se guardan las noticias que encajan en algún tema (para medios generalistas). max_noticias limita cuántas se leen de esa fuente en cada actualización.",
-  "_ayuda_zona": "solo_zona: true = de esa fuente solo entran noticias que citen la zona (Vega Baja, Elche, Crevillent, provincia de Alicante o Murcia limítrofe).",
+  "_ayuda_zona": "solo_zona: true = de esa fuente solo entran noticias que citen la zona (provincia de Alicante o Región de Murcia).",
   "_ayuda_contiene": "contiene_alguna: solo entran noticias de esa fuente que incluyan alguna de esas palabras.",
   "_ayuda_oficial": "solo_enlace_oficial: true = la fuente solo sirve de aviso; se abre su noticia, se busca el enlace a la publicación oficial (DOGV, BOE, BORM, BDNS, GVA, MAPA...) y se muestra ese enlace. Si no hay enlace oficial, la noticia no se publica.",
   "_ayuda_filtros": "solo_categorias: solo entran noticias de esos temas. excluir_palabras: expresión con palabras que descartan la noticia (separadas por |).",

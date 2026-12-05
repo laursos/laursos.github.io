@@ -58,13 +58,14 @@ def categorizar(texto, categorias, por_defecto, siempre=None):
     return encontradas or [por_defecto]
 
 
-# Zona de trabajo: provincia de Alicante (sobre todo Vega Baja, Elche y Crevillent)
-# y Murcia limítrofe. Una noticia de siniestros fuera de la zona no se destaca.
+# Zona de trabajo: provincia de Alicante y Región de Murcia.
+# Una noticia de siniestros fuera de la zona no se destaca.
 ZONA = re.compile(
     r"vega baja|bajo segura|orihuela|callosa|almorad|dolores|catral|\bcox\b|redov[aá]n|rafal|benej[uú]zar|"
     r"benferri|bigastro|jacarilla|algorfa|daya|formentera del segura|rojales|guardamar|torrevieja|"
     r"pilar de la horadada|san fulgencio|benij[oó]far|granja de rocamora|albatera|san isidro|"
-    r"crevillen|elche|\belx\b|alicante|alacant|r[ií]o segura|beniel|santomera|abanilla|fortuna",
+    r"crevillen|elche|\belx\b|alicante|alacant|r[ií]o segura|"
+    r"murcia|cartagena|lorca|molina de segura|alhama|totana|mazarr[oó]n|[aá]guilas|cieza|jumilla|yecla|caravaca|mula\b|campo de cartagena|mar menor|torre.pacheco|san javier|fuente [aá]lamo|las torres de cotillas|alcantarilla|vega media|beniel|santomera|abanilla|fortuna",
     re.I)
 
 
