@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-05T07:48:24Z",
+  "actualizado": "2026-12-05T20:30:48Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-05T07:48:24Z",
+      "fecha": "2026-12-05T20:30:48Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -15,6 +15,21 @@
         "PAC y ayudas"
       ],
       "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "d573fca63f2167e4",
+      "titulo": "Alicante | Extinguido el incendio que ha obligado a desalojar el hotel Gran Sol de Alicante",
+      "extracto": "Alicante: Extinguido el incendio que ha obligado a desalojar el hotel Gran Sol de Alicante",
+      "fecha": "2026-12-05T18:05:11Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/alicante/un-incendio-en-el-hotel-gran-sol-obliga-a-cortar-la-rambla-y-la-calle-san-fernando-de-alicante",
+      "imagen": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-1982989.jpg",
+      "categorias": [
+        "Daños y siniestros"
+      ],
+      "local": true,
       "imagen_buscada": true
     },
     {
@@ -75,22 +90,6 @@
         "Hortalizas"
       ],
       "local": false
-    },
-    {
-      "id": "0e243cb09658ffa5",
-      "titulo": "AVA-Asaja denuncia las ofertas abusivas de Lidl, Aldi y Edeka en Alemania con mandarinas y naranjas españolas",
-      "extracto": "La organización agraria considera que con esos precios de venta en destino es imposible cubrir los costes de todos los eslabones de la…",
-      "fecha": "2026-12-04T11:49:52Z",
-      "fuente": "Valencia Fruits",
-      "origen": "Valencia Fruits",
-      "url": "https://valenciafruits.com/ava-asaja-denuncia-las-ofertas-abusivas-de-lidl-aldi-y-edeka-en-alemania-con-mandarinas-y-naranjas-espanolas/",
-      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/12/Alemania_mandarinas.jpg",
-      "categorias": [
-        "Cítricos",
-        "Mercados y precios"
-      ],
-      "local": false,
-      "imagen_buscada": true
     },
     {
       "id": "14e22a5dd7943b9b",
@@ -436,6 +435,22 @@
         "Hortalizas"
       ],
       "local": false
+    },
+    {
+      "id": "0e243cb09658ffa5",
+      "titulo": "AVA-Asaja denuncia las ofertas abusivas de Lidl, Aldi y Edeka en Alemania con mandarinas y naranjas españolas",
+      "extracto": "La organización agraria considera que con esos precios de venta en destino es imposible cubrir los costes de todos los eslabones de la…",
+      "fecha": "2026-12-04T04:28:00Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/ava-asaja-denuncia-las-ofertas-abusivas-de-lidl-aldi-y-edeka-en-alemania-con-mandarinas-y-naranjas-espanolas/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/12/Alemania_mandarinas.jpg",
+      "categorias": [
+        "Cítricos",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
     },
     {
       "id": "cb8156c1445cd73b",
@@ -4262,20 +4277,6 @@
       "origen": "Federación de Caza Región de Murcia",
       "url": "https://www.federacioncaza.com/%e2%9a%a0%ef%b8%8f-nuevas-restricciones-a-la-caza-en-espana-castilla-y-leon-otro-territorio-afectado/?utm_source=rss&utm_medium=rss&utm_campaign=%25e2%259a%25a0%25ef%25b8%258f-nuevas-restricciones-a-la-caza-en-espana-castilla-y-leon-otro-territorio-afectado",
       "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f4e2.png",
-      "categorias": [
-        "Caza"
-      ],
-      "local": false
-    },
-    {
-      "id": "0ca493a2534d9ef8",
-      "titulo": "MAZARRÓN ACOGIÓ EL XXI CAMPEONATO AUTONÓMICO DE CETRERÍA",
-      "extracto": "El pasado fin de semana, Mazarrón se convirtió en punto de encuentro para los amantes de la cetrería con la celebración del XXI Campeonato…",
-      "fecha": "2026-11-05T08:24:44Z",
-      "fuente": "Federación de Caza Región de Murcia",
-      "origen": "Federación de Caza Región de Murcia",
-      "url": "https://www.federacioncaza.com/mazarron-acogio-el-xxi-campeonato-autonomico-de-cetreria/?utm_source=rss&utm_medium=rss&utm_campaign=mazarron-acogio-el-xxi-campeonato-autonomico-de-cetreria",
-      "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f44f.png",
       "categorias": [
         "Caza"
       ],
