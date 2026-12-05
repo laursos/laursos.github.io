@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-04T20:52:06Z",
+  "actualizado": "2026-12-05T07:48:24Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-04T20:52:06Z",
+      "fecha": "2026-12-05T07:48:24Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -15,6 +15,36 @@
         "PAC y ayudas"
       ],
       "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "f478f5af59a42a64",
+      "titulo": "AVA-Asaja cifra los daños agrarios de la DANA Adam a 45 millones",
+      "extracto": "Los desperfectos en infraestructuras agrarias suponen el capítulo principal de pérdidas económicas con 30 millones Valencia Fruits…",
+      "fecha": "2026-12-05T06:45:00Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/ava-asaja-cifra-danyos-agrarios-dana-adam-45-millones/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/12/ava_dana_adam.jpeg",
+      "categorias": [
+        "Daños y siniestros"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "f5a571e8aa063160",
+      "titulo": "Empresas | Tres sociedades de inversión se sitúan al frente de Neural Assets, una nueva tecnológica en Alicante",
+      "extracto": "Empresas: Tres sociedades de inversión se sitúan al frente de Neural Assets, una nueva tecnológica en Alicante",
+      "fecha": "2026-12-05T05:00:06Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/empresas/tres-sociedades-de-inversion-se-situan-al-frente-de-neural-assets-una-nueva-tecnologica-en-alicante",
+      "imagen": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-1786486.jpg",
+      "categorias": [
+        "Modernización e inversiones"
+      ],
+      "local": true,
       "imagen_buscada": true
     },
     {
