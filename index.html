@@ -152,11 +152,6 @@ section.soft{background:var(--lm-gray-50)}
 .form button{background:var(--lm-green);color:#fff;border:0;padding:13px;border-radius:8px;font-family:var(--font-display);font-weight:700;font-size:14px;cursor:pointer}
 .form button:hover{background:var(--lm-green-dark)}
 /* FOOTER + SPONSORS */
-.sponsors{background:var(--lm-gray-50);border-top:1px solid var(--line-2);padding:28px 0}
-.sponsors .k{font-family:var(--font-display);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--lm-gray-500);text-align:center;font-weight:700}
-.sponsors .logos{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:16px}
-.sponsors .logos>div{width:150px;height:64px}
-body.no-sponsors .sponsors{display:none}
 footer{background:var(--lm-black);color:rgba(255,255,255,.8);padding:26px 0;text-align:center;font-size:12px;display:flex;flex-direction:column;gap:8px}
 footer .legal{display:flex;justify-content:center;gap:8px 22px;flex-wrap:wrap}
 footer .legal a{color:#fff;text-decoration:underline;text-underline-offset:3px}footer .legal a:hover{color:var(--lm-green)}
@@ -521,7 +516,7 @@ button.op-btn{border:0;cursor:pointer}
 @media (max-width:760px){.otros-l{grid-template-columns:1fr}}
 </style>
 </head>
-<body class="no-sponsors">
+<body>
 
 <header class="hdr"><div class="wrap">
   <a class="brand" href="#sobre" title="Sobre mí"><img class="brand-logo" src="./img/logo-isotipo-recorte.png" alt="Logotipo de Laura Muñoz Socorro" style="width:54px;height:67px"><span class="pipe"></span><span><span class="n" style="display:block">Laura Muñoz Socorro</span><span class="r">Ingeniera Técnica Agrícola</span></span></a>
@@ -653,11 +648,6 @@ button.op-btn{border:0;cursor:pointer}
     <p class="f-estado" id="f-estado" role="status" aria-live="polite" hidden></p>
   </form>
 </div></section>
-
-<div class="sponsors"><div class="wrap">
-  <div class="k">Colaboradores</div>
-  <div class="logos"><div><image-slot id="sp-1" placeholder="Logo 1" fit="contain"></image-slot></div><div><image-slot id="sp-2" placeholder="Logo 2" fit="contain"></image-slot></div><div><image-slot id="sp-3" placeholder="Logo 3" fit="contain"></image-slot></div><div><image-slot id="sp-4" placeholder="Logo 4" fit="contain"></image-slot></div></div>
-</div></div>
 
 <section class="opiniones" id="opiniones"><div class="wrap">
   <div class="sv-head"><div class="eyebrow">Opiniones</div><h2 class="sv-h">Lo que dicen mis clientes</h2></div>
@@ -891,9 +881,6 @@ document.querySelectorAll('.tile').forEach(t=>{const g=t.querySelector('.go');if
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
-/* Sponsors: hidden until enabled. Activar: añade ?patrocinadores=1 a la URL o ejecuta lmSponsors(true) */
-window.lmSponsors=on=>{localStorage.setItem('lm-sponsors',on?'1':'0');document.body.classList.toggle('no-sponsors',!on)};
-if(new URLSearchParams(location.search).get('patrocinadores')==='1'||localStorage.getItem('lm-sponsors')==='1')document.body.classList.remove('no-sponsors');
 </script>
 <script>/* Botón volver arriba: aparece al bajar */(function(){var b=document.getElementById("to-top");if(!b)return;function u(){b.classList.toggle("show",window.scrollY>window.innerHeight*0.8)}window.addEventListener("scroll",u,{passive:true});u();})();</script>
 <script src="./js/carrusel-noticias.js" defer></script>
