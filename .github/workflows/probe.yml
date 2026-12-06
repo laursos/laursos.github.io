@@ -1,0 +1,15 @@
+name: probe
+on:
+  push:
+    branches: [probe]
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - shell: bash {0}
+        run: |
+          for d in lauramsagricola.es lauramsagricola.com laurams-agricola.es laurams.es laurams.com lauramunozagricola.es lauramunoz-agricola.es lmsagricola.es lmsagricola.com lauramunozsocorro.es; do
+            ns=$(dig +short NS $d | head -1); soa=$(dig +short SOA $d | head -1); a=$(dig +short A $d | head -1)
+            echo "DOM $d | NS=${ns:-none} | SOA=${soa:+yes} | A=${a:-none}"
+          done
+          whois lauramsagricola.com 2>/dev/null | grep -iE "No match|Domain Name|Creation" | head -3
