@@ -94,6 +94,27 @@ POLITICA = re.compile(
     r"tellado|abascal|elecciones|campaña electoral|votar|mitin|candidat", re.I)
 
 
+_INTERES = None
+
+
+def es_de_interes(texto, categorias_noticia, cfg):
+    """Filtro de utilidad para los clientes (ayudas, plazos, seguros, siniestros, normativa...)."""
+    global _INTERES
+    ic = cfg.get("interes_clientes")
+    if not ic:
+        return True
+    if _INTERES is None:
+        comp = lambda k: re.compile("|".join(f"(?:{x})" for x in ic.get(k, [])) or "(?!x)x", re.I)
+        _INTERES = {k: comp(k) for k in ("incluir", "incluir_caza", "excluir", "otras_regiones", "zona_propia")}
+    t = texto
+    if _INTERES["excluir"].search(t):
+        return False
+    if _INTERES["otras_regiones"].search(t) and not _INTERES["zona_propia"].search(t):
+        return False
+    clave = "incluir_caza" if "Caza" in categorias_noticia else "incluir"
+    return bool(_INTERES[clave].search(t))
+
+
 def es_excluida(texto, categorias_noticia, exclusion):
     if POLITICA.search(texto):  # la web es técnica y neutral: nada de política de partidos
         return True
@@ -233,6 +254,8 @@ def leer_fuente(fuente, categorias, cfg, exclusion=None):
         if es_excluida(f"{titulo} {resumen}", cats, exclusion):
             continue
         cats, local = aplicar_zona(f"{titulo} {resumen}", cats)
+        if not es_de_interes(f"{titulo} {resumen}", cats, cfg):
+            continue
         # Fuentes de fuera de la zona (p. ej. Murcia): solo lo que afecte a la zona
         if fuente.get("solo_zona") and not local:
             continue
@@ -320,6 +343,8 @@ def main():
     def sigue_valida(n):
         f = por_nombre.get(n.get("origen", n.get("fuente")), {})
         txt = f"{n.get('titulo','')} {n.get('extracto','')}".lower()
+        if not es_de_interes(txt, n.get("categorias", []), cfg):
+            return False
         if f.get("contiene_alguna") and not any(w.lower() in txt for w in f["contiene_alguna"]):
             return False
         if f.get("solo_categorias") and not set(n["categorias"]) & set(f["solo_categorias"]):
