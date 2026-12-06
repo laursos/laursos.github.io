@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-06T07:35:50Z",
+  "actualizado": "2026-12-06T20:32:43Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-06T07:35:50Z",
+      "fecha": "2026-12-06T20:32:43Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -16,6 +16,50 @@
       ],
       "local": false,
       "imagen_buscada": true
+    },
+    {
+      "id": "4a705ac967bcbff1",
+      "titulo": "Begoña García Bernal: “Producir alimentos cerca de donde se consumen es una fortaleza estratégica”",
+      "extracto": "La secretaria de Estado de Agricultura y Alimentación destaca el papel del producto de kilómetro 0, la recuperación de tierras agrícolas y…",
+      "fecha": "2026-12-06T20:27:43Z",
+      "fuente": "MAPA",
+      "origen": "MAPA",
+      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a-bernal---producir-alimentos-cerca-de-donde-se-consumen-es-una-fortaleza-estrat-gica-/afde732c-7a85-401c-82bf-2b4cb05a09a8",
+      "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/altos-cargos/begona-garcia-bernal/08-06-2026-b-garcia-baleares---1-.jpg/jcr:content/08.06.2026%20B%20Garcia%20Baleares%20%20(1).jpg",
+      "categorias": [
+        "Jóvenes agricultores"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "40f41b3e5232a5f2",
+      "titulo": "Intercitrus lanza una campaña de promoción en Reino Unido",
+      "extracto": "La interprofesional invierte más de 500.000 euros de fondos propios en una campaña de ‘choque’ en el mercado británico Valencia Fruits…",
+      "fecha": "2026-12-06T09:26:28Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/intercitrus-lanza-una-campana-de-promocion-en-reino-unido/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/12/Intercitrus.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "49c25f80599046f4",
+      "titulo": "Día Mundial del Suelo: la mejora de su salud se ha convertido en uno de los factores clave para garantizar el futuro de la agricultura",
+      "extracto": "La ONU celebra el 5 de diciembre el Día Mundial del Suelo y la agricultura es cada vez más consciente de la importancia de conservar su…",
+      "fecha": "2026-12-06T09:03:06Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/dia-mundial-del-suelo-la-mejora-de-su-salud-se-ha-convertido-en-uno-de-los-factores-clave-para-garantizar-el-futuro-de-la-agricultura/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/DIA-MUNDIAL-DEL-SUELO-150x150.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false
     },
     {
       "id": "619a1cc7e25dca31",
@@ -89,20 +133,6 @@
       "categorias": [
         "Hortalizas",
         "Mercados y precios"
-      ],
-      "local": false
-    },
-    {
-      "id": "156e9bf9ea4fb713",
-      "titulo": "El campo español se va a Bruselas porque ahora «es el momento de apretar en la UE para lograr que no se recorte la PAC»",
-      "extracto": "Las instituciones europeas bullen de actividad para definir el presupuesto de la Unión Europea para los próximos años. Por ello, la…",
-      "fecha": "2026-12-04T08:51:50Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/el-campo-espanol-se-va-a-bruselas-porque-ahora-es-el-momento-de-apretar-en-la-ue-para-lograr-que-no-se-recorte-la-pac/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LOGRAR-QUE-NO-SE-RECORTE-LA-PAC-UPA-150x150.jpg",
-      "categorias": [
-        "PAC y ayudas"
       ],
       "local": false
     },
@@ -629,20 +659,6 @@
       ],
       "local": true,
       "imagen_buscada": true
-    },
-    {
-      "id": "5393c92316c1cf27",
-      "titulo": "⚠️ NUEVAS RESTRICCIONES A LA CAZA EN ESPAÑA: CASTILLA Y LEÓN, OTRO TERRITORIO AFECTADO",
-      "extracto": "La situación que atraviesa el sector cinegético en España vuelve a generar preocupación. Tras lo sucedido recientemente en la Comunidad de…",
-      "fecha": "2026-11-06T09:50:59Z",
-      "fuente": "Federación de Caza Región de Murcia",
-      "origen": "Federación de Caza Región de Murcia",
-      "url": "https://www.federacioncaza.com/%e2%9a%a0%ef%b8%8f-nuevas-restricciones-a-la-caza-en-espana-castilla-y-leon-otro-territorio-afectado/?utm_source=rss&utm_medium=rss&utm_campaign=%25e2%259a%25a0%25ef%25b8%258f-nuevas-restricciones-a-la-caza-en-espana-castilla-y-leon-otro-territorio-afectado",
-      "imagen": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f4e2.png",
-      "categorias": [
-        "Caza"
-      ],
-      "local": true
     }
   ]
 }
