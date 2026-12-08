@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-08T02:01:26Z",
+  "actualizado": "2026-12-08T18:29:01Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-08T02:01:26Z",
+      "fecha": "2026-12-08T18:29:01Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -18,16 +18,31 @@
       "imagen_buscada": true
     },
     {
-      "id": "4a705ac967bcbff1",
-      "titulo": "Begoña García Bernal: “Producir alimentos cerca de donde se consumen es una fortaleza estratégica”",
-      "extracto": "La secretaria de Estado de Agricultura y Alimentación destaca el papel del producto de kilómetro 0, la recuperación de tierras agrícolas y…",
-      "fecha": "2026-12-08T01:56:26Z",
-      "fuente": "MAPA",
-      "origen": "MAPA",
-      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a-bernal---producir-alimentos-cerca-de-donde-se-consumen-es-una-fortaleza-estrat-gica-/afde732c-7a85-401c-82bf-2b4cb05a09a8",
-      "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/altos-cargos/begona-garcia-bernal/08-06-2026-b-garcia-baleares---1-.jpg/jcr:content/08.06.2026%20B%20Garcia%20Baleares%20%20(1).jpg",
+      "id": "40f41b3e5232a5f2",
+      "titulo": "Intercitrus lanza una campaña de promoción en Reino Unido",
+      "extracto": "La interprofesional invierte más de 500.000 euros de fondos propios en una campaña de ‘choque’ en el mercado británico Valencia Fruits…",
+      "fecha": "2026-12-08T11:19:05Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/intercitrus-lanza-una-campana-de-promocion-en-reino-unido/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/12/Intercitrus.jpg",
       "categorias": [
-        "Jóvenes agricultores"
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "18ae73d50eb35281",
+      "titulo": "La UE prolonga hasta 2036 las importaciones ecológicas sin exigir las mismas normas que a los productores europeos",
+      "extracto": "La Unió alerta de la doble vara de medir comunitaria mientras la Comunitat Valenciana pierde en un año 114 operadores ecológicos y 1.330…",
+      "fecha": "2026-12-08T06:21:00Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/ue-prolonga-hasta-2036-importaciones-ecologicas-sin-exigir-mismas-normas-productores-europeos/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/12/Foto-AE-recurs-1-1.jpg",
+      "categorias": [
+        "Mercados y precios"
       ],
       "local": false,
       "imagen_buscada": true
@@ -45,21 +60,6 @@
         "Mercados y precios"
       ],
       "local": false
-    },
-    {
-      "id": "40f41b3e5232a5f2",
-      "titulo": "Intercitrus lanza una campaña de promoción en Reino Unido",
-      "extracto": "La interprofesional invierte más de 500.000 euros de fondos propios en una campaña de ‘choque’ en el mercado británico Valencia Fruits…",
-      "fecha": "2026-12-06T09:26:28Z",
-      "fuente": "Valencia Fruits",
-      "origen": "Valencia Fruits",
-      "url": "https://valenciafruits.com/intercitrus-lanza-una-campana-de-promocion-en-reino-unido/",
-      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/12/Intercitrus.jpg",
-      "categorias": [
-        "Mercados y precios"
-      ],
-      "local": false,
-      "imagen_buscada": true
     },
     {
       "id": "49c25f80599046f4",
