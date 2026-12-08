@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-07T08:15:17Z",
+  "actualizado": "2026-12-08T02:01:26Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-07T08:15:17Z",
+      "fecha": "2026-12-08T02:01:26Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -13,6 +13,21 @@
       "categorias": [
         "Fertilización",
         "PAC y ayudas"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "4a705ac967bcbff1",
+      "titulo": "Begoña García Bernal: “Producir alimentos cerca de donde se consumen es una fortaleza estratégica”",
+      "extracto": "La secretaria de Estado de Agricultura y Alimentación destaca el papel del producto de kilómetro 0, la recuperación de tierras agrícolas y…",
+      "fecha": "2026-12-08T01:56:26Z",
+      "fuente": "MAPA",
+      "origen": "MAPA",
+      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a-bernal---producir-alimentos-cerca-de-donde-se-consumen-es-una-fortaleza-estrat-gica-/afde732c-7a85-401c-82bf-2b4cb05a09a8",
+      "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/altos-cargos/begona-garcia-bernal/08-06-2026-b-garcia-baleares---1-.jpg/jcr:content/08.06.2026%20B%20Garcia%20Baleares%20%20(1).jpg",
+      "categorias": [
+        "Jóvenes agricultores"
       ],
       "local": false,
       "imagen_buscada": true
@@ -116,21 +131,6 @@
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/IMPORTACIONES-ECOLOGICAS-ENFADO-UNIO-LLAURADORA-150x150.jpg",
       "categorias": [
         "Agricultura ecológica",
-        "Mercados y precios"
-      ],
-      "local": false
-    },
-    {
-      "id": "db7bf49b4738f8f3",
-      "titulo": "La crisis del tomate español en un solo dato: la UE importó 55.000 toneladas de tomate de terceros países en septiembre, un 52% más que en 2025",
-      "extracto": "El tomate español está viviendo una crisis sin precedentes, con una falta de rentabilidad por los bajos precios que está provocando que se…",
-      "fecha": "2026-12-04T09:42:51Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/la-crisis-del-tomate-espanol-en-un-solo-dato-la-ue-importo-casi-55-000-toneladas-de-tomate-en-septiembre-un-52-mas-que-en-2025/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/TONNELADAS-DE-TOMATE-IMPORTADAS-UE-150x150.jpg",
-      "categorias": [
-        "Hortalizas",
         "Mercados y precios"
       ],
       "local": false
