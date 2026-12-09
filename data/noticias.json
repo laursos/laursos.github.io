@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-08T18:29:01Z",
+  "actualizado": "2026-12-09T11:24:48Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-08T18:29:01Z",
+      "fecha": "2026-12-09T11:24:48Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -13,6 +13,64 @@
       "categorias": [
         "Fertilización",
         "PAC y ayudas"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "902f62f8e8bce372",
+      "titulo": "Los lácteos como ‘superalimentos’ son «aliados de la salud cardiovascular, ósea y metabólica durante la edad adulta»",
+      "extracto": "Mantener una alimentación equilibrada durante la edad adulta es uno de los factores más importantes para preservar la salud y prevenir…",
+      "fecha": "2026-12-09T10:57:29Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/los-lacteos-como-superalimentos-son-aliados-de-la-salud-cardiovascular-osea-y-metabolica-durante-la-edad-adulta/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LACTEOS-SUPERALIMENTOS-FEN-150x150.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "a677da666c5563e1",
+      "titulo": "Las cuentas no cuadran: las importaciones de naranja egipcia en la UE crecen un 25,7% mientras su valor por kilo cae un 13,2%",
+      "extracto": "LA UNIÓ Llauradora alerta de la evolución de las importaciones de naranja egipcia en la Unión Europea, que están aumentando de forma…",
+      "fecha": "2026-12-09T10:41:25Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/las-cuentas-no-cuadran-las-importaciones-de-naranja-egipcia-en-la-ue-crecen-un-257-mientras-su-valor-por-kilo-cae-un-132/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/NARANJA-EGIPCIA-HUNDE-PRECIO-NACIONAL-LA-UNIO-150x150.jpg",
+      "categorias": [
+        "Cítricos",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "c094599d281adb2a",
+      "titulo": "La Unión Europea se abre a una nueva era centrada en el bienestar en las aves marcada por fin del uso de jaulas y más costes",
+      "extracto": "La Comisión Europea abre desde este miércoles 9 una nueva era para el bienestar animal en el sector avícola marcado por medidas como el fin…",
+      "fecha": "2026-12-09T08:37:46Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/la-union-europea-se-abre-a-una-nueva-era-centrada-en-el-bienestar-en-las-aves-marcada-por-fin-del-uso-de-jaulas-y-mas-costes/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/EL-FIN-DEL-USO-DE-LAS-JAULAS-AVES-UE-150x150.jpg",
+      "categorias": [
+        "Modernización e inversiones"
+      ],
+      "local": false
+    },
+    {
+      "id": "c743ddfd613eb82b",
+      "titulo": "“El sector hortofrutícola no es tradicional, tiene mucha hambre de I+D”",
+      "extracto": "Lo que comenzó como una tendencia progresiva hacia la automatización, se ha acelerado drásticamente en los últimos años debido a las nuevas…",
+      "fecha": "2026-12-09T06:58:23Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/el-sector-hortofruticola-no-es-tradicional-tiene-mucha-hambre-de-id/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/MAf-roda-citricos.webp",
+      "categorias": [
+        "Mercados y precios"
       ],
       "local": false,
       "imagen_buscada": true
@@ -62,20 +120,6 @@
       "local": false
     },
     {
-      "id": "49c25f80599046f4",
-      "titulo": "Día Mundial del Suelo: la mejora de su salud se ha convertido en uno de los factores clave para garantizar el futuro de la agricultura",
-      "extracto": "La ONU celebra el 5 de diciembre el Día Mundial del Suelo y la agricultura es cada vez más consciente de la importancia de conservar su…",
-      "fecha": "2026-12-06T09:03:06Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/dia-mundial-del-suelo-la-mejora-de-su-salud-se-ha-convertido-en-uno-de-los-factores-clave-para-garantizar-el-futuro-de-la-agricultura/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/DIA-MUNDIAL-DEL-SUELO-150x150.jpg",
-      "categorias": [
-        "Mercados y precios"
-      ],
-      "local": false
-    },
-    {
       "id": "619a1cc7e25dca31",
       "titulo": "España solicita mayor ambición en el plan de fertilizantes de la Unión Europea",
       "extracto": "La secretaria general de Recursos Agrarios y Seguridad Alimentaria, Ana Rodríguez, que ha asistido al Consejo de Ministros de Agricultura…",
@@ -115,25 +159,10 @@
       "url": "https://valenciafruits.com/ava-asaja-cifra-danyos-agrarios-dana-adam-45-millones/",
       "imagen": "https://valenciafruits.com/wp-content/uploads/2026/12/ava_dana_adam.jpeg",
       "categorias": [
-        "Daños y siniestros"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
-    },
-    {
-      "id": "9e4dd1a2b8c2b5b8",
-      "titulo": "Enfado tras prolongar la UE hasta 2036 las importaciones ecológicas sin exigir las mismas normas que a los productores europeos",
-      "extracto": "LA UNIÓ Llauradora denuncia la falta de reciprocidad de la Unión Europea en materia de producción ecológica tras la aprobación por el…",
-      "fecha": "2026-12-04T11:01:29Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/enfado-tras-prolongar-la-ue-hasta-2036-las-importaciones-ecologicas-sin-exigir-las-mismas-normas-que-a-los-productores-europeos/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/IMPORTACIONES-ECOLOGICAS-ENFADO-UNIO-LLAURADORA-150x150.jpg",
-      "categorias": [
-        "Agricultura ecológica",
-        "Mercados y precios"
-      ],
-      "local": false
     },
     {
       "id": "fe084d04d8e53e9d",
@@ -327,21 +356,6 @@
         "Mercados y precios"
       ],
       "local": false
-    },
-    {
-      "id": "415b43a83147d665",
-      "titulo": "El CIFEA de Lorca presenta a las empresas agrarias su nuevo ciclo de Electromecánica de Maquinaria",
-      "extracto": "El consejero de Agricultura participa en la jornada de puertas abiertas, en la que los alumnos guiaron la visita y mostraron cómo realizan…",
-      "fecha": "2026-11-30T23:00:00Z",
-      "fuente": "CARM - Agricultura",
-      "origen": "CARM - Agricultura",
-      "url": "http://www.carm.es/web/pagina?IDCONTENIDO=126757&IDTIPO=10&RASTRO=c$m122,70&PORCANALRSS=1",
-      "imagen": null,
-      "categorias": [
-        "Maquinaria"
-      ],
-      "local": true,
-      "imagen_buscada": true
     },
     {
       "id": "fbae2a8789b6e7ae",
