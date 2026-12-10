@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-10T03:03:40Z",
+  "actualizado": "2026-12-10T22:46:56Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-10T03:03:40Z",
+      "fecha": "2026-12-10T22:46:56Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -21,13 +21,133 @@
       "id": "4a705ac967bcbff1",
       "titulo": "Begoña García Bernal: “Producir alimentos cerca de donde se consumen es una fortaleza estratégica”",
       "extracto": "La secretaria de Estado de Agricultura y Alimentación destaca el papel del producto de kilómetro 0, la recuperación de tierras agrícolas y…",
-      "fecha": "2026-12-10T02:58:40Z",
+      "fecha": "2026-12-10T22:41:56Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a-bernal---producir-alimentos-cerca-de-donde-se-consumen-es-una-fortaleza-estrat-gica-/afde732c-7a85-401c-82bf-2b4cb05a09a8",
       "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/altos-cargos/begona-garcia-bernal/08-06-2026-b-garcia-baleares---1-.jpg/jcr:content/08.06.2026%20B%20Garcia%20Baleares%20%20(1).jpg",
       "categorias": [
         "Jóvenes agricultores"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "6accaa8918919896",
+      "titulo": "La justicia europea reconoce que el titular de una explotación no pierde la condición de agricultor activo ni el derecho a recibir ayudas directas",
+      "extracto": "El Tribunal de Justicia de la Unión Europea dictaminó este jueves 10 que el titular de una explotación no pierde la condición de…",
+      "fecha": "2026-12-10T12:57:30Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/la-justicia-europea-reconoce-que-el-titular-de-una-explotacion-no-pierde-la-condicion-de-agricultor-activo-ni-el-derecho-a-recibir-ayudas-directas/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/NO-SE-PIERDE-CONDICION-DE-AGRICULTOR-ACTIVO-JUSTICIA-UE-150x150.jpg",
+      "categorias": [
+        "PAC y ayudas",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "1b48eaf6b69606f2",
+      "titulo": "Sobrecoste de los fertilizantes y fin de las jaulas: más razones para manifestarse el próximo 17 de diciembre en Bruselas",
+      "extracto": "ASAJA nacional ha sido clara ante lo que está pasando en Europa y ha dejado claro que las últimas decisiones sobre los sobrecostes de los…",
+      "fecha": "2026-12-10T12:44:18Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/sobrecoste-de-los-fertilizantes-y-fin-de-las-jaulas-mas-razones-para-manifestarse-el-proximo-17-de-diciembre-en-bruselas/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/RAZONES-PARA-MANIFESTARSE-ASAJA-150x150.jpg",
+      "categorias": [
+        "Fertilización"
+      ],
+      "local": false
+    },
+    {
+      "id": "8f8b3eea43c50cc9",
+      "titulo": "Los agricultores españoles recibieron casi 10.000 millones entre las ayudas de la PAC y las ayudas extraordinarias en el año fiscal 2026",
+      "extracto": "Los agricultores y ganaderos españoles cobraron entre el 16 de octubre de 2025 y el 15 de octubre de 2026 un total de 9.971,76 millones de…",
+      "fecha": "2026-12-10T10:44:31Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/los-agricultores-espanoles-recibieron-casi-10-000-millones-entre-las-ayudas-de-la-pac-y-las-ayudas-extraordinarias-en-el-ano-fiscal-2026/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/CASI-10.000-MILLONES-PAGOS-AGRICULTORES-150x150.jpg",
+      "categorias": [
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "0f4473d6fb847319",
+      "titulo": "El aguacate debe dejar de crecer desde la oferta para hacerlo desde la demanda",
+      "extracto": "El crecimiento que ha experimentado el sector del aguacate durante la última década constituye uno de los grandes casos de éxito de la…",
+      "fecha": "2026-12-10T10:14:04Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/el-aguacate-debe-dejar-de-crecer-desde-la-oferta-para-hacerlo-desde-la-demanda/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/wao-avocado.png",
+      "categorias": [
+        "Jóvenes agricultores",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "51ea06dece338432",
+      "titulo": "Syngenta presenta Dédalo ND, su nueva apuesta en calabacín resistente a oídio y Nueva Delhi",
+      "extracto": "Guada Quesada El oídio y el virus Nueva Delhi (ToLCNDV) son dos de los principales problemas fitosanitarios que condicionan el desarrollo…",
+      "fecha": "2026-12-10T07:00:31Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/syngenta-presenta-dedalo-nd-su-nueva-apuesta-en-calabacin-resistente-a-oidio-y-nueva-delhi/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/fausto1_11zon.webp",
+      "categorias": [
+        "Fitosanitarios",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "110da3e3c04b402d",
+      "titulo": "La central del futuro será aquella que conecte sus procesos para alcanzar una eficiencia global",
+      "extracto": "La creciente exigencia de la distribución, el incremento de los costes laborales y la necesidad de mejorar la rentabilidad están acelerando…",
+      "fecha": "2026-12-10T07:00:10Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/la-central-del-futuro-sera-aquella-que-conecte-sus-procesos-para-alcanzar-una-eficiencia-global/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Bialca.webp",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "ee50d7eec577abee",
+      "titulo": "La naranja egipcia gana terreno en la UE con un 25,7% más de importaciones",
+      "extracto": "La Unió Llauradora alerta de la evolución de las importaciones de naranja egipcia en la Unión Europea, que están aumentando de forma…",
+      "fecha": "2026-12-10T06:50:36Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/la-naranja-egipcia-gana-terreno-en-la-ue-con-un-257-mas-de-importaciones/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Foto-recurso-naranjas-importadas_11zon.webp",
+      "categorias": [
+        "Cítricos",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "f840c950b86987e2",
+      "titulo": "El Imida presenta en Bruselas un proyecto para proteger los frutales de las heladas",
+      "extracto": "Analiza 25 años de datos para identificar qué zonas tienen más riesgo y en qué semanas son más vulnerables los cultivos La Comunidad…",
+      "fecha": "2026-12-09T23:00:00Z",
+      "fuente": "CARM - Agricultura",
+      "origen": "CARM - Agricultura",
+      "url": "http://www.carm.es/web/pagina?IDCONTENIDO=126848&IDTIPO=10&RASTRO=c$m122,70&PORCANALRSS=1",
+      "imagen": null,
+      "categorias": [
+        "Frutales",
+        "Gestión de la explotación"
       ],
       "local": false,
       "imagen_buscada": true
@@ -62,20 +182,6 @@
       "imagen_buscada": true
     },
     {
-      "id": "902f62f8e8bce372",
-      "titulo": "Los lácteos como ‘superalimentos’ son «aliados de la salud cardiovascular, ósea y metabólica durante la edad adulta»",
-      "extracto": "Mantener una alimentación equilibrada durante la edad adulta es uno de los factores más importantes para preservar la salud y prevenir…",
-      "fecha": "2026-12-09T10:57:29Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/los-lacteos-como-superalimentos-son-aliados-de-la-salud-cardiovascular-osea-y-metabolica-durante-la-edad-adulta/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LACTEOS-SUPERALIMENTOS-FEN-150x150.jpg",
-      "categorias": [
-        "Mercados y precios"
-      ],
-      "local": false
-    },
-    {
       "id": "a677da666c5563e1",
       "titulo": "Las cuentas no cuadran: las importaciones de naranja egipcia en la UE crecen un 25,7% mientras su valor por kilo cae un 13,2%",
       "extracto": "LA UNIÓ Llauradora alerta de la evolución de las importaciones de naranja egipcia en la Unión Europea, que están aumentando de forma…",
@@ -89,35 +195,6 @@
         "Mercados y precios"
       ],
       "local": false
-    },
-    {
-      "id": "c094599d281adb2a",
-      "titulo": "La Unión Europea se abre a una nueva era centrada en el bienestar en las aves marcada por fin del uso de jaulas y más costes",
-      "extracto": "La Comisión Europea abre desde este miércoles 9 una nueva era para el bienestar animal en el sector avícola marcado por medidas como el fin…",
-      "fecha": "2026-12-09T08:37:46Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/la-union-europea-se-abre-a-una-nueva-era-centrada-en-el-bienestar-en-las-aves-marcada-por-fin-del-uso-de-jaulas-y-mas-costes/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/EL-FIN-DEL-USO-DE-LAS-JAULAS-AVES-UE-150x150.jpg",
-      "categorias": [
-        "Modernización e inversiones"
-      ],
-      "local": false
-    },
-    {
-      "id": "c743ddfd613eb82b",
-      "titulo": "“El sector hortofrutícola no es tradicional, tiene mucha hambre de I+D”",
-      "extracto": "Lo que comenzó como una tendencia progresiva hacia la automatización, se ha acelerado drásticamente en los últimos años debido a las nuevas…",
-      "fecha": "2026-12-09T06:58:23Z",
-      "fuente": "Revista Mercados",
-      "origen": "Revista Mercados",
-      "url": "https://revistamercados.com/el-sector-hortofruticola-no-es-tradicional-tiene-mucha-hambre-de-id/",
-      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/MAf-roda-citricos.webp",
-      "categorias": [
-        "Mercados y precios"
-      ],
-      "local": false,
-      "imagen_buscada": true
     },
     {
       "id": "40f41b3e5232a5f2",
@@ -293,20 +370,6 @@
       "categorias": [
         "Daños y siniestros",
         "PAC y ayudas"
-      ],
-      "local": false
-    },
-    {
-      "id": "4cf2de35866f9f2f",
-      "titulo": "El CEBAS-CSIC estudia cómo mejorar la disponibilidad de fósforo y la salud del suelo",
-      "extracto": "Una investigación desarrollada en el Centro de Edafología y Biología Aplicada del Segura (CEBAS-CSIC) ha demostrado que determinados…",
-      "fecha": "2026-12-02T07:53:00Z",
-      "fuente": "Phytoma",
-      "origen": "Phytoma",
-      "url": "https://phytoma.com/noticias/el-cebas-csic-estudia-como-mejorar-la-disponibilidad-de-fosforo-y-la-salud-del-suelo",
-      "imagen": "http://phytoma.com/wp-content/uploads/2026/11/BANNER_800x200-AGROMURCIA-2027-1024x256.jpg",
-      "categorias": [
-        "Fertilización"
       ],
       "local": false
     },
