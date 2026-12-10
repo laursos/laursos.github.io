@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T11:26:41Z",
+  "actualizado": "2026-12-10T03:05:30Z",
   "plazos": [
     {
       "id": "bdns-928561",
@@ -58,6 +58,21 @@
       "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945056",
       "categorias": [
         "Ayudas agrarias"
+      ],
+      "origen": "BDNS"
+    },
+    {
+      "id": "bdns-947387",
+      "titulo": "Subvención a otorgar por concesión directa a determinados titulares de explotaciones agrícolas afectados por la adopción de medidas fitosanitarias voluntarias en materia de sanidad vegetal frente a Potexvirus citriflavivenae (CYVCV) en la Región de Murcia",
+      "organismo": "Consejería de agua, agricultura, ganadería y pesca",
+      "ambito": "Región de Murcia",
+      "publicada": "2026-12-09",
+      "fecha_inicio": null,
+      "fecha_fin": null,
+      "texto_fin": "15/04/2027",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947387",
+      "categorias": [
+        "Sanidad vegetal"
       ],
       "origen": "BDNS"
     }
