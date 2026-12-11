@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-10T22:46:56Z",
+  "actualizado": "2026-12-11T15:08:14Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-10T22:46:56Z",
+      "fecha": "2026-12-11T15:08:14Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -18,19 +18,88 @@
       "imagen_buscada": true
     },
     {
-      "id": "4a705ac967bcbff1",
-      "titulo": "Begoña García Bernal: “Producir alimentos cerca de donde se consumen es una fortaleza estratégica”",
-      "extracto": "La secretaria de Estado de Agricultura y Alimentación destaca el papel del producto de kilómetro 0, la recuperación de tierras agrícolas y…",
-      "fecha": "2026-12-10T22:41:56Z",
-      "fuente": "MAPA",
-      "origen": "MAPA",
-      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a-bernal---producir-alimentos-cerca-de-donde-se-consumen-es-una-fortaleza-estrat-gica-/afde732c-7a85-401c-82bf-2b4cb05a09a8",
-      "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/altos-cargos/begona-garcia-bernal/08-06-2026-b-garcia-baleares---1-.jpg/jcr:content/08.06.2026%20B%20Garcia%20Baleares%20%20(1).jpg",
+      "id": "3045892a65a200bc",
+      "titulo": "Llegan las primeras bajadas en los cereales tras semanas de subidas y por el informe del USDA que revisa al alza las existencias mundiales",
+      "extracto": "Se venía avisando y al final el agotamiento se ha confirmado. Llegan las primeras bajadas en los cereales tras semanas de subidas y del…",
+      "fecha": "2026-12-11T11:19:27Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/llegan-las-primeras-bajadas-en-los-cereales-tras-semanas-de-subidas-y-el-informe-del-usda-que-revisa-al-alza-las-existencias-mundiales/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LLEGAN-LAS-PRIMERAS-BAJADAS-AL-CEREAL-ABASTORES-150x150.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "d18998db6cd0d790",
+      "titulo": "Sigue incrementándose las voces que exigen que se amplíen hasta 2030 los plazos para realizar el registro electrónico de fitosanitarios",
+      "extracto": "COAG IR Murcia exige al Ministerio de Agricultura, Pesca y Alimentación que apruebe, antes del 1 de enero de 2027, la ampliación del plazo…",
+      "fecha": "2026-12-11T11:07:22Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/sigue-incrementandose-las-voces-que-exigen-que-se-amplien-hasta-2030-los-plazos-para-realizar-los-registro-electronico-de-fitosanitarios/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/RETRASAR-REGISTRO-ELECTRONICO-FITOSANITARIOS-COAG-IR-MURCIA-150x150.jpg",
+      "categorias": [
+        "Fitosanitarios"
+      ],
+      "local": true
+    },
+    {
+      "id": "b4f8fb0cb8e4b811",
+      "titulo": "Doble Cámara de alta transparencia de Sotrafa para proteger el cultivo en invierno",
+      "extracto": "Proteger el cultivo del frío y aprovechar la luz disponible son dos de los retos de la agricultura bajo invernadero durante el invierno. La…",
+      "fecha": "2026-12-11T09:51:39Z",
+      "fuente": "Agroauténtico",
+      "origen": "Agroauténtico",
+      "url": "https://agroautentico.com/2026/12/doble-camara-de-alta-transparencia-de-sotrafa-para-proteger-el-cultivo-en-invierno/",
+      "imagen": "https://agroautentico.com/wp-content/uploads/2026/12/Doble-Camara-de-alta-transparencia-de-Sotrafa-525x315.webp",
+      "categorias": [
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "44a64566d5b324f2",
+      "titulo": "El Ministerio informa de seis nuevos focos de lengua azul, tanto en bovino como en ovino, en cinco Comunidades Autónomas diferentes",
+      "extracto": "El Ministerio de Agricultura ha comunicado la detección de un foco de lengua azul de nuevos nuevos focos en cinco Comunidades Autónomas…",
+      "fecha": "2026-12-11T09:00:49Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/el-ministerio-informa-de-seis-nuevos-focos-de-lengua-azul-tanto-en-bovino-como-en-ovino-en-cinco-comunidades-autonomas-diferentes/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/FOCOS-LENGUA-EN-CINCO-COMUNIDADES-AUTONOMAS-DIFERENTES-150x150.jpg",
+      "categorias": [
+        "Frutales"
+      ],
+      "local": true
+    },
+    {
+      "id": "e7626340846cc1bc",
+      "titulo": "Euskadi abona un segundo pago de más de 8,6 millones de euros de la PAC 2026 y alcanza el 89% de ejecución de los pagos",
+      "extracto": "El Departamento de Alimentación, Desarrollo Rural, Agricultura y Pesca del Gobierno vasco ha resuelto el pago de más de 8,6 millones de…",
+      "fecha": "2026-12-11T08:49:45Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/euskadi-abona-un-segundo-pago-de-mas-de-86-millones-de-euros-de-la-pac-2026-y-alcanza-el-89-de-ejecucion-de-los-pagos/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/DE-LA-PAC-2026-PAGOS-GOBIERNO-VASCO-150x150.jpg",
+      "categorias": [
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "7a498bcce63fd35c",
+      "titulo": "El Ministerio de Agricultura propone 15 iniciativas para impulsar el liderazgo de las mujeres en el sector agrario español",
+      "extracto": "El Ministerio de Agricultura, Pesca y Alimentación ha publicado en su página web los resultados del Grupo Focal de Mujeres en la Actividad…",
+      "fecha": "2026-12-11T08:18:08Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/el-ministerio-de-agricultura-propone-15-iniciativas-para-impulsar-el-liderazgo-de-las-mujeres-en-el-sector-agrario-espanol/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LIDERAZGO-DE-LAS-MUJERES-INICIATIVAS-MAPA-150x150.jpg",
       "categorias": [
         "Jóvenes agricultores"
       ],
-      "local": false,
-      "imagen_buscada": true
+      "local": false
     },
     {
       "id": "6accaa8918919896",
@@ -42,8 +111,7 @@
       "url": "https://agroinformacion.com/la-justicia-europea-reconoce-que-el-titular-de-una-explotacion-no-pierde-la-condicion-de-agricultor-activo-ni-el-derecho-a-recibir-ayudas-directas/",
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/NO-SE-PIERDE-CONDICION-DE-AGRICULTOR-ACTIVO-JUSTICIA-UE-150x150.jpg",
       "categorias": [
-        "PAC y ayudas",
-        "Mercados y precios"
+        "PAC y ayudas"
       ],
       "local": false
     },
@@ -76,21 +144,6 @@
       "local": false
     },
     {
-      "id": "0f4473d6fb847319",
-      "titulo": "El aguacate debe dejar de crecer desde la oferta para hacerlo desde la demanda",
-      "extracto": "El crecimiento que ha experimentado el sector del aguacate durante la última década constituye uno de los grandes casos de éxito de la…",
-      "fecha": "2026-12-10T10:14:04Z",
-      "fuente": "Revista Mercados",
-      "origen": "Revista Mercados",
-      "url": "https://revistamercados.com/el-aguacate-debe-dejar-de-crecer-desde-la-oferta-para-hacerlo-desde-la-demanda/",
-      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/wao-avocado.png",
-      "categorias": [
-        "Jóvenes agricultores",
-        "Mercados y precios"
-      ],
-      "local": false
-    },
-    {
       "id": "51ea06dece338432",
       "titulo": "Syngenta presenta Dédalo ND, su nueva apuesta en calabacín resistente a oídio y Nueva Delhi",
       "extracto": "Guada Quesada El oídio y el virus Nueva Delhi (ToLCNDV) son dos de los principales problemas fitosanitarios que condicionan el desarrollo…",
@@ -100,25 +153,9 @@
       "url": "https://revistamercados.com/syngenta-presenta-dedalo-nd-su-nueva-apuesta-en-calabacin-resistente-a-oidio-y-nueva-delhi/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/fausto1_11zon.webp",
       "categorias": [
-        "Fitosanitarios",
-        "Mercados y precios"
+        "Fitosanitarios"
       ],
       "local": false
-    },
-    {
-      "id": "110da3e3c04b402d",
-      "titulo": "La central del futuro será aquella que conecte sus procesos para alcanzar una eficiencia global",
-      "extracto": "La creciente exigencia de la distribución, el incremento de los costes laborales y la necesidad de mejorar la rentabilidad están acelerando…",
-      "fecha": "2026-12-10T07:00:10Z",
-      "fuente": "Revista Mercados",
-      "origen": "Revista Mercados",
-      "url": "https://revistamercados.com/la-central-del-futuro-sera-aquella-que-conecte-sus-procesos-para-alcanzar-una-eficiencia-global/",
-      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Bialca.webp",
-      "categorias": [
-        "Mercados y precios"
-      ],
-      "local": false,
-      "imagen_buscada": true
     },
     {
       "id": "ee50d7eec577abee",
