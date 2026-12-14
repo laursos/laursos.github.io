@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-13T21:39:22Z",
+  "actualizado": "2026-12-14T14:08:22Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-13T21:39:22Z",
+      "fecha": "2026-12-14T14:08:22Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -16,6 +16,97 @@
       ],
       "local": false,
       "imagen_buscada": true
+    },
+    {
+      "id": "6cac803583c9c9fe",
+      "titulo": "Piden al Parlamento Europeo una simplificación real sobre fitosanitarios y registros ganaderos y eximir a las pequeñas explotaciones del formato electrónico",
+      "extracto": "Unión de Uniones, en el marco de la reunión que se celebra este lunes 14 de los ponentes de la comisión de Agricultura y Desarrollo Rural…",
+      "fecha": "2026-12-14T11:13:57Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/piden-al-parlamento-europeo-una-simplificacion-real-sobre-fitosanitarios-y-registros-ganaderos-y-eximir-a-las-pequenas-explotaciones-del-formato-electronico/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/FITOSANITARIOS-Y-REGISTROS-GANADEROS-UNION-UNIONES-150x150.jpg",
+      "categorias": [
+        "Fitosanitarios"
+      ],
+      "local": false
+    },
+    {
+      "id": "4f82ca2c82ebb89c",
+      "titulo": "Murcia defiende el uso excepcional de drones para los tratamientos fitosanitarios",
+      "extracto": "La Región de Murcia defiende que se autorice de forma excepcional el uso de drones para aplicar tratamientos fitosanitarios cuando la…",
+      "fecha": "2026-12-14T09:16:02Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/murcia-defiende-el-uso-excepcional-de-drones-para-los-tratamientos-fitosanitarios",
+      "imagen": "https://phytoma.com/wp-content/uploads/2026/01/Drones_ICA-CSIC.jpg",
+      "categorias": [
+        "Fitosanitarios",
+        "Maquinaria"
+      ],
+      "local": true,
+      "imagen_buscada": true
+    },
+    {
+      "id": "75bfe68c3a738f5c",
+      "titulo": "Los frentes abiertos del nuevo Gobierno para la PAC tras el atraso de la negociación presupuestaria de la UE",
+      "extracto": "El aplazamiento de la negociación del presupuesto de la Unión Europea (UE) para 2028-2034 y, en consecuencia, de la reforma de la PAC…",
+      "fecha": "2026-12-14T08:28:58Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/los-frentes-abiertos-del-nuevo-gobierno-para-la-pac-tras-el-atraso-de-la-negociacion-presupuestaria-de-la-ue/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/EL-NUEVO-GOBIERNO-PROBLEMAS-PAC-150x150.jpg",
+      "categorias": [
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "430e6c12c00a576c",
+      "titulo": "L. Carrasco, AGEM: “Estamos negociando las concesiones y necesitamos que sea un proyecto de futuro”",
+      "extracto": "Más que intermediarios El papel de los mercados mayoristas atraviesa una evolución profunda provocada por la reorganización del consumo y…",
+      "fecha": "2026-12-14T07:05:01Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/l-carrasco-agem-estamos-negociando-las-concesiones-y-necesitamos-que-sea-un-proyecto-de-futurol-carrasco-agem-estamos-negociando-las-concesiones-y-necesitamos-que-sea-un-proyecto-de-futuro/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Mercabarna_AGEM.webp",
+      "categorias": [
+        "Jóvenes agricultores",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "3020e7900c2edd18",
+      "titulo": "La patata afronta tres grandes retos: relevo, sanidad y agua",
+      "extracto": "Para el presidente del Comité de Patata de FEPEX, el envejecimiento de los agricultores y la escasa incorporación de jóvenes representan un…",
+      "fecha": "2026-12-14T06:27:16Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/la-patata-afronta-tres-grandes-retos-relevo-sanidad-y-agua/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/patata_11zon.webp",
+      "categorias": [
+        "Jóvenes agricultores",
+        "Riego y agua",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "ddc3fa01202cbe4d",
+      "titulo": "VEGA BAJA | El riesgo de inundación empuja el nuevo parque empresarial de Orihuela a La Matanza y marca su diseño",
+      "extracto": "VEGA BAJA: El riesgo de inundación empuja el nuevo parque empresarial de Orihuela a La Matanza y marca su diseño",
+      "fecha": "2026-12-14T05:00:06Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/orihuela1/el-riesgo-de-inundacion-empuja-el-nuevo-parque-empresarial-de-orihuela-a-la-matanza-y-marca-su-diseno",
+      "imagen": "https://alicanteplaza.es/jpg-media/articulos-1988633-social.jpg",
+      "categorias": [
+        "Daños y siniestros"
+      ],
+      "local": true
     },
     {
       "id": "3045892a65a200bc",
@@ -60,20 +151,6 @@
       "local": false
     },
     {
-      "id": "44a64566d5b324f2",
-      "titulo": "El Ministerio informa de seis nuevos focos de lengua azul, tanto en bovino como en ovino, en cinco Comunidades Autónomas diferentes",
-      "extracto": "El Ministerio de Agricultura ha comunicado la detección de un foco de lengua azul de nuevos nuevos focos en cinco Comunidades Autónomas…",
-      "fecha": "2026-12-11T09:00:49Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/el-ministerio-informa-de-seis-nuevos-focos-de-lengua-azul-tanto-en-bovino-como-en-ovino-en-cinco-comunidades-autonomas-diferentes/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/FOCOS-LENGUA-EN-CINCO-COMUNIDADES-AUTONOMAS-DIFERENTES-150x150.jpg",
-      "categorias": [
-        "Frutales"
-      ],
-      "local": true
-    },
-    {
       "id": "e7626340846cc1bc",
       "titulo": "Euskadi abona un segundo pago de más de 8,6 millones de euros de la PAC 2026 y alcanza el 89% de ejecución de los pagos",
       "extracto": "El Departamento de Alimentación, Desarrollo Rural, Agricultura y Pesca del Gobierno vasco ha resuelto el pago de más de 8,6 millones de…",
@@ -84,20 +161,6 @@
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/DE-LA-PAC-2026-PAGOS-GOBIERNO-VASCO-150x150.jpg",
       "categorias": [
         "PAC y ayudas"
-      ],
-      "local": false
-    },
-    {
-      "id": "7a498bcce63fd35c",
-      "titulo": "El Ministerio de Agricultura propone 15 iniciativas para impulsar el liderazgo de las mujeres en el sector agrario español",
-      "extracto": "El Ministerio de Agricultura, Pesca y Alimentación ha publicado en su página web los resultados del Grupo Focal de Mujeres en la Actividad…",
-      "fecha": "2026-12-11T08:18:08Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/el-ministerio-de-agricultura-propone-15-iniciativas-para-impulsar-el-liderazgo-de-las-mujeres-en-el-sector-agrario-espanol/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LIDERAZGO-DE-LAS-MUJERES-INICIATIVAS-MAPA-150x150.jpg",
-      "categorias": [
-        "Jóvenes agricultores"
       ],
       "local": false
     },
