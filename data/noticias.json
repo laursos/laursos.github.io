@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-14T14:08:22Z",
+  "actualizado": "2026-12-15T13:56:59Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-14T14:08:22Z",
+      "fecha": "2026-12-15T13:56:59Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -16,6 +16,51 @@
       ],
       "local": false,
       "imagen_buscada": true
+    },
+    {
+      "id": "db7fb3a083335dc5",
+      "titulo": "La campaña #AutónomosAlFrente pone rostro a los autónomos que impulsan el relevo generacional en el campo",
+      "extracto": "El relevo generacional es uno de los grandes desafíos del campo valenciano, especialmente en las zonas rurales del interior, donde la…",
+      "fecha": "2026-12-15T10:14:47Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/la-campana-autonomosalfrente-pone-rostro-a-los-autonomos-que-impulsan-el-relevo-generacional-en-el-campo/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/PONER-CARA-A-LOS-AUTONOMOS-AL-FRENTE-AVA-ASAJA-150x150.jpg",
+      "categorias": [
+        "Jóvenes agricultores"
+      ],
+      "local": false
+    },
+    {
+      "id": "9fd177e06ee80960",
+      "titulo": "Ante los retrasos y la falta de consenso, Bruselas ve ahora «más probable» que haya un periodo transitorio antes de la futura PAC",
+      "extracto": "El comisario europeo de Agricultura, Christophe Hansen, dijo este lunes que ahora que se ha aplazado hasta enero la negociación del próximo…",
+      "fecha": "2026-12-15T10:04:20Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/ante-los-retrasos-y-la-falta-de-consenso-bruselas-ve-ahora-mas-probable-que-haya-un-periodo-transitorio-antes-de-la-futura-pac/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/PRORROGA-ANTES-DE-LA-FUTURA-PAC-150x150.jpg",
+      "categorias": [
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "9e75335222f9115d",
+      "titulo": "NEIKER presenta los últimos avances en el manejo y conservación del cultivo de la patata",
+      "extracto": "El cambio climático y la aparición de enfermedades emergentes y reemergentes plantean nuevos desafíos para el cultivo de patata. A ello se…",
+      "fecha": "2026-12-15T07:50:00Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/neiker-presenta-los-ultimos-avances-en-el-manejo-y-conservacion-del-cultivo-de-la-patata",
+      "imagen": "http://phytoma.com/wp-content/uploads/2026/12/Banner-Suscribete-Newsletter-800x200_041226.jpg",
+      "categorias": [
+        "Jóvenes agricultores",
+        "Fitosanitarios",
+        "Fertilización",
+        "Mercados y precios"
+      ],
+      "local": false
     },
     {
       "id": "6cac803583c9c9fe",
@@ -39,43 +84,12 @@
       "fuente": "Phytoma",
       "origen": "Phytoma",
       "url": "https://phytoma.com/noticias/murcia-defiende-el-uso-excepcional-de-drones-para-los-tratamientos-fitosanitarios",
-      "imagen": "https://phytoma.com/wp-content/uploads/2026/01/Drones_ICA-CSIC.jpg",
+      "imagen": "http://phytoma.com/wp-content/uploads/2026/12/Banner-Suscribete-Newsletter-800x200_041226.jpg",
       "categorias": [
         "Fitosanitarios",
         "Maquinaria"
       ],
-      "local": true,
-      "imagen_buscada": true
-    },
-    {
-      "id": "75bfe68c3a738f5c",
-      "titulo": "Los frentes abiertos del nuevo Gobierno para la PAC tras el atraso de la negociación presupuestaria de la UE",
-      "extracto": "El aplazamiento de la negociación del presupuesto de la Unión Europea (UE) para 2028-2034 y, en consecuencia, de la reforma de la PAC…",
-      "fecha": "2026-12-14T08:28:58Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/los-frentes-abiertos-del-nuevo-gobierno-para-la-pac-tras-el-atraso-de-la-negociacion-presupuestaria-de-la-ue/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/EL-NUEVO-GOBIERNO-PROBLEMAS-PAC-150x150.jpg",
-      "categorias": [
-        "PAC y ayudas"
-      ],
-      "local": false
-    },
-    {
-      "id": "430e6c12c00a576c",
-      "titulo": "L. Carrasco, AGEM: “Estamos negociando las concesiones y necesitamos que sea un proyecto de futuro”",
-      "extracto": "Más que intermediarios El papel de los mercados mayoristas atraviesa una evolución profunda provocada por la reorganización del consumo y…",
-      "fecha": "2026-12-14T07:05:01Z",
-      "fuente": "Revista Mercados",
-      "origen": "Revista Mercados",
-      "url": "https://revistamercados.com/l-carrasco-agem-estamos-negociando-las-concesiones-y-necesitamos-que-sea-un-proyecto-de-futurol-carrasco-agem-estamos-negociando-las-concesiones-y-necesitamos-que-sea-un-proyecto-de-futuro/",
-      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Mercabarna_AGEM.webp",
-      "categorias": [
-        "Jóvenes agricultores",
-        "Mercados y precios"
-      ],
-      "local": false,
-      "imagen_buscada": true
+      "local": true
     },
     {
       "id": "3020e7900c2edd18",
@@ -88,8 +102,7 @@
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/patata_11zon.webp",
       "categorias": [
         "Jóvenes agricultores",
-        "Riego y agua",
-        "Mercados y precios"
+        "Riego y agua"
       ],
       "local": false,
       "imagen_buscada": true
@@ -107,20 +120,6 @@
         "Daños y siniestros"
       ],
       "local": true
-    },
-    {
-      "id": "3045892a65a200bc",
-      "titulo": "Llegan las primeras bajadas en los cereales tras semanas de subidas y por el informe del USDA que revisa al alza las existencias mundiales",
-      "extracto": "Se venía avisando y al final el agotamiento se ha confirmado. Llegan las primeras bajadas en los cereales tras semanas de subidas y del…",
-      "fecha": "2026-12-11T11:19:27Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/llegan-las-primeras-bajadas-en-los-cereales-tras-semanas-de-subidas-y-el-informe-del-usda-que-revisa-al-alza-las-existencias-mundiales/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LLEGAN-LAS-PRIMERAS-BAJADAS-AL-CEREAL-ABASTORES-150x150.jpg",
-      "categorias": [
-        "Mercados y precios"
-      ],
-      "local": false
     },
     {
       "id": "d18998db6cd0d790",
