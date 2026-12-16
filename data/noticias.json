@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-15T13:56:59Z",
+  "actualizado": "2026-12-16T08:35:04Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-15T13:56:59Z",
+      "fecha": "2026-12-16T08:35:04Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -13,6 +13,53 @@
       "categorias": [
         "Fertilización",
         "PAC y ayudas"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "4a705ac967bcbff1",
+      "titulo": "Begoña García Bernal: “Producir alimentos cerca de donde se consumen es una fortaleza estratégica”",
+      "extracto": "La secretaria de Estado de Agricultura y Alimentación destaca el papel del producto de kilómetro 0, la recuperación de tierras agrícolas y…",
+      "fecha": "2026-12-16T08:30:04Z",
+      "fuente": "MAPA",
+      "origen": "MAPA",
+      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a-bernal---producir-alimentos-cerca-de-donde-se-consumen-es-una-fortaleza-estrat-gica-/afde732c-7a85-401c-82bf-2b4cb05a09a8",
+      "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/altos-cargos/begona-garcia-bernal/08-06-2026-b-garcia-baleares---1-.jpg/jcr:content/08.06.2026%20B%20Garcia%20Baleares%20%20(1).jpg",
+      "categorias": [
+        "Jóvenes agricultores"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "965dd99e36cfb57e",
+      "titulo": "Univalle desarrolla tres soluciones tecnológicas para optimizar el agua de riego en el Valle del Cauca",
+      "extracto": "La Universidad del Valle (Univalle), en Colombia, ha puesto en marcha una iniciativa científica y tecnológica orientada a fortalecer la…",
+      "fecha": "2026-12-16T07:23:00Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/univalle-desarrolla-tres-soluciones-tecnologicas-para-optimizar-el-agua-de-riego-en-el-valle-del-cauca",
+      "imagen": "http://phytoma.com/wp-content/uploads/2026/12/Banner-Suscribete-Newsletter-800x200_041226.jpg",
+      "categorias": [
+        "Riego y agua",
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "8f5514af5dd890f4",
+      "titulo": "VIP sitúa el relevo generacional y la gestión de recursos entre sus retos",
+      "extracto": "Garantizar a la gran distribución y a los socios internacionales un suministro constante durante los doce meses del año, abordando de forma…",
+      "fecha": "2026-12-16T06:15:46Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/vip-situa-el-relevo-generacional-y-la-gestion-de-recursos-entre-los-retos/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/VIP_Martin-Pinzger_Direttore_11zon.webp",
+      "categorias": [
+        "Jóvenes agricultores",
+        "Modernización e inversiones",
+        "Mercados y precios"
       ],
       "local": false,
       "imagen_buscada": true
@@ -61,6 +108,21 @@
         "Mercados y precios"
       ],
       "local": false
+    },
+    {
+      "id": "c907e001a8b517a6",
+      "titulo": "El Gobierno regional demanda que no se celebre el pleno del Consejo del Agua previsto para mañana miércoles",
+      "extracto": "El consejero de Agua mantiene un encuentro con representantes de los usuarios, empresarios, organizaciones agrarias y representantes de los…",
+      "fecha": "2026-12-14T23:00:00Z",
+      "fuente": "CARM - Agricultura",
+      "origen": "CARM - Agricultura",
+      "url": "http://www.carm.es/web/pagina?IDCONTENIDO=126904&IDTIPO=10&RASTRO=c$m122,70&PORCANALRSS=1",
+      "imagen": null,
+      "categorias": [
+        "Riego y agua"
+      ],
+      "local": false,
+      "imagen_buscada": true
     },
     {
       "id": "6cac803583c9c9fe",
@@ -134,20 +196,6 @@
         "Fitosanitarios"
       ],
       "local": true
-    },
-    {
-      "id": "b4f8fb0cb8e4b811",
-      "titulo": "Doble Cámara de alta transparencia de Sotrafa para proteger el cultivo en invierno",
-      "extracto": "Proteger el cultivo del frío y aprovechar la luz disponible son dos de los retos de la agricultura bajo invernadero durante el invierno. La…",
-      "fecha": "2026-12-11T09:51:39Z",
-      "fuente": "Agroauténtico",
-      "origen": "Agroauténtico",
-      "url": "https://agroautentico.com/2026/12/doble-camara-de-alta-transparencia-de-sotrafa-para-proteger-el-cultivo-en-invierno/",
-      "imagen": "https://agroautentico.com/wp-content/uploads/2026/12/Doble-Camara-de-alta-transparencia-de-Sotrafa-525x315.webp",
-      "categorias": [
-        "PAC y ayudas"
-      ],
-      "local": false
     },
     {
       "id": "e7626340846cc1bc",
