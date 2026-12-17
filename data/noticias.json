@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-17T13:07:32Z",
+  "actualizado": "2026-12-17T22:06:19Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-17T13:07:32Z",
+      "fecha": "2026-12-17T22:06:19Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -21,7 +21,7 @@
       "id": "4a705ac967bcbff1",
       "titulo": "Begoña García Bernal: “Producir alimentos cerca de donde se consumen es una fortaleza estratégica”",
       "extracto": "La secretaria de Estado de Agricultura y Alimentación destaca el papel del producto de kilómetro 0, la recuperación de tierras agrícolas y…",
-      "fecha": "2026-12-17T13:02:32Z",
+      "fecha": "2026-12-17T22:01:19Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a-bernal---producir-alimentos-cerca-de-donde-se-consumen-es-una-fortaleza-estrat-gica-/afde732c-7a85-401c-82bf-2b4cb05a09a8",
@@ -31,6 +31,20 @@
       ],
       "local": false,
       "imagen_buscada": true
+    },
+    {
+      "id": "69905cde2c0bc390",
+      "titulo": "El campo español no cede en su lucha contra los recortes de la PAC: se movilizan en Bruselas y anuncian una macroprotesta en enero",
+      "extracto": "Agricultores de las tres principales organizaciones agrarias españolas rechazaron este jueves 17 los recortes en la PAC en el próximo…",
+      "fecha": "2026-12-17T15:13:31Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/el-campo-espanol-no-cede-en-su-lucha-contra-los-recortes-de-la-pac-se-movilizan-en-bruselas-y-anuncian-una-macroprotesta-en-enero/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LOS-RECORTES-DE-LA-PAC-PROTESTA-ASAJA-UPA-COAG-BRUSELAS-150x150.jpg",
+      "categorias": [
+        "PAC y ayudas"
+      ],
+      "local": false
     },
     {
       "id": "58cfe3f80591a674",
@@ -57,20 +71,6 @@
       "imagen": "https://alicanteplaza.es/jpg-media/articulos-1990843-social.jpg",
       "categorias": [
         "Fitosanitarios"
-      ],
-      "local": false
-    },
-    {
-      "id": "75f6630c49286f39",
-      "titulo": "Todas las alternativas crean preocupación: aumenta la incertidumbre en el campo por la amenaza de recortar y prorrogar la PAC",
-      "extracto": "La decisión del presidente del Consejo Europeo, Antònio Costa, de posponer la última cumbre del año, en la que debía cerrarse un acuerdo…",
-      "fecha": "2026-12-16T15:48:42Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/todas-las-alternativas-crean-preocupacion-aumenta-la-incertidumbre-en-el-campo-por-la-amenaza-de-recortar-y-prorrogar-la-pac/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/PRORROGAR-LA-PAC-RECORTES-UPA-150x150.jpg",
-      "categorias": [
-        "PAC y ayudas"
       ],
       "local": false
     },
