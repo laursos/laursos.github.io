@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-16T21:04:52Z",
+  "actualizado": "2026-12-17T05:53:29Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-16T21:04:52Z",
+      "fecha": "2026-12-17T05:53:29Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -21,7 +21,7 @@
       "id": "4a705ac967bcbff1",
       "titulo": "Begoña García Bernal: “Producir alimentos cerca de donde se consumen es una fortaleza estratégica”",
       "extracto": "La secretaria de Estado de Agricultura y Alimentación destaca el papel del producto de kilómetro 0, la recuperación de tierras agrícolas y…",
-      "fecha": "2026-12-16T20:59:52Z",
+      "fecha": "2026-12-17T05:48:29Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a-bernal---producir-alimentos-cerca-de-donde-se-consumen-es-una-fortaleza-estrat-gica-/afde732c-7a85-401c-82bf-2b4cb05a09a8",
@@ -31,6 +31,34 @@
       ],
       "local": false,
       "imagen_buscada": true
+    },
+    {
+      "id": "58cfe3f80591a674",
+      "titulo": "Alicante | El Taibilla abre paso a una segunda planta solar para abaratar el agua de la desaladora de Alicante",
+      "extracto": "Alicante: El Taibilla abre paso a una segunda planta solar para abaratar el agua de la desaladora de Alicante",
+      "fecha": "2026-12-17T05:00:06Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/alicante/el-taibilla-abre-paso-a-una-segunda-planta-solar-para-abaratar-el-agua-de-la-desaladora-de-alicante",
+      "imagen": "https://alicanteplaza.es/jpg-media/articulos-1991214-social.jpg",
+      "categorias": [
+        "Riego y agua"
+      ],
+      "local": true
+    },
+    {
+      "id": "8e42906f49cdea0c",
+      "titulo": "5 barricas | Bodega Teulada y la moscatel que evoluciona sin olvidar sus raíces",
+      "extracto": "5 barricas: Bodega Teulada y la moscatel que evoluciona sin olvidar sus raíces",
+      "fecha": "2026-12-17T05:00:05Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/5-barricas/bodega-teulada-y-la-moscatel-que-evoluciona-sin-olvidar-sus-raices-2026-12-16",
+      "imagen": "https://alicanteplaza.es/jpg-media/articulos-1990843-social.jpg",
+      "categorias": [
+        "Fitosanitarios"
+      ],
+      "local": false
     },
     {
       "id": "75f6630c49286f39",
