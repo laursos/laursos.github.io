@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-17T05:53:29Z",
+  "actualizado": "2026-12-17T13:07:32Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-17T05:53:29Z",
+      "fecha": "2026-12-17T13:07:32Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -21,7 +21,7 @@
       "id": "4a705ac967bcbff1",
       "titulo": "Begoña García Bernal: “Producir alimentos cerca de donde se consumen es una fortaleza estratégica”",
       "extracto": "La secretaria de Estado de Agricultura y Alimentación destaca el papel del producto de kilómetro 0, la recuperación de tierras agrícolas y…",
-      "fecha": "2026-12-17T05:48:29Z",
+      "fecha": "2026-12-17T13:02:32Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a-bernal---producir-alimentos-cerca-de-donde-se-consumen-es-una-fortaleza-estrat-gica-/afde732c-7a85-401c-82bf-2b4cb05a09a8",
@@ -75,20 +75,6 @@
       "local": false
     },
     {
-      "id": "0014f97dd9cc4aea",
-      "titulo": "ASAJA se reúne mañana en Bruselas con el comisario de Agricultura para defender la futura PAC arropada por 200 representantes de toda España",
-      "extracto": "ASAJA se reúne este jueves 17 en Bruselas con el omisario europeo de Agricultura y Alimentación, Christophe Hansen, en plena negociación…",
-      "fecha": "2026-12-16T12:01:22Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/asaja-se-reune-manana-en-bruselas-con-el-comisario-de-agricultura-para-defender-la-futura-pac-arropada-por-200-representantes-de-toda-espana/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/DEFENDER-LA-PAC-ASAJA-BRUSELAS-150x150.jpg",
-      "categorias": [
-        "PAC y ayudas"
-      ],
-      "local": false
-    },
-    {
       "id": "31e9003ee0a03500",
       "titulo": "Las indemnizaciones previstas por daños caen un 25% hasta noviembre pese al aumentar un 4% la superficie afectada y los daños en ganadería",
       "extracto": "Los siniestros agrarios dejan hasta noviembre un 25% menos de indemnizaciones que en el mismo periodo del año pasado, al quedarse en 535…",
@@ -98,35 +84,7 @@
       "url": "https://agroinformacion.com/las-indemnizaciones-previstas-por-danos-caen-un-25-hasta-noviembre-pese-al-aumentar-un-4-la-superficie-afectada-y-los-danos-en-ganaderia/",
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/INDEMNIZACIONES-PREVISTAS-EN-EL-CAMPO-BAJAN-150x150.jpg",
       "categorias": [
-        "Gestión de la explotación"
-      ],
-      "local": false
-    },
-    {
-      "id": "19af8672f2dd3800",
-      "titulo": "Bruselas mete presión y dice que enero es la última oportunidad para que el presupuesto de la UE, y con él el de la PAC, esté a tiempo",
-      "extracto": "El comisario europeo de Presupuesto, Piotr Serafin, ha advertido este miércoles de que la cumbre de líderes prevista para la segunda mitad…",
-      "fecha": "2026-12-16T11:13:33Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/bruselas-mete-presion-y-dice-que-enero-es-la-ultima-oportunidad-para-que-el-presupuesto-de-la-ue-y-con-el-el-de-la-pac-este-a-tiempo/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/EL-PRESUPUESTO-DE-LA-UE-PAC-150x150.jpg",
-      "categorias": [
-        "PAC y ayudas"
-      ],
-      "local": false
-    },
-    {
-      "id": "e9b77cc17d40c121",
-      "titulo": "COAG lleva la ‘mesa de Navidad del campo español’ a la Eurocámara contra el recorte del 20% en la PAC y la competencia desleal",
-      "extracto": "A sólo una semana de las celebraciones navideñas, momento en el que la alimentación, el brindis y el producto de calidad ocupan el centro…",
-      "fecha": "2026-12-16T10:23:40Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/coag-lleva-la-mesa-de-navidad-del-campo-espanol-a-la-eurocamara-contra-el-recorte-del-20-en-la-pac-y-la-competencia-desleal/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/MESA-DE-NAVIDAD-DEL-CAMPO-ESPANOL-COAG-BRUSELAS-150x150.jpg",
-      "categorias": [
-        "PAC y ayudas"
+        "General"
       ],
       "local": false
     },
@@ -169,9 +127,7 @@
       "url": "https://revistamercados.com/vip-situa-el-relevo-generacional-y-la-gestion-de-recursos-entre-los-retos/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/VIP_Martin-Pinzger_Direttore_11zon.webp",
       "categorias": [
-        "Jóvenes agricultores",
-        "Modernización e inversiones",
-        "Mercados y precios"
+        "Jóvenes agricultores"
       ],
       "local": false,
       "imagen_buscada": true
