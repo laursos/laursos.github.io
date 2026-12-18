@@ -1,6 +1,21 @@
 {
-  "actualizado": "2026-12-18T12:49:34Z",
+  "actualizado": "2026-12-18T22:01:39Z",
   "plazos": [
+    {
+      "id": "bdns-949857",
+      "titulo": "Extensión de la línea de ayudas directas del artículo 11 del Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes ante los daños causados por la (DANA) entre el 28/10 y 4/11 2024. COMUNIDADES DE BIENES. Agricultura. Año 2025",
+      "organismo": "Agencia estatal de administración tributaria",
+      "ambito": "Comunitat Valenciana",
+      "publicada": "2026-12-18",
+      "fecha_inicio": null,
+      "fecha_fin": null,
+      "texto_fin": "26-02-2026",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949857",
+      "categorias": [
+        "Daños y siniestros"
+      ],
+      "origen": "BDNS"
+    },
     {
       "id": "bdns-928561",
       "titulo": "Resolución del Vicepresidente Tercero y Conseller de Medio Ambiente, Infraestructuras, Territorio y de la Recuperación, para la concesión de una subvención a la Comunidad de Regantes San Felipe Neri, en 2026",

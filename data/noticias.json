@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-18T12:47:36Z",
+  "actualizado": "2026-12-18T21:59:44Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-18T12:47:36Z",
+      "fecha": "2026-12-18T21:59:44Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -18,19 +18,32 @@
       "imagen_buscada": true
     },
     {
-      "id": "4a705ac967bcbff1",
-      "titulo": "Begoña García Bernal: “Producir alimentos cerca de donde se consumen es una fortaleza estratégica”",
-      "extracto": "La secretaria de Estado de Agricultura y Alimentación destaca el papel del producto de kilómetro 0, la recuperación de tierras agrícolas y…",
-      "fecha": "2026-12-18T12:42:36Z",
-      "fuente": "MAPA",
-      "origen": "MAPA",
-      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a-bernal---producir-alimentos-cerca-de-donde-se-consumen-es-una-fortaleza-estrat-gica-/afde732c-7a85-401c-82bf-2b4cb05a09a8",
-      "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/altos-cargos/begona-garcia-bernal/08-06-2026-b-garcia-baleares---1-.jpg/jcr:content/08.06.2026%20B%20Garcia%20Baleares%20%20(1).jpg",
+      "id": "e05a3ef205a4f37b",
+      "titulo": "VEGA BAJA | Almoradí aprueba un plan de 900.000 euros para impulsar la creación y modernización de empresas",
+      "extracto": "VEGA BAJA: Almoradí aprueba un plan de 900.000 euros para impulsar la creación y modernización de empresas",
+      "fecha": "2026-12-18T16:56:06Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/orihuela1/almoradi-aprueba-un-plan-de-900000-euros-para-impulsar-la-creacion-y-modernizacion-de-empresas",
+      "imagen": "https://alicanteplaza.es/jpg-media/articulos-1992564-social.jpg",
       "categorias": [
-        "Jóvenes agricultores"
+        "Modernización e inversiones"
       ],
-      "local": false,
-      "imagen_buscada": true
+      "local": true
+    },
+    {
+      "id": "dd2def68692c94d1",
+      "titulo": "VINALOPÓ | Aqualia alerta de posibles llamadas fraudulentas en Novelda en nombre de la compañía del agua",
+      "extracto": "VINALOPÓ: Aqualia alerta de posibles llamadas fraudulentas en Novelda en nombre de la compañía del agua",
+      "fecha": "2026-12-18T16:53:02Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/elda-vinalopo-mitja/aqualia-alerta-de-posibles-llamadas-fraudulentas-en-novelda-en-nombre-de-la-compania-del-agua",
+      "imagen": "https://alicanteplaza.es/jpg-media/articulos-165735-social.jpg",
+      "categorias": [
+        "Riego y agua"
+      ],
+      "local": false
     },
     {
       "id": "4a9878530d0d8104",
@@ -92,6 +105,21 @@
         "Mercados y precios"
       ],
       "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "cb4707a8676d5cf4",
+      "titulo": "La Región de Murcia abre a participación ciudadana la futura regulación de la vacunación contra la rabia",
+      "extracto": "El proyecto de orden para perros, gatos y hurones adapta la normativa de 2017 a la legislación regional y estatal de protección animal El…",
+      "fecha": "2026-12-17T23:00:00Z",
+      "fuente": "CARM - Agricultura",
+      "origen": "CARM - Agricultura",
+      "url": "http://www.carm.es/web/pagina?IDCONTENIDO=126954&IDTIPO=10&RASTRO=c$m122,70&PORCANALRSS=1",
+      "imagen": null,
+      "categorias": [
+        "General"
+      ],
+      "local": true,
       "imagen_buscada": true
     },
     {
