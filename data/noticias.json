@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-18T05:24:56Z",
+  "actualizado": "2026-12-18T12:47:36Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-18T05:24:56Z",
+      "fecha": "2026-12-18T12:47:36Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -21,13 +21,75 @@
       "id": "4a705ac967bcbff1",
       "titulo": "Begoña García Bernal: “Producir alimentos cerca de donde se consumen es una fortaleza estratégica”",
       "extracto": "La secretaria de Estado de Agricultura y Alimentación destaca el papel del producto de kilómetro 0, la recuperación de tierras agrícolas y…",
-      "fecha": "2026-12-18T05:19:56Z",
+      "fecha": "2026-12-18T12:42:36Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a-bernal---producir-alimentos-cerca-de-donde-se-consumen-es-una-fortaleza-estrat-gica-/afde732c-7a85-401c-82bf-2b4cb05a09a8",
       "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/altos-cargos/begona-garcia-bernal/08-06-2026-b-garcia-baleares---1-.jpg/jcr:content/08.06.2026%20B%20Garcia%20Baleares%20%20(1).jpg",
       "categorias": [
         "Jóvenes agricultores"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "4a9878530d0d8104",
+      "titulo": "Europa propone cambios en la actual PAC para flexibilizar y utilizar sus fondos para amortiguar el aumento de los costes energéticos",
+      "extracto": "La Comisión Europea propuso este jueves 18 una serie de cambios en el marco de la actual PAC para ayudar a los agricultores ante la subida…",
+      "fecha": "2026-12-18T09:21:48Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/europa-propone-cambios-en-la-actual-pac-para-flexibilizar-y-utilizar-sus-fondos-para-amortiguar-el-aumento-de-los-costes-energeticos/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/CAMBIOS-EN-LA-ACTUAL-PAC-AYUDAS-COSTES-ENERGETICOS-150x150.jpg",
+      "categorias": [
+        "Fertilización",
+        "Riego y agua",
+        "PAC y ayudas",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "211cee10bcdf1fbf",
+      "titulo": "«La escasez de producto dificulta la fidelización y frena la penetración en mercados emergentes»",
+      "extracto": "Adaptación técnica y alivio a la presión fitosanitaria Tras unos inicios condicionados por las tormentas meteorológicas, las previsiones…",
+      "fecha": "2026-12-18T07:01:51Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/la-escasez-de-producto-dificulta-la-fidelizacion-y-frena-la-penetracion-en-mercados-emergentes/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Cirirlo-Arnandis-presidente-de-la-DOP-Kaki-Ribera-del-Xuquer-1.webp",
+      "categorias": [
+        "Fitosanitarios",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "b3dfc5728984442b",
+      "titulo": "Europa mete presión y advierte de que, sin un acuerdo presupuestario a tiempo, no habrá dinero para la PAC en 2028",
+      "extracto": "El comisario europeo de Agricultura, Christophe Hansen, ha advertido en Bruselas de que, si los Estados miembros no cierran a tiempo el…",
+      "fecha": "2026-12-18T06:54:04Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/europa-mete-presion-y-advierte-de-que-sin-un-acuerdo-presupuestario-a-tiempo-no-habra-dinero-para-la-pac-en-2028/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/NO-HABRA-DINERO-PARA-LA-PAC-EUROPA-ASAJA-150x150.jpg",
+      "categorias": [
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "ac74bdd555f52f04",
+      "titulo": "Los hogares españoles gastan 1.875 euros por persona al año en alimentación",
+      "extracto": "El gasto medio en alimentación por persona y año en España asciende a 1.874,8 euros. La carne es el producto al que se dedica un mayor…",
+      "fecha": "2026-12-18T06:00:21Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/los-hogares-espanoles-gastan-1-875-euros-por-persona-al-ano-en-alimentacion/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Portada-gastronomica-sobre-alimentacion-en-Espana-1-1.webp",
+      "categorias": [
+        "Mercados y precios"
       ],
       "local": false,
       "imagen_buscada": true
@@ -947,23 +1009,6 @@
         "Jóvenes agricultores"
       ],
       "local": false,
-      "imagen_buscada": true
-    },
-    {
-      "id": "fac4ad14e6d09b1c",
-      "titulo": "Murcia subvenciona el arranque voluntario de limoneros ante el virus CYVCV",
-      "extracto": "El Consejo de Gobierno de la Región de Murcia ha aprobado un decreto que regula las ayudas de concesión directa destinadas a compensar a…",
-      "fecha": "2026-11-18T10:45:33Z",
-      "fuente": "Phytoma",
-      "origen": "Phytoma",
-      "url": "https://phytoma.com/noticias/murcia-subvenciona-el-arranque-voluntario-de-limoneros-ante-el-virus-cyvcv",
-      "imagen": "https://phytoma.com/wp-content/uploads/2026/11/CYVCV-MURCIA.jpg",
-      "categorias": [
-        "Cítricos",
-        "Fitosanitarios",
-        "PAC y ayudas"
-      ],
-      "local": true,
       "imagen_buscada": true
     }
   ]
