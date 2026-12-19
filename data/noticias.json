@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-19T05:14:46Z",
+  "actualizado": "2026-12-19T12:10:32Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-19T05:14:46Z",
+      "fecha": "2026-12-19T12:10:32Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -16,6 +16,48 @@
       ],
       "local": false,
       "imagen_buscada": true
+    },
+    {
+      "id": "a810e255168a4d81",
+      "titulo": "Alicante | Alicante reparte ayudas de 116.000 euros entre las fiestas de barrios y partidas y prima las orquestas",
+      "extracto": "Alicante: Alicante reparte ayudas de 116.000 euros entre las fiestas de barrios y partidas y prima las orquestas",
+      "fecha": "2026-12-19T10:30:21Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/alicante/alicante-reparte-ayudas-de-116000-euros-entre-las-fiestas-de-barrios-y-partidas-y-prima-las-orquestas",
+      "imagen": "https://alicanteplaza.es/jpg-media/articulos-1992742-social.jpg",
+      "categorias": [
+        "PAC y ayudas"
+      ],
+      "local": true
+    },
+    {
+      "id": "a36f009c0349ec08",
+      "titulo": "Hasta la propia Xunta empieza a asumir que los precios de la leche en los últimos contratos «son insuficientes»",
+      "extracto": "La Xunta ha trasladado este viernes 18 a la industria y la distribución del sector lácteo que ha constatado una subida de precios de la…",
+      "fecha": "2026-12-19T07:28:48Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/hasta-la-propia-xunta-empieza-a-asumir-que-los-precios-de-la-leche-en-los-ultimos-contratos-son-insuficientes/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LOS-PRECIOS-DE-LA-LECHE-BAJOS-XUNTA-150x150.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "04020f78fe0aebb2",
+      "titulo": "Ampliado hasta el 26 de diciembre el plazo de contratación de los seguros de cultivos herbáceos y la uva de vinificación",
+      "extracto": "La Entidad Estatal de Seguros Agrarios (Enesa ) ha ampliado hasta el 26 de diciembre de 2026 el plazo de suscripción de determinados…",
+      "fecha": "2026-12-19T06:54:22Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/ampliado-hasta-el-26-de-diciembre-el-plazo-de-contratacion-de-los-seguros-de-cultivos-herbaceos-y-la-uva-de-vinificacion/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/CONTRATATACION-SEGUROS-AMPLIACION-150x150.jpg",
+      "categorias": [
+        "Gestión de la explotación"
+      ],
+      "local": false
     },
     {
       "id": "e05a3ef205a4f37b",
@@ -121,20 +163,6 @@
       ],
       "local": true,
       "imagen_buscada": true
-    },
-    {
-      "id": "69905cde2c0bc390",
-      "titulo": "El campo español no cede en su lucha contra los recortes de la PAC: se movilizan en Bruselas y anuncian una macroprotesta en enero",
-      "extracto": "Agricultores de las tres principales organizaciones agrarias españolas rechazaron este jueves 17 los recortes en la PAC en el próximo…",
-      "fecha": "2026-12-17T15:13:31Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/el-campo-espanol-no-cede-en-su-lucha-contra-los-recortes-de-la-pac-se-movilizan-en-bruselas-y-anuncian-una-macroprotesta-en-enero/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LOS-RECORTES-DE-LA-PAC-PROTESTA-ASAJA-UPA-COAG-BRUSELAS-150x150.jpg",
-      "categorias": [
-        "PAC y ayudas"
-      ],
-      "local": false
     },
     {
       "id": "58cfe3f80591a674",
@@ -468,7 +496,7 @@
       "categorias": [
         "Caza"
       ],
-      "local": false,
+      "local": true,
       "imagen_buscada": true
     },
     {
