@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-20T05:02:40Z",
+  "actualizado": "2026-12-20T12:18:46Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-20T05:02:40Z",
+      "fecha": "2026-12-20T12:18:46Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -13,21 +13,6 @@
       "categorias": [
         "Fertilización",
         "PAC y ayudas"
-      ],
-      "local": false,
-      "imagen_buscada": true
-    },
-    {
-      "id": "4a705ac967bcbff1",
-      "titulo": "Begoña García Bernal: “Producir alimentos cerca de donde se consumen es una fortaleza estratégica”",
-      "extracto": "La secretaria de Estado de Agricultura y Alimentación destaca el papel del producto de kilómetro 0, la recuperación de tierras agrícolas y…",
-      "fecha": "2026-12-20T04:57:40Z",
-      "fuente": "MAPA",
-      "origen": "MAPA",
-      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a-bernal---producir-alimentos-cerca-de-donde-se-consumen-es-una-fortaleza-estrat-gica-/afde732c-7a85-401c-82bf-2b4cb05a09a8",
-      "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/altos-cargos/begona-garcia-bernal/08-06-2026-b-garcia-baleares---1-.jpg/jcr:content/08.06.2026%20B%20Garcia%20Baleares%20%20(1).jpg",
-      "categorias": [
-        "Jóvenes agricultores"
       ],
       "local": false,
       "imagen_buscada": true
@@ -134,20 +119,6 @@
       ],
       "local": false,
       "imagen_buscada": true
-    },
-    {
-      "id": "b3dfc5728984442b",
-      "titulo": "Europa mete presión y advierte de que, sin un acuerdo presupuestario a tiempo, no habrá dinero para la PAC en 2028",
-      "extracto": "El comisario europeo de Agricultura, Christophe Hansen, ha advertido en Bruselas de que, si los Estados miembros no cierran a tiempo el…",
-      "fecha": "2026-12-18T06:54:04Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/europa-mete-presion-y-advierte-de-que-sin-un-acuerdo-presupuestario-a-tiempo-no-habra-dinero-para-la-pac-en-2028/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/NO-HABRA-DINERO-PARA-LA-PAC-EUROPA-ASAJA-150x150.jpg",
-      "categorias": [
-        "PAC y ayudas"
-      ],
-      "local": false
     },
     {
       "id": "ac74bdd555f52f04",
