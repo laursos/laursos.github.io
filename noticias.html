@@ -48,6 +48,10 @@ main{padding:64px 0 80px}
 .pl-card{background:#fff;border:1px solid #E6E6E6;border-left:4px solid #147A59;border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
 .pl-fin{font-family:Montserrat,sans-serif;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#147A59}
 .pl-card.pronto{border-left-color:#C0392B}.pl-card.pronto .pl-fin{color:#C0392B}
+.pl-card{position:relative}.pl-card.cerrada{background:#F4F4F4;border-left-color:#B5B5B5}
+.pl-card.cerrada>*:not(.pl-acc):not(.pl-cerr){opacity:.55}.pl-card.cerrada .pl-fin{color:#6B6B6B}
+.pl-cerr{align-self:flex-start;font-family:Montserrat,sans-serif;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:#E2E2E2;color:#555}
+.pl-card.cerrada .pl-acc a:not(.cta){opacity:.55}
 .pl-card h3{margin:0;font-family:Montserrat,sans-serif;font-size:15.5px;line-height:1.35}
 .pl-org{margin:0;font-size:13px;color:#6B6B6B}
 .pl-acc{margin-top:auto;padding-top:12px;border-top:1px solid #EFEFEF;display:flex;justify-content:space-between;align-items:center;gap:12px}
@@ -93,17 +97,22 @@ main{padding:64px 0 80px}
   function segura(u){try{var x=new URL(u,location.href);return /^https?:$/.test(x.protocol)?x.href:null;}catch(e){return null;}}
   fetch('./data/plazos.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():{plazos:[]};}).then(function(d){
     var hoy=new Date().toISOString().slice(0,10);
-    var l=(d.plazos||[]).filter(function(p){return !p.fecha_fin||p.fecha_fin>=hoy;});
+    var hace7=new Date(Date.now()-7*864e5).toISOString().slice(0,10);
+    var abiertas=(d.plazos||[]).filter(function(p){return !p.fecha_fin||p.fecha_fin>=hoy;});
+    var cerradas=(d.plazos||[]).filter(function(p){return p.fecha_fin&&p.fecha_fin<hoy&&p.fecha_fin>=hace7;}).sort(function(a,b){return b.fecha_fin.localeCompare(a.fecha_fin);});
+    cerradas.forEach(function(p){p._cerrada=true;});
+    var l=abiertas.concat(cerradas);
     if(!l.length)return;
     l.forEach(function(p){
-      var c=el('article','pl-card'+(p.fecha_fin&&(new Date(p.fecha_fin)-new Date(hoy))/864e5<=21?' pronto':''));
-      c.appendChild(el('div','pl-fin',(p.fecha_inicio&&p.fecha_inicio>hoy)?'Abre el '+fmt.format(new Date(p.fecha_inicio+'T12:00:00Z'))+' · hasta el '+fmt.format(new Date(p.fecha_fin+'T12:00:00Z')):p.fecha_fin?'Plazo hasta el '+fmt.format(new Date(p.fecha_fin+'T12:00:00Z')):(p.texto_fin?'Plazo: '+p.texto_fin:'Plazo abierto')));
+      var c=el('article','pl-card'+(p._cerrada?' cerrada':(p.fecha_fin&&(new Date(p.fecha_fin)-new Date(hoy))/864e5<=21?' pronto':'')));
+      if(p._cerrada)c.appendChild(el('span','pl-cerr','Plazo cerrado'));
+      c.appendChild(el('div','pl-fin',p._cerrada?'Cerró el '+fmt.format(new Date(p.fecha_fin+'T12:00:00Z')):(p.fecha_inicio&&p.fecha_inicio>hoy)?'Abre el '+fmt.format(new Date(p.fecha_inicio+'T12:00:00Z'))+' · hasta el '+fmt.format(new Date(p.fecha_fin+'T12:00:00Z')):p.fecha_fin?'Plazo hasta el '+fmt.format(new Date(p.fecha_fin+'T12:00:00Z')):(p.texto_fin?'Plazo: '+p.texto_fin:'Plazo abierto')));
       c.appendChild(el('h3',null,p.titulo));
       c.appendChild(el('p','pl-org',[p.organismo,p.ambito].filter(Boolean).join(' · ')));
       if(p.para_quien)c.appendChild(el('p','pl-org','Para: '+p.para_quien));
       var a=el('div','pl-acc'),u=segura(p.url);
-      if(u){var v=el('a',null,'Ver convocatoria ↗');v.href=u;v.target='_blank';v.rel='noopener noreferrer';a.appendChild(v);}
-      var dn=(p.categorias||[]).indexOf('Daños y siniestros')>-1;var k=el('a','cta',dn?'Informe de daños →':'Consúltame →');k.href='./index.html#contacto';a.appendChild(k);
+      if(u&&!p._cerrada){var v=el('a',null,'Ver convocatoria ↗');v.href=u;v.target='_blank';v.rel='noopener noreferrer';a.appendChild(v);}
+      var dn=(p.categorias||[]).indexOf('Daños y siniestros')>-1;var k=el('a','cta',p._cerrada?'Avísame de la próxima convocatoria →':(dn?'Informe de daños →':'Consúltame →'));k.href='./index.html#contacto';a.appendChild(k);
       c.appendChild(a);grid.appendChild(c);
     });
     sec.hidden=false;

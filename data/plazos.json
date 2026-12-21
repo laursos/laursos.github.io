@@ -187,21 +187,6 @@
       ],
       "origen": "manual",
       "destacado": true
-    },
-    {
-      "id": "bdns-949857",
-      "titulo": "Extensión de la línea de ayudas directas del artículo 11 del Real Decreto-ley 6/2024, de 5 de noviembre (DANA)",
-      "organismo": "Agencia estatal de administración tributaria",
-      "ambito": "Comunitat Valenciana",
-      "publicada": "2026-12-18",
-      "fecha_inicio": null,
-      "fecha_fin": null,
-      "texto_fin": "26-02-2026",
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949857",
-      "categorias": [
-        "Daños y siniestros"
-      ],
-      "origen": "BDNS"
     }
   ]
 }

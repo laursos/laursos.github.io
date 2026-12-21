@@ -44,6 +44,7 @@ OTRAS_ZONAS = re.compile(
 # Entidades locales de interés (Diputación de Alicante y municipios de Alicante y Murcia)
 LOCALES = re.compile(r"diputaci[oó]n.*alicante|diputaci[oó]n.*alacant|" + ZONA.pattern, re.I)
 DIAS_BUSQUEDA = 150      # convocatorias publicadas en los últimos N días
+DIAS_CERRADA = 7        # días que una ayuda vencida sigue en la web, en gris («Plazo cerrado»)
 DIAS_SIN_FECHA = 45      # cuánto se muestra una convocatoria con plazo solo en texto
 MAX_DETALLES = 120       # consultas de detalle por ejecución (para no saturar la API)
 
@@ -210,7 +211,7 @@ def desde_bdns(anteriores, hoy):
         previa = anteriores.get(f"bdns-{num}")
         # Si ya la teníamos con fecha de fin, no hace falta volver a consultar
         if previa and previa.get("fecha_fin"):
-            if date.fromisoformat(previa["fecha_fin"]) >= hoy and not NO_UTIL.search(previa["titulo"]):
+            if date.fromisoformat(previa["fecha_fin"]) >= hoy - timedelta(days=DIAS_CERRADA) and not NO_UTIL.search(previa["titulo"]):
                 previa["titulo"] = titulo_corto(previa["titulo"])
                 plazos.append(previa)
             continue
@@ -257,7 +258,7 @@ def desde_manuales(hoy):
     salida = []
     for i, p in enumerate(datos.get("avisos", [])):
         fin = _fecha(p.get("fecha_fin"))
-        if not p.get("titulo") or not fin or fin < hoy:
+        if not p.get("titulo") or not fin or fin < hoy - timedelta(days=DIAS_CERRADA):
             continue
         salida.append({
             "id": p.get("id") or f"manual-{i}",
@@ -293,9 +294,20 @@ def actualizar():
     except Exception as ex:
         print(f"ERROR BDNS: {ex} -> se conservan las anteriores que sigan abiertas")
         bdns = [p for p in anteriores.values() if p.get("origen") == "BDNS"
-                and (not p.get("fecha_fin") or date.fromisoformat(p["fecha_fin"]) >= hoy)]
+                and (not p.get("fecha_fin") or date.fromisoformat(p["fecha_fin"]) >= hoy - timedelta(days=DIAS_CERRADA))]
     print(f"OK    Avisos manuales: {len(manuales)}")
 
+    # Plazo solo en texto pero con una fecha concreta («26-02-2026»): se usa esa fecha
+    for p in bdns:
+        if not p.get("fecha_fin") and p.get("texto_fin"):
+            m = re.search(r"\b(\d{1,2})[-/.](\d{1,2})[-/.](20\d{2})\b", p["texto_fin"])
+            if m:
+                try:
+                    p["fecha_fin"] = date(int(m.group(3)), int(m.group(2)), int(m.group(1))).isoformat()
+                except ValueError:
+                    pass
+    bdns = [p for p in bdns if not p.get("fecha_fin")
+            or date.fromisoformat(p["fecha_fin"]) >= hoy - timedelta(days=DIAS_CERRADA)]
     ids = {p["id"] for p in manuales}
     lista = manuales + [p for p in bdns if p["id"] not in ids]
     # Primero las destacadas (manuales), luego por fecha de cierre más próxima; sin fecha al final
