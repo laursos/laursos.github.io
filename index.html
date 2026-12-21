@@ -700,7 +700,7 @@ button.op-btn{border:0;cursor:pointer}
   </form>
 </dialog>
 <footer>
-  <span>© 2026 Laura Muñoz Socorro · Ingeniera Técnica Agrícola colegiada · Crevillente (Alicante) · <a href="tel:+34661915900">+34 661 915 900</a></span>
+  <span>© <span id="anio">2026</span> Laura Muñoz Socorro · Ingeniera Técnica Agrícola colegiada · Crevillente (Alicante) · <a href="tel:+34661915900">+34 661 915 900</a></span>
   <nav class="legal"><a href="./aviso-legal.html">Aviso legal</a><a href="./privacidad.html">Política de privacidad</a><a href="./cookies.html">Política de cookies</a><a href="https://www.linkedin.com/in/laura-munoz-ingeniera-agricola/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/laurams.agricola/" target="_blank" rel="noopener">Instagram</a></nav>
   <span class="ia">Algunas imágenes de esta web han sido generadas o editadas con inteligencia artificial con fines ilustrativos.</span>
   <span class="p">Profesional · Cercana · Confianza · Resultados</span>
@@ -756,7 +756,7 @@ const FONDOS={asesoramiento:['./img/agricola.jpg','./hero-asesoramiento.jpg','./
   maquinaria:['./maq-area.jpg','./hero-maquinaria.jpg','./img/maquinaria.jpg'],
   cinegetica:['./cin-hero.jpg?v=2','./cin-area.jpg','./cin-planes.jpg','./cin-recuperacion.jpg','./cin-danos.jpg','./cin-medidas.jpg','./cin-censos.jpg'],
   catastro:['./cat-fondo.jpg'],
-  medioambiente:['./ma-fondo.jpg','./hero-asesoramiento.jpg','./img/planes-abonado.jpg','./cin-recuperacion.jpg']};
+  medioambiente:['./hero-asesoramiento.jpg','./img/planes-abonado.jpg','./cin-recuperacion.jpg']};
 const fondos=(k,b)=>(FONDOS[k]||[]).map((u,n)=>`<img src="${u}" alt="" ${(n||b)?'loading="lazy"':''} class="${n?'':'on'}" onerror="if(this.classList.contains('on')&&this.nextElementSibling)this.nextElementSibling.classList.add('on');this.remove()">`).join('');
 const ICO_IMG=[[/roma|registro de maq/,'./img/ico-roma.png'],[/iteaf|inspecc/,'./img/ico-iteaf.png'],[/gasoleo/,'./img/ico-gasoleo.png']];
 const iconoServ=(k,t)=>{if(false){const n=t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');const m=ICO_IMG.find(([re])=>re.test(n));if(m)return `<img src="${m[1]}" alt="">`;}return icono(t);};
@@ -906,6 +906,8 @@ fetch('./data/plazos.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{plazos:[]}
     const dn=(p.categorias||[]).indexOf('Daños y siniestros')>-1,k=el('a','cta',dn?'Informe de daños →':'Consúltame →');k.href='#contacto';a.appendChild(k);
     li.appendChild(a);ul.appendChild(li);});
   sec.hidden=false;}).catch(()=>{});})();
+/* Año del pie, siempre el actual */
+(function(){const a=document.getElementById('anio');if(a)a.textContent=new Date().getFullYear();})();
 /* Botón copiar email (por si el visitante no tiene programa de correo configurado) */
 document.querySelectorAll('.copiar').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copiar);b.textContent='¡Copiado!';}catch(e){b.textContent='Selecciona y copia';}setTimeout(()=>b.textContent='Copiar',2000);}));
 /* Menú móvil */
