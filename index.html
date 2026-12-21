@@ -520,8 +520,8 @@ button.op-btn{border:0;cursor:pointer}
 .ay-i h3{margin:2px 0 0;font-family:var(--font-display);font-size:16.5px;line-height:1.3;text-transform:none;letter-spacing:0;color:var(--lm-black)}
 .ay-amb{font-size:13px;color:var(--lm-gray-500)}
 .ay-para{margin:0;font-size:14px;line-height:1.45;color:var(--lm-gray-700,#444)}
-.ay-acc{display:flex;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:6px;font-family:var(--font-display);font-weight:700;font-size:13.5px}
-.ay-acc a{color:var(--lm-green-dark)}.ay-acc a.cta{color:#fff;background:var(--lm-green);padding:7px 14px;border-radius:999px}
+.ay-acc{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line-2);font-family:var(--font-display);font-weight:600;font-size:13px}
+.ay-acc a{color:var(--lm-gray-500)}.ay-acc a.cta{color:var(--lm-green-dark);font-weight:700}.ay-acc a:hover{color:var(--lm-green);text-decoration:underline}
 .ay-nota{margin:14px 0 0;font-size:12.5px;color:var(--lm-gray-500)}
 /* Opiniones: tarjetas centradas, opinión y llamada lado a lado */
 #op-grid{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch}
@@ -902,8 +902,8 @@ fetch('./data/plazos.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{plazos:[]}
     li.appendChild(f);li.appendChild(el('h3',null,p.titulo));li.appendChild(el('span','ay-amb',p.ambito||''));
     if(p.para_quien)li.appendChild(el('p','ay-para','Para: '+p.para_quien));
     const a=el('div','ay-acc'),u=seg(p.url);
-    if(u){const v=el('a',null,'Ver convocatoria');v.href=u;v.target='_blank';v.rel='noopener noreferrer';a.appendChild(v);}
-    const dn=(p.categorias||[]).indexOf('Daños y siniestros')>-1,k=el('a','cta',dn?'Te preparo el informe':'Te ayudo a tramitarla');k.href='#contacto';a.appendChild(k);
+    if(u){const v=el('a',null,'Ver convocatoria ↗');v.href=u;v.target='_blank';v.rel='noopener noreferrer';a.appendChild(v);}
+    const dn=(p.categorias||[]).indexOf('Daños y siniestros')>-1,k=el('a','cta',dn?'Informe de daños →':'Consúltame →');k.href='#contacto';a.appendChild(k);
     li.appendChild(a);ul.appendChild(li);});
   sec.hidden=false;}).catch(()=>{});})();
 /* Botón copiar email (por si el visitante no tiene programa de correo configurado) */

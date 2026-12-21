@@ -45,14 +45,15 @@ main{padding:64px 0 80px}
 .plazos{padding:0 0 56px}
 .pl-sub{max-width:720px;color:#4A4A4A;line-height:1.6;margin:0 0 22px}
 .pl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-.pl-card{background:#fff;border:1px solid #E6E6E6;border-left:4px solid #C0392B;border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
-.pl-fin{font-family:Montserrat,sans-serif;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#C0392B}
+.pl-card{background:#fff;border:1px solid #E6E6E6;border-left:4px solid #147A59;border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.pl-fin{font-family:Montserrat,sans-serif;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#147A59}
+.pl-card.pronto{border-left-color:#C0392B}.pl-card.pronto .pl-fin{color:#C0392B}
 .pl-card h3{margin:0;font-family:Montserrat,sans-serif;font-size:15.5px;line-height:1.35}
 .pl-org{margin:0;font-size:13px;color:#6B6B6B}
-.pl-acc{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px}
-.pl-acc a{font-family:Montserrat,sans-serif;font-size:12.5px;font-weight:700;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid #147A59;color:#147A59}
-.pl-acc a.cta{background:#147A59;color:#fff}
-.pl-acc a:hover{background:#1FA67A;border-color:#1FA67A;color:#fff}
+.pl-acc{margin-top:auto;padding-top:12px;border-top:1px solid #EFEFEF;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.pl-acc a{font-family:Montserrat,sans-serif;font-size:13px;font-weight:600;text-decoration:none;color:#6B6B6B}
+.pl-acc a.cta{font-weight:700;color:#147A59}
+.pl-acc a:hover{color:#1FA67A;text-decoration:underline}
 .pl-nota{font-size:12.5px;color:#6B6B6B;margin:16px 0 0}
 </style>
 </head>
@@ -95,14 +96,14 @@ main{padding:64px 0 80px}
     var l=(d.plazos||[]).filter(function(p){return !p.fecha_fin||p.fecha_fin>=hoy;});
     if(!l.length)return;
     l.forEach(function(p){
-      var c=el('article','pl-card');
+      var c=el('article','pl-card'+(p.fecha_fin&&(new Date(p.fecha_fin)-new Date(hoy))/864e5<=21?' pronto':''));
       c.appendChild(el('div','pl-fin',(p.fecha_inicio&&p.fecha_inicio>hoy)?'Abre el '+fmt.format(new Date(p.fecha_inicio+'T12:00:00Z'))+' · hasta el '+fmt.format(new Date(p.fecha_fin+'T12:00:00Z')):p.fecha_fin?'Plazo hasta el '+fmt.format(new Date(p.fecha_fin+'T12:00:00Z')):(p.texto_fin?'Plazo: '+p.texto_fin:'Plazo abierto')));
       c.appendChild(el('h3',null,p.titulo));
       c.appendChild(el('p','pl-org',[p.organismo,p.ambito].filter(Boolean).join(' · ')));
       if(p.para_quien)c.appendChild(el('p','pl-org','Para: '+p.para_quien));
       var a=el('div','pl-acc'),u=segura(p.url);
-      if(u){var v=el('a',null,'Ver convocatoria');v.href=u;v.target='_blank';v.rel='noopener noreferrer';a.appendChild(v);}
-      var dn=(p.categorias||[]).indexOf('Daños y siniestros')>-1;var k=el('a','cta',dn?'Te preparo el informe de daños':'Te ayudo a tramitarla');k.href='./index.html#contacto';a.appendChild(k);
+      if(u){var v=el('a',null,'Ver convocatoria ↗');v.href=u;v.target='_blank';v.rel='noopener noreferrer';a.appendChild(v);}
+      var dn=(p.categorias||[]).indexOf('Daños y siniestros')>-1;var k=el('a','cta',dn?'Informe de daños →':'Consúltame →');k.href='./index.html#contacto';a.appendChild(k);
       c.appendChild(a);grid.appendChild(c);
     });
     sec.hidden=false;
