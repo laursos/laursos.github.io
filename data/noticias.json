@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-21T05:42:03Z",
+  "actualizado": "2026-12-21T15:25:05Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
       "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-21T05:42:03Z",
+      "fecha": "2026-12-21T15:25:05Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -16,6 +16,49 @@
       ],
       "local": false,
       "imagen_buscada": true
+    },
+    {
+      "id": "641b553535ec406d",
+      "titulo": "Aphidius, crisopas y plantas reservorio: claves para frenar el pulgón en invierno",
+      "extracto": "Koppert recomienda prevenir los focos de esta plaga en invierno para evitar problemas en primavera Valencia Fruits. Redacción. Durante los…",
+      "fecha": "2026-12-21T13:15:30Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/aphidius-crisopas-plantas-reservorio-claves-frenar-pulgon-invierno/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/12/Aphidius-colemani_Koppert-Biological-Systems-25-1-scaled.jpg",
+      "categorias": [
+        "Fitosanitarios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "75e4bd0652b2ff94",
+      "titulo": "Una sentencia del Supremo obliga al Gobierno a elaborar, en dos meses, la norma para articular los 370 millones en ayudas al olivar y viñedo",
+      "extracto": "Unión de Uniones ha mostrado su satisfacción por el fallo del Tribunal Supremo que, tras el recurso contencioso-administrativo interpuesto…",
+      "fecha": "2026-12-21T10:40:18Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/una-sentencia-del-supremo-obliga-al-gobierno-a-elaborar-en-dos-meses-la-norma-para-articular-los-370-millones-en-ayudas-al-olivar-y-vinedo/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/SENTENCIA-DEL-SUPREMO-OBLIGA-PAGAR-AYUDAS-OLIVAR-Y-VINEDO-UNION-UNIONES-150x150.jpg",
+      "categorias": [
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "b6a425fb06bb652e",
+      "titulo": "La C. Valenciana impulsa las quemas prescritas como herramienta de prevención de incendios forestales y gestión sostenible de los montes",
+      "extracto": "La Generalitat valenciana avanza en el uso de las quemas prescritas como herramienta de gestión forestal para prevenir incendios de alta…",
+      "fecha": "2026-12-21T10:02:32Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/la-c-valenciana-impulsa-las-quemas-prescritas-como-herramienta-de-prevencion-de-incendios-forestales-y-gestion-sostenible-de-los-montes/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LAS-QUEMAS-PRESCIPTAS-GENERALITAT-VALENCIANA-150x150.jpg",
+      "categorias": [
+        "Daños y siniestros"
+      ],
+      "local": false
     },
     {
       "id": "a810e255168a4d81",
@@ -97,10 +140,7 @@
       "url": "https://agroinformacion.com/europa-propone-cambios-en-la-actual-pac-para-flexibilizar-y-utilizar-sus-fondos-para-amortiguar-el-aumento-de-los-costes-energeticos/",
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/CAMBIOS-EN-LA-ACTUAL-PAC-AYUDAS-COSTES-ENERGETICOS-150x150.jpg",
       "categorias": [
-        "Fertilización",
-        "Riego y agua",
-        "PAC y ayudas",
-        "Mercados y precios"
+        "PAC y ayudas"
       ],
       "local": false
     },
@@ -130,7 +170,7 @@
       "url": "https://revistamercados.com/los-hogares-espanoles-gastan-1-875-euros-por-persona-al-ano-en-alimentacion/",
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Portada-gastronomica-sobre-alimentacion-en-Espana-1-1.webp",
       "categorias": [
-        "Mercados y precios"
+        "General"
       ],
       "local": false,
       "imagen_buscada": true
@@ -268,6 +308,21 @@
       "local": false
     },
     {
+      "id": "c907e001a8b517a6",
+      "titulo": "El Gobierno regional demanda que no se celebre el pleno del Consejo del Agua previsto para mañana miércoles",
+      "extracto": "El consejero de Agua mantiene un encuentro con representantes de los usuarios, empresarios, organizaciones agrarias y representantes de los…",
+      "fecha": "2026-12-14T23:00:00Z",
+      "fuente": "CARM - Agricultura",
+      "origen": "CARM - Agricultura",
+      "url": "http://www.carm.es/web/pagina?IDCONTENIDO=126904&IDTIPO=10&RASTRO=c$m122,70&PORCANALRSS=1",
+      "imagen": null,
+      "categorias": [
+        "Riego y agua"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
       "id": "6cac803583c9c9fe",
       "titulo": "Piden al Parlamento Europeo una simplificación real sobre fitosanitarios y registros ganaderos y eximir a las pequeñas explotaciones del formato electrónico",
       "extracto": "Unión de Uniones, en el marco de la reunión que se celebra este lunes 14 de los ponentes de la comisión de Agricultura y Desarrollo Rural…",
@@ -291,8 +346,7 @@
       "url": "https://phytoma.com/noticias/murcia-defiende-el-uso-excepcional-de-drones-para-los-tratamientos-fitosanitarios",
       "imagen": "http://phytoma.com/wp-content/uploads/2026/12/Banner-Suscribete-Newsletter-800x200_041226.jpg",
       "categorias": [
-        "Fitosanitarios",
-        "Maquinaria"
+        "Fitosanitarios"
       ],
       "local": true
     },
