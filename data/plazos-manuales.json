@@ -1,5 +1,5 @@
 {
-  "_instrucciones": "Avisos de ayudas que quieras destacar a mano. Cada aviso se muestra hasta su fecha_fin (incluida) y luego desaparece solo. Formato de fecha: AAAA-MM-DD. Copia el bloque de ejemplo dentro de 'avisos' y rellénalo. categorias (opcional): p. ej. [\"Daños y siniestros\"], [\"Jóvenes agricultores\"], [\"Modernización\"], [\"Maquinaria\"], [\"Caza\"]. Las de Daños y siniestros y Jóvenes agricultores salen primero.",
+  "_instrucciones": "Avisos de ayudas que quieras destacar a mano. Cada aviso se muestra hasta su fecha_fin (incluida) y luego desaparece solo. Formato de fecha: AAAA-MM-DD. Copia el bloque de ejemplo dentro de 'avisos' y rellénalo. categorias (opcional): p. ej. [\"Daños y siniestros\"], [\"Jóvenes agricultores\"], [\"Modernización\"], [\"Maquinaria\"], [\"Caza\"]. Las de Daños y siniestros y Jóvenes agricultores salen primero. Campo opcional para_quien: a quién va dirigida. Se rellena desde la hoja «Seguimiento de ayudas agrarias» (columna Mi gestión = Interesa).",
   "_ejemplo": {
     "titulo": "Ayudas a la incorporación de jóvenes agricultores 2027",
     "organismo": "Conselleria de Agricultura",
@@ -7,7 +7,153 @@
     "fecha_inicio": "2027-02-01",
     "fecha_fin": "2027-03-15",
     "url": "https://enlace-a-la-convocatoria",
-    "categorias": ["Jóvenes agricultores"]
+    "categorias": [
+      "Jóvenes agricultores"
+    ]
   },
-  "avisos": []
+  "avisos": [
+    {
+      "id": "bdns-890274",
+      "titulo": "Reafianzamiento de avales para pymes agrarias 2026",
+      "organismo": "Ministerio de Agricultura",
+      "ambito": "España",
+      "fecha_inicio": null,
+      "fecha_fin": "2026-12-31",
+      "para_quien": "Pymes y autónomos agrarios",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/890274",
+      "categorias": [
+        "Modernización"
+      ]
+    },
+    {
+      "id": "bdns-939415",
+      "titulo": "Rehabilitación de balsas de riego (seguridad)",
+      "organismo": "Generalitat Valenciana",
+      "ambito": "Comunitat Valenciana",
+      "fecha_inicio": "2026-11-07",
+      "fecha_fin": "2027-01-06",
+      "para_quien": "Comunidades de regantes y entidades de riego titulares de balsas registradas",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939415",
+      "categorias": [
+        "Riego"
+      ]
+    },
+    {
+      "id": "bdns-946581",
+      "titulo": "Indemnización por arranque obligatorio de cítricos con CYVCV",
+      "organismo": "Generalitat Valenciana",
+      "ambito": "Comunitat Valenciana",
+      "fecha_inicio": "2026-12-12",
+      "fecha_fin": "2027-01-11",
+      "para_quien": "Explotaciones de la CV con parcelas declaradas infectadas",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946581",
+      "categorias": [
+        "Daños y siniestros"
+      ]
+    },
+    {
+      "id": "bdns-948168",
+      "titulo": "Modernización de infraestructuras y sistemas de riego",
+      "organismo": "Generalitat Valenciana",
+      "ambito": "Comunitat Valenciana",
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2027-03-17",
+      "para_quien": "Comunidades de regantes con superficie en la CV",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948168",
+      "categorias": [
+        "Modernización"
+      ]
+    },
+    {
+      "id": "bdns-947387",
+      "titulo": "Ayudas por medidas voluntarias frente al CYVCV en cítricos",
+      "organismo": "Comunidad Autónoma de la Región de Murcia",
+      "ambito": "Región de Murcia",
+      "fecha_inicio": null,
+      "fecha_fin": "2027-04-15",
+      "para_quien": "Titulares de explotaciones de cítricos afectadas",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947387",
+      "categorias": [
+        "Daños y siniestros"
+      ]
+    },
+    {
+      "id": "bdns-886334",
+      "titulo": "Seguros agrarios: 47.º Plan (subvención estatal)",
+      "organismo": "Ministerio de Agricultura",
+      "ambito": "España",
+      "fecha_inicio": null,
+      "fecha_fin": "2027-07-31",
+      "para_quien": "Agricultores que contratan un seguro agrario",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/886334",
+      "categorias": [
+        "Seguros agrarios"
+      ]
+    },
+    {
+      "id": "bdns-950064",
+      "titulo": "Seguros agrarios: Plan 2027 (ayuda autonómica)",
+      "organismo": "Generalitat Valenciana",
+      "ambito": "Comunitat Valenciana",
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-12-31",
+      "para_quien": "Agricultores que contratan un seguro agrario en la CV",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950064",
+      "categorias": [
+        "Seguros agrarios"
+      ]
+    },
+    {
+      "id": "bdns-883338",
+      "titulo": "Línea ICO Crecimiento para explotaciones agrarias",
+      "organismo": "Ministerio de Agricultura",
+      "ambito": "España",
+      "fecha_inicio": null,
+      "fecha_fin": "2028-04-01",
+      "para_quien": "Pymes y autónomos agrarios",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/883338",
+      "categorias": [
+        "Modernización"
+      ]
+    },
+    {
+      "id": "bdns-915198",
+      "titulo": "Subvención de intereses de préstamos a explotaciones",
+      "organismo": "Ministerio de Agricultura",
+      "ambito": "España",
+      "fecha_inicio": "2026-06-28",
+      "fecha_fin": "2028-09-30",
+      "para_quien": "Titulares inscritos en el registro de explotaciones agrícolas o ganaderas",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/915198",
+      "categorias": [
+        "Modernización"
+      ]
+    },
+    {
+      "id": "bdns-915158",
+      "titulo": "Avales SAECA para el sector agroalimentario",
+      "organismo": "Ministerio de Agricultura",
+      "ambito": "España",
+      "fecha_inicio": "2026-07-01",
+      "fecha_fin": "2028-09-30",
+      "para_quien": "Titulares en REGEPA o REGA con al menos el 25 % de ingresos agrarios",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/915158",
+      "categorias": [
+        "Modernización"
+      ]
+    },
+    {
+      "id": "bdns-941154",
+      "titulo": "Línea ICO Agri Crecimiento y Expansión",
+      "organismo": "Ministerio de Agricultura",
+      "ambito": "España",
+      "fecha_inicio": "2026-10-23",
+      "fecha_fin": "2028-12-31",
+      "para_quien": "Pymes y autónomos agrarios",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/941154",
+      "categorias": [
+        "Modernización"
+      ]
+    }
+  ]
 }

@@ -53,7 +53,8 @@
     const fin = n.fecha_fin ? 'Hasta el ' + fecha(n.fecha_fin + 'T12:00:00Z') : (n.texto_fin ? 'Plazo: ' + corto(n.texto_fin, 60) : '');
     m.appendChild(crear('span', null, [fin, n.ambito].filter(Boolean).join(' · ')));
     t.appendChild(m);
-    t.appendChild(crear('h3', 'nc-tit', corto(n.titulo, 170)));
+    t.appendChild(crear('h3', 'nc-tit', n.titulo || ''));
+    if (n.para_quien) t.appendChild(crear('p', 'nc-ext', 'Para: ' + n.para_quien));
     const acc = crear('div', 'nc-acc');
     const href = urlSegura(n.url);
     if (href) { const v = crear('a', 'nc-leer', 'Ver convocatoria →'); v.href = href; v.target = '_blank'; v.rel = 'noopener noreferrer'; acc.appendChild(v); }
@@ -85,7 +86,7 @@
     m.appendChild(crear('span', null, [fecha(n.fecha), n.fuente].filter(Boolean).join(' · ')));
     t.appendChild(m);
     t.appendChild(crear('h3', 'nc-tit', n.titulo || ''));
-    if (n.extracto && String(n.extracto).trim()) t.appendChild(crear('p', 'nc-ext', corto(n.extracto, 140)));
+    if (n.extracto && String(n.extracto).trim()) t.appendChild(crear('p', 'nc-ext', String(n.extracto).trim()));
     if (danos) {
       const acc = crear('div', 'nc-acc');
       if (href) { const v = crear('a', 'nc-leer', 'Leer noticia →'); v.href = href; v.target = '_blank'; v.rel = 'noopener noreferrer'; acc.appendChild(v); }
@@ -158,7 +159,7 @@
   // Selección con cupos: hasta 2 plazos abiertos, 1 de caza y el resto agricultura
   function seleccionar(noticias, plazos) {
     const hoy = new Date().toISOString().slice(0, 10);
-    const abiertos = plazos.filter(p => !p.fecha_fin || p.fecha_fin >= hoy).slice(0, 2).map(p => Object.assign({ _plazo: true }, p));
+    const abiertos = plazos.filter(p => !p.fecha_fin || p.fecha_fin >= hoy).slice(0, 1).map(p => Object.assign({ _plazo: true }, p));
     const t = n => new Date(n.fecha).getTime() || 0;
     const DIA = 864e5;
     const esCaza = n => cats(n).includes('Caza');

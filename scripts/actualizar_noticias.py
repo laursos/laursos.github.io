@@ -31,9 +31,42 @@ def limpiar_html(texto):
 
 
 def recortar(texto, n):
+    """Recorta en el final de una frase (sin puntos suspensivos). Si no hay ninguna
+    frase completa antes del límite, en la última palabra."""
+    texto = re.sub(r"\s*(\[\s*(…|\.\.\.)\s*\]|…|\.\.\.)\s*$", "", texto or "").strip()
+    texto = re.sub(r"\s*(The post|La entrada|El artículo) .* (appeared first on|se publicó primero en|aparece primero en) .*$", "", texto, flags=re.I)
     if len(texto) <= n:
         return texto
-    return texto[:n].rsplit(" ", 1)[0].rstrip(".,;:") + "…"
+    trozo = texto[:n]
+    fin = max(trozo.rfind(". "), trozo.rfind("? "), trozo.rfind("! "))
+    if fin >= 80:
+        return trozo[:fin + 1]
+    return trozo.rsplit(" ", 1)[0].rstrip(".,;:") + "."
+
+
+def descripcion_de_pagina(url):
+    """Resumen que el propio medio publica para compartir la noticia (og:description / description)."""
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=15)
+        r.raise_for_status()
+        cab = r.text[:200000]
+        for nombre in ("og:description", "twitter:description", "description"):
+            for patron in (rf'<meta[^>]+(?:property|name)=["\']{nombre}["\'][^>]*content=["\']([^"\']+)',
+                           rf'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\']{nombre}["\']'):
+                m = re.search(patron, cab, re.I)
+                if m:
+                    return limpiar_html(m.group(1))
+    except Exception:
+        pass
+    return ""
+
+
+def resumen_completo(resumen, url):
+    """Si el feed trae el resumen cortado, usa el que el medio publica en la página."""
+    if resumen and not re.search(r"(…|\.\.\.|\[…\]|\[\.\.\.\])\s*$", resumen) and len(resumen) >= 120:
+        return resumen
+    otro = descripcion_de_pagina(url)
+    return otro if len(otro) > len(resumen or "") * 0.6 and len(otro) >= 60 else resumen
 
 
 def compilar_categorias(categorias):
@@ -105,14 +138,18 @@ def es_de_interes(texto, categorias_noticia, cfg):
         return True
     if _INTERES is None:
         comp = lambda k: re.compile("|".join(f"(?:{x})" for x in ic.get(k, [])) or "(?!x)x", re.I)
-        _INTERES = {k: comp(k) for k in ("incluir", "incluir_caza", "excluir", "otras_regiones", "zona_propia")}
+        _INTERES = {k: comp(k) for k in ("incluir", "incluir_caza", "excluir", "otras_regiones", "zona_propia", "contexto_agrario")}
     t = texto
     if _INTERES["excluir"].search(t):
         return False
     if _INTERES["otras_regiones"].search(t) and not _INTERES["zona_propia"].search(t):
         return False
-    clave = "incluir_caza" if "Caza" in categorias_noticia else "incluir"
-    return bool(_INTERES[clave].search(t))
+    if "Caza" in categorias_noticia:
+        return bool(_INTERES["incluir_caza"].search(t))
+    # Tiene que ser útil (ayudas, plazos, normativa...) y hablar del campo
+    if ic.get("contexto_agrario") and not _INTERES["contexto_agrario"].search(t):
+        return False
+    return bool(_INTERES["incluir"].search(t))
 
 
 def es_excluida(texto, categorias_noticia, exclusion):
@@ -295,7 +332,8 @@ def leer_fuente(fuente, categorias, cfg, exclusion=None):
         noticias.append({
             "id": hashlib.sha1(url.encode()).hexdigest()[:16],
             "titulo": titulo,
-            "extracto": recortar(resumen, cfg["longitud_extracto"]),
+            "extracto": recortar(resumen_completo(resumen, url), cfg["longitud_extracto"]),
+            "extracto_revisado": True,
             "fecha": fecha_iso(e),  # datetime o None; se resuelve en main()
             "fuente": nombre_fuente,
             "origen": fuente["nombre"],
@@ -355,6 +393,13 @@ def main():
             return False
         return True
     anteriores = {k: n for k, n in anteriores.items() if sigue_valida(n)}
+    revisadas = 0
+    for n in anteriores.values():
+        if n.get("extracto_revisado") or revisadas >= 60:
+            continue
+        revisadas += 1
+        n["extracto"] = recortar(resumen_completo(n.get("extracto", ""), n["url"]), cfg["longitud_extracto"])
+        n["extracto_revisado"] = True
     solo_zona = {f["nombre"] for f in cfg["fuentes"] if f.get("solo_zona")}
     anteriores = {k: n for k, n in anteriores.items()
                   if not (n.get("origen", n.get("fuente")) in solo_zona and not n.get("local"))}

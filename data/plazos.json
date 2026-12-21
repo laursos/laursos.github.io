@@ -1,9 +1,196 @@
 {
-  "actualizado": "2026-12-21T15:26:57Z",
+  "actualizado": "2026-12-21T23:35:16Z",
   "plazos": [
     {
+      "id": "bdns-890274",
+      "titulo": "Reafianzamiento de avales para pymes agrarias 2026",
+      "organismo": "Ministerio de Agricultura",
+      "ambito": "España",
+      "publicada": null,
+      "fecha_inicio": null,
+      "fecha_fin": "2026-12-31",
+      "texto_fin": null,
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/890274",
+      "para_quien": "Pymes y autónomos agrarios",
+      "categorias": [
+        "Modernización"
+      ],
+      "origen": "manual",
+      "destacado": true
+    },
+    {
+      "id": "bdns-939415",
+      "titulo": "Rehabilitación de balsas de riego (seguridad)",
+      "organismo": "Generalitat Valenciana",
+      "ambito": "Comunitat Valenciana",
+      "publicada": null,
+      "fecha_inicio": "2026-11-07",
+      "fecha_fin": "2027-01-06",
+      "texto_fin": null,
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939415",
+      "para_quien": "Comunidades de regantes y entidades de riego titulares de balsas registradas",
+      "categorias": [
+        "Riego"
+      ],
+      "origen": "manual",
+      "destacado": true
+    },
+    {
+      "id": "bdns-946581",
+      "titulo": "Indemnización por arranque obligatorio de cítricos con CYVCV",
+      "organismo": "Generalitat Valenciana",
+      "ambito": "Comunitat Valenciana",
+      "publicada": null,
+      "fecha_inicio": "2026-12-12",
+      "fecha_fin": "2027-01-11",
+      "texto_fin": null,
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946581",
+      "para_quien": "Explotaciones de la CV con parcelas declaradas infectadas",
+      "categorias": [
+        "Daños y siniestros"
+      ],
+      "origen": "manual",
+      "destacado": true
+    },
+    {
+      "id": "bdns-948168",
+      "titulo": "Modernización de infraestructuras y sistemas de riego",
+      "organismo": "Generalitat Valenciana",
+      "ambito": "Comunitat Valenciana",
+      "publicada": null,
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2027-03-17",
+      "texto_fin": null,
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948168",
+      "para_quien": "Comunidades de regantes con superficie en la CV",
+      "categorias": [
+        "Modernización"
+      ],
+      "origen": "manual",
+      "destacado": true
+    },
+    {
+      "id": "bdns-947387",
+      "titulo": "Ayudas por medidas voluntarias frente al CYVCV en cítricos",
+      "organismo": "Comunidad Autónoma de la Región de Murcia",
+      "ambito": "Región de Murcia",
+      "publicada": null,
+      "fecha_inicio": null,
+      "fecha_fin": "2027-04-15",
+      "texto_fin": null,
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947387",
+      "para_quien": "Titulares de explotaciones de cítricos afectadas",
+      "categorias": [
+        "Daños y siniestros"
+      ],
+      "origen": "manual",
+      "destacado": true
+    },
+    {
+      "id": "bdns-886334",
+      "titulo": "Seguros agrarios: 47.º Plan (subvención estatal)",
+      "organismo": "Ministerio de Agricultura",
+      "ambito": "España",
+      "publicada": null,
+      "fecha_inicio": null,
+      "fecha_fin": "2027-07-31",
+      "texto_fin": null,
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/886334",
+      "para_quien": "Agricultores que contratan un seguro agrario",
+      "categorias": [
+        "Seguros agrarios"
+      ],
+      "origen": "manual",
+      "destacado": true
+    },
+    {
+      "id": "bdns-950064",
+      "titulo": "Seguros agrarios: Plan 2027 (ayuda autonómica)",
+      "organismo": "Generalitat Valenciana",
+      "ambito": "Comunitat Valenciana",
+      "publicada": null,
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-12-31",
+      "texto_fin": null,
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950064",
+      "para_quien": "Agricultores que contratan un seguro agrario en la CV",
+      "categorias": [
+        "Seguros agrarios"
+      ],
+      "origen": "manual",
+      "destacado": true
+    },
+    {
+      "id": "bdns-883338",
+      "titulo": "Línea ICO Crecimiento para explotaciones agrarias",
+      "organismo": "Ministerio de Agricultura",
+      "ambito": "España",
+      "publicada": null,
+      "fecha_inicio": null,
+      "fecha_fin": "2028-04-01",
+      "texto_fin": null,
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/883338",
+      "para_quien": "Pymes y autónomos agrarios",
+      "categorias": [
+        "Modernización"
+      ],
+      "origen": "manual",
+      "destacado": true
+    },
+    {
+      "id": "bdns-915198",
+      "titulo": "Subvención de intereses de préstamos a explotaciones",
+      "organismo": "Ministerio de Agricultura",
+      "ambito": "España",
+      "publicada": null,
+      "fecha_inicio": "2026-06-28",
+      "fecha_fin": "2028-09-30",
+      "texto_fin": null,
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/915198",
+      "para_quien": "Titulares inscritos en el registro de explotaciones agrícolas o ganaderas",
+      "categorias": [
+        "Modernización"
+      ],
+      "origen": "manual",
+      "destacado": true
+    },
+    {
+      "id": "bdns-915158",
+      "titulo": "Avales SAECA para el sector agroalimentario",
+      "organismo": "Ministerio de Agricultura",
+      "ambito": "España",
+      "publicada": null,
+      "fecha_inicio": "2026-07-01",
+      "fecha_fin": "2028-09-30",
+      "texto_fin": null,
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/915158",
+      "para_quien": "Titulares en REGEPA o REGA con al menos el 25 % de ingresos agrarios",
+      "categorias": [
+        "Modernización"
+      ],
+      "origen": "manual",
+      "destacado": true
+    },
+    {
+      "id": "bdns-941154",
+      "titulo": "Línea ICO Agri Crecimiento y Expansión",
+      "organismo": "Ministerio de Agricultura",
+      "ambito": "España",
+      "publicada": null,
+      "fecha_inicio": "2026-10-23",
+      "fecha_fin": "2028-12-31",
+      "texto_fin": null,
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/941154",
+      "para_quien": "Pymes y autónomos agrarios",
+      "categorias": [
+        "Modernización"
+      ],
+      "origen": "manual",
+      "destacado": true
+    },
+    {
       "id": "bdns-949857",
-      "titulo": "Extensión de la línea de ayudas directas del artículo 11 del Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes ante los daños causados por la (DANA) entre el 28/10 y 4/11 2024. COMUNIDADES DE BIENES. Agricultura. Año 2025",
+      "titulo": "Extensión de la línea de ayudas directas del artículo 11 del Real Decreto-ley 6/2024, de 5 de noviembre (DANA)",
       "organismo": "Agencia estatal de administración tributaria",
       "ambito": "Comunitat Valenciana",
       "publicada": "2026-12-18",
@@ -13,81 +200,6 @@
       "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/949857",
       "categorias": [
         "Daños y siniestros"
-      ],
-      "origen": "BDNS"
-    },
-    {
-      "id": "bdns-928561",
-      "titulo": "Resolución del Vicepresidente Tercero y Conseller de Medio Ambiente, Infraestructuras, Territorio y de la Recuperación, para la concesión de una subvención a la Comunidad de Regantes San Felipe Neri, en 2026",
-      "organismo": "Secretaría autonómica de medio ambiente  y territorio",
-      "ambito": "Provincia de Alicante",
-      "publicada": "2026-09-09",
-      "fecha_inicio": "2026-09-07",
-      "fecha_fin": "2026-12-30",
-      "texto_fin": null,
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/928561",
-      "categorias": [
-        "Riego y agua"
-      ],
-      "origen": "BDNS"
-    },
-    {
-      "id": "bdns-928543",
-      "titulo": "Resolución del Vicepresidente Tercero y Conseller de Medio Ambiente, Infraestructuras, Territorio y de la Recuperación, para la concesión de una subvención a la Comunidad General de Regadío del Llevant, Margen Izquierda del Segura en 2026",
-      "organismo": "Secretaría autonómica de medio ambiente  y territorio",
-      "ambito": "Provincia de Alicante",
-      "publicada": "2026-09-09",
-      "fecha_inicio": "2026-09-07",
-      "fecha_fin": "2026-12-30",
-      "texto_fin": null,
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/928543",
-      "categorias": [
-        "Riego y agua"
-      ],
-      "origen": "BDNS"
-    },
-    {
-      "id": "bdns-939415",
-      "titulo": "Rehabilitación de balsas de riego para la mejora de condiciones de seguridad",
-      "organismo": "Secretaría autonómica de agricultura, agua, ganadería y pesca",
-      "ambito": "Comunitat Valenciana",
-      "publicada": "2026-11-03",
-      "fecha_inicio": "2026-01-01",
-      "fecha_fin": "2026-12-31",
-      "texto_fin": null,
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939415",
-      "categorias": [
-        "Riego y agua"
-      ],
-      "origen": "BDNS"
-    },
-    {
-      "id": "bdns-945056",
-      "titulo": "RESOLUCIÓN del director de la Agencia Valenciana de Fomento y Garantía Agraria, por la que se convocan ayudas a la destilación de subproductos de vinificación campaña 2026/2027",
-      "organismo": "Agencia valenciana de fomento y garantía agraria",
-      "ambito": "Comunitat Valenciana",
-      "publicada": "2026-11-26",
-      "fecha_inicio": "2026-12-10",
-      "fecha_fin": "2027-07-20",
-      "texto_fin": null,
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945056",
-      "categorias": [
-        "Ayudas agrarias"
-      ],
-      "origen": "BDNS"
-    },
-    {
-      "id": "bdns-947387",
-      "titulo": "Subvención a otorgar por concesión directa a determinados titulares de explotaciones agrícolas afectados por la adopción de medidas fitosanitarias voluntarias en materia de sanidad vegetal frente a Potexvirus citriflavivenae (CYVCV) en la Región de Murcia",
-      "organismo": "Consejería de agua, agricultura, ganadería y pesca",
-      "ambito": "Región de Murcia",
-      "publicada": "2026-12-09",
-      "fecha_inicio": null,
-      "fecha_fin": null,
-      "texto_fin": "15/04/2027",
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947387",
-      "categorias": [
-        "Sanidad vegetal"
       ],
       "origen": "BDNS"
     }

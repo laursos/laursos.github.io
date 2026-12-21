@@ -96,9 +96,10 @@ main{padding:64px 0 80px}
     if(!l.length)return;
     l.forEach(function(p){
       var c=el('article','pl-card');
-      c.appendChild(el('div','pl-fin',p.fecha_fin?'Plazo hasta el '+fmt.format(new Date(p.fecha_fin+'T12:00:00Z')):(p.texto_fin?'Plazo: '+p.texto_fin:'Plazo abierto')));
+      c.appendChild(el('div','pl-fin',(p.fecha_inicio&&p.fecha_inicio>hoy)?'Abre el '+fmt.format(new Date(p.fecha_inicio+'T12:00:00Z'))+' · hasta el '+fmt.format(new Date(p.fecha_fin+'T12:00:00Z')):p.fecha_fin?'Plazo hasta el '+fmt.format(new Date(p.fecha_fin+'T12:00:00Z')):(p.texto_fin?'Plazo: '+p.texto_fin:'Plazo abierto')));
       c.appendChild(el('h3',null,p.titulo));
       c.appendChild(el('p','pl-org',[p.organismo,p.ambito].filter(Boolean).join(' · ')));
+      if(p.para_quien)c.appendChild(el('p','pl-org','Para: '+p.para_quien));
       var a=el('div','pl-acc'),u=segura(p.url);
       if(u){var v=el('a',null,'Ver convocatoria');v.href=u;v.target='_blank';v.rel='noopener noreferrer';a.appendChild(v);}
       var dn=(p.categorias||[]).indexOf('Daños y siniestros')>-1;var k=el('a','cta',dn?'Te preparo el informe de daños':'Te ayudo a tramitarla');k.href='./index.html#contacto';a.appendChild(k);

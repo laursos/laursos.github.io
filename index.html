@@ -509,6 +509,20 @@ button.op-btn{border:0;cursor:pointer}
 .tile{cursor:pointer}
 .hero-btn{display:inline-block;margin-top:14px;background:var(--lm-green);color:#fff;font-family:var(--font-display);font-weight:700;font-size:15px;padding:13px 30px;border-radius:999px;transition:background .2s,transform .2s}
 .hero-btn:hover{background:var(--lm-green-dark);color:#fff;transform:translateY(-2px)}
+/* Ayudas con plazo abierto */
+.ay-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.ay-todas{font-family:var(--font-display);font-weight:700;font-size:14px;color:var(--lm-green-dark)}
+.ay-sub{margin:6px 0 18px;color:var(--lm-gray-500);font-size:15.5px;max-width:720px}
+.ay-lista{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.ay-i{background:#fff;border:1px solid var(--line-2);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.ay-fin{align-self:flex-start;font-family:var(--font-display);font-weight:700;font-size:12px;letter-spacing:.04em;padding:4px 10px;border-radius:999px;background:#e8f5ef;color:var(--lm-green-dark)}
+.ay-fin.pronto{background:#fdecea;color:#b3261e}.ay-fin.prox{background:#e8f0fb;color:#1f4e9c}
+.ay-i h3{margin:2px 0 0;font-family:var(--font-display);font-size:16.5px;line-height:1.3;text-transform:none;letter-spacing:0;color:var(--lm-black)}
+.ay-amb{font-size:13px;color:var(--lm-gray-500)}
+.ay-para{margin:0;font-size:14px;line-height:1.45;color:var(--lm-gray-700,#444)}
+.ay-acc{display:flex;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:6px;font-family:var(--font-display);font-weight:700;font-size:13.5px}
+.ay-acc a{color:var(--lm-green-dark)}.ay-acc a.cta{color:#fff;background:var(--lm-green);padding:7px 14px;border-radius:999px}
+.ay-nota{margin:14px 0 0;font-size:12.5px;color:var(--lm-gray-500)}
 /* Opiniones: tarjetas centradas, opinión y llamada lado a lado */
 #op-grid{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch}
 #op-grid>.op{flex:1 1 300px;max-width:520px;grid-column:auto;margin:0}
@@ -520,11 +534,11 @@ button.op-btn{border:0;cursor:pointer}
 
 <header class="hdr"><div class="wrap">
   <a class="brand" href="#sobre" title="Sobre mí"><img class="brand-logo" src="./img/logo-isotipo-recorte.png" alt="Logotipo de Laura Muñoz Socorro" style="width:54px;height:67px"><span class="pipe"></span><span><span class="n" style="display:block">Laura Muñoz Socorro</span><span class="r">Ingeniera Técnica Agrícola</span></span></a>
-  <nav class="nav"><a href="#servicios">Servicios</a><a href="#noticias">Noticias</a><a href="#sobre">Sobre mí</a><a href="#contacto">Contacto</a></nav>
+  <nav class="nav"><a href="#servicios">Servicios</a><a href="#ayudas">Ayudas</a><a href="#noticias">Noticias</a><a href="#sobre">Sobre mí</a><a href="#contacto">Contacto</a></nav>
   <a class="cta" href="#contacto"><span class="cta-l">Solicitar cita</span><span class="cta-s">Cita</span></a>
   <button class="menu-btn" id="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil"><span></span><span></span><span></span></button>
 </div>
-<nav class="menu-movil" id="menu-movil" aria-label="Menú"><a href="#servicios">Servicios</a><a href="#noticias">Noticias</a><a href="#sobre">Sobre mí</a><a href="#contacto">Contacto</a></nav><div class="prog" id="prog" aria-hidden="true"></div></header>
+<nav class="menu-movil" id="menu-movil" aria-label="Menú"><a href="#servicios">Servicios</a><a href="#ayudas">Ayudas</a><a href="#noticias">Noticias</a><a href="#sobre">Sobre mí</a><a href="#contacto">Contacto</a></nav><div class="prog" id="prog" aria-hidden="true"></div></header>
 
 <section class="hero" id="inicio">
   <div class="hero-card" style="background-color:#FEFFFD"><h1 style="color:#F7F3F3"><span style="font-size:clamp(22px,2.4vw,32px);letter-spacing:-0.426509px;color:#1FA67A">Ingeniera técnica agrícola en Alicante y Murcia</span></h1><p style="color:#FBFCFC"><b style="color:#126728"><span style="font-weight:normal">Asesoramiento técnico agrícola, cinegético y de maquinaria para mejorar tu explotación.</span></b></p><a class="hero-btn" href="#servicios">Ver servicios →</a></div>
@@ -574,6 +588,13 @@ button.op-btn{border:0;cursor:pointer}
 <div id="bloque-cinegetica" class="blk on" data-sub="cinegetica"><div class="panel t-cinegetica"><div class="pin"><h3 class="ph-t">Servicios cinegéticos</h3><p class="ph-d">Gestión técnica y documental de cotos y terrenos cinegéticos.</p><div class="sv"><div class="sv-i"><div><h4>Planes técnicos de caza</h4><p>Redacción y tramitación del plan técnico del coto, con inventario de especies y aprovechamientos adaptados al terreno.</p></div></div><div class="sv-i"><div><h4>Daños por fauna silvestre</h4><p>Valoración e informe técnico de los daños causados en cultivos por jabalí, conejo u otras especies, para reclamar o pedir medidas de control.</p></div></div><div class="sv-i"><div><h4>Recuperación de la caza menor</h4><p>Diagnóstico del hábitat y plan de medidas para recuperar la perdiz, el conejo y otras especies de caza menor.</p></div></div><div class="sv-i"><div><h4>Precintos digitales de caza</h4><p>Gestión y tramitación de los precintos digitales del coto.</p></div></div><div class="sv-i"><div><h4>Censos</h4><p>Censos de especies cinegéticas para conocer la población real del coto y justificar el plan técnico.</p></div></div><div class="sv-i"><div><h4>Medidas de gestión</h4><p>Diseño y seguimiento de mejoras en el coto: márgenes multifuncionales, siembras para la fauna, comederos, bebederos, refugios y control de predadores.</p></div></div><div class="sv-i"><div><h4>Revista de armas</h4><p>Tramitación de la revista de armas ante la Intervención de Armas de la Guardia Civil.</p></div></div></div><div class="pcta"><a href="#contacto">Solicitar presupuesto</a></div></div></div></div>
 <div id="bloque-medioambiente" class="blk on" data-sub="medioambiente"><div class="panel t-medioambiente"><div class="pin"><h3 class="ph-t">Medio ambiente y sostenibilidad</h3><p class="ph-d">Estudios y documentación ambiental para que tu proyecto o explotación cumpla la normativa y gane en eficiencia.</p><div class="sv"><div class="sv-i"><div><h4>Estudios de impacto ambiental</h4><p>Evaluación ambiental de proyectos agrarios: naves y construcciones rurales, transformación de secano a regadío o cambios de uso del suelo.</p></div></div><div class="sv-i"><div><h4>Estudios de integración paisajística</h4><p>Documento exigido por ayuntamientos o la Generalitat para justificar que la actuación encaja en el paisaje.</p></div></div><div class="sv-i"><div><h4>Huella de carbono de la explotación</h4><p>Cálculo de las emisiones a partir de gasóleo, electricidad, fertilización nitrogenada y otras entradas de la explotación.</p></div></div><div class="sv-i"><div><h4>Plan de reducción de emisiones</h4><p>Medidas priorizadas por coste y beneficio: eficiencia energética, fertilización ajustada y gestión de residuos.</p></div></div><div class="sv-i"><div><h4>Documentación ambiental para ayudas</h4><p>Memorias y justificación técnica para ayudas que exigen criterios ambientales o de sostenibilidad.</p></div></div><div class="sv-i"><div><h4>Informes para certificaciones de sostenibilidad</h4><p>Respaldo técnico para certificaciones y para los requisitos de cooperativas y clientes.</p></div></div></div><div class="pcta"><a href="#contacto">Solicitar presupuesto</a></div></div></div></div>
 <!--SERVICIOS:FIN--></div>
+</div></section>
+
+<section class="s ayudas" id="ayudas" aria-labelledby="ayudas-titulo" hidden><div class="wrap">
+  <div class="ay-top"><div><div class="eyebrow">Ayudas y subvenciones</div><h2 class="h2" id="ayudas-titulo">Ayudas con plazo abierto</h2></div><a class="ay-todas" href="./noticias.html#plazos">Ver todas <span aria-hidden="true">→</span></a></div>
+  <p class="ay-sub">Convocatorias para agricultores de Alicante y Murcia que siguen abiertas. Te digo si encajan en tu explotación y te preparo la solicitud.</p>
+  <ul class="ay-lista" id="ay-lista"></ul>
+  <p class="ay-nota">Plazos revisados en la Base de Datos Nacional de Subvenciones. Confirma siempre las bases en la convocatoria oficial.</p>
 </div></section>
 
 <section class="s soft noticias" id="noticias" aria-labelledby="noticias-titulo" data-json="./data/noticias.json" data-img-default="./img/noticia-default.jpg"><div class="wrap">
@@ -865,6 +886,26 @@ f.addEventListener('submit',async e=>{e.preventDefault();
   finally{b.disabled=false;b.textContent='Enviar opinión';}});})();
 
 
+
+/* Ayudas con plazo abierto (data/plazos.json): primero las que cierran antes */
+(function(){const sec=document.getElementById('ayudas'),ul=document.getElementById('ay-lista');if(!sec)return;
+const fmt=new Intl.DateTimeFormat('es-ES',{day:'numeric',month:'long',year:'numeric',timeZone:'Europe/Madrid'});
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
+const seg=u=>{try{const x=new URL(u,location.href);return /^https?:$/.test(x.protocol)?x.href:null;}catch(e){return null;}};
+fetch('./data/plazos.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{plazos:[]}).then(d=>{
+  const hoy=new Date().toISOString().slice(0,10),dia=864e5;
+  const l=(d.plazos||[]).filter(p=>p.fecha_fin&&p.fecha_fin>=hoy).sort((a,b)=>a.fecha_fin.localeCompare(b.fecha_fin)).slice(0,6);
+  if(!l.length)return;
+  l.forEach(p=>{const li=el('li','ay-i');
+    const prox=p.fecha_inicio&&p.fecha_inicio>hoy,dias=Math.round((new Date(p.fecha_fin)-new Date(hoy))/dia);
+    const f=el('span','ay-fin'+(prox?' prox':(dias<=21?' pronto':'')),prox?'Abre el '+fmt.format(new Date(p.fecha_inicio+'T12:00:00Z')):(dias<=21?'Cierra en '+dias+(dias===1?' día':' días'):'Hasta el '+fmt.format(new Date(p.fecha_fin+'T12:00:00Z'))));
+    li.appendChild(f);li.appendChild(el('h3',null,p.titulo));li.appendChild(el('span','ay-amb',p.ambito||''));
+    if(p.para_quien)li.appendChild(el('p','ay-para','Para: '+p.para_quien));
+    const a=el('div','ay-acc'),u=seg(p.url);
+    if(u){const v=el('a',null,'Ver convocatoria');v.href=u;v.target='_blank';v.rel='noopener noreferrer';a.appendChild(v);}
+    const dn=(p.categorias||[]).indexOf('Daños y siniestros')>-1,k=el('a','cta',dn?'Te preparo el informe':'Te ayudo a tramitarla');k.href='#contacto';a.appendChild(k);
+    li.appendChild(a);ul.appendChild(li);});
+  sec.hidden=false;}).catch(()=>{});})();
 /* Botón copiar email (por si el visitante no tiene programa de correo configurado) */
 document.querySelectorAll('.copiar').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copiar);b.textContent='¡Copiado!';}catch(e){b.textContent='Selecciona y copia';}setTimeout(()=>b.textContent='Copiar',2000);}));
 /* Menú móvil */

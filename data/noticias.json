@@ -47,48 +47,6 @@
       "local": false
     },
     {
-      "id": "b6a425fb06bb652e",
-      "titulo": "La C. Valenciana impulsa las quemas prescritas como herramienta de prevención de incendios forestales y gestión sostenible de los montes",
-      "extracto": "La Generalitat valenciana avanza en el uso de las quemas prescritas como herramienta de gestión forestal para prevenir incendios de alta…",
-      "fecha": "2026-12-21T10:02:32Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/la-c-valenciana-impulsa-las-quemas-prescritas-como-herramienta-de-prevencion-de-incendios-forestales-y-gestion-sostenible-de-los-montes/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LAS-QUEMAS-PRESCIPTAS-GENERALITAT-VALENCIANA-150x150.jpg",
-      "categorias": [
-        "Daños y siniestros"
-      ],
-      "local": false
-    },
-    {
-      "id": "a810e255168a4d81",
-      "titulo": "Alicante | Alicante reparte ayudas de 116.000 euros entre las fiestas de barrios y partidas y prima las orquestas",
-      "extracto": "Alicante: Alicante reparte ayudas de 116.000 euros entre las fiestas de barrios y partidas y prima las orquestas",
-      "fecha": "2026-12-19T10:30:21Z",
-      "fuente": "Alicante Plaza",
-      "origen": "Alicante Plaza",
-      "url": "https://alicanteplaza.es/alicanteplaza/alicante/alicante-reparte-ayudas-de-116000-euros-entre-las-fiestas-de-barrios-y-partidas-y-prima-las-orquestas",
-      "imagen": "https://alicanteplaza.es/jpg-media/articulos-1992742-social.jpg",
-      "categorias": [
-        "PAC y ayudas"
-      ],
-      "local": true
-    },
-    {
-      "id": "a36f009c0349ec08",
-      "titulo": "Hasta la propia Xunta empieza a asumir que los precios de la leche en los últimos contratos «son insuficientes»",
-      "extracto": "La Xunta ha trasladado este viernes 18 a la industria y la distribución del sector lácteo que ha constatado una subida de precios de la…",
-      "fecha": "2026-12-19T07:28:48Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/hasta-la-propia-xunta-empieza-a-asumir-que-los-precios-de-la-leche-en-los-ultimos-contratos-son-insuficientes/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LOS-PRECIOS-DE-LA-LECHE-BAJOS-XUNTA-150x150.jpg",
-      "categorias": [
-        "Mercados y precios"
-      ],
-      "local": false
-    },
-    {
       "id": "04020f78fe0aebb2",
       "titulo": "Ampliado hasta el 26 de diciembre el plazo de contratación de los seguros de cultivos herbáceos y la uva de vinificación",
       "extracto": "La Entidad Estatal de Seguros Agrarios (Enesa ) ha ampliado hasta el 26 de diciembre de 2026 el plazo de suscripción de determinados…",
@@ -99,34 +57,6 @@
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/CONTRATATACION-SEGUROS-AMPLIACION-150x150.jpg",
       "categorias": [
         "Gestión de la explotación"
-      ],
-      "local": false
-    },
-    {
-      "id": "e05a3ef205a4f37b",
-      "titulo": "VEGA BAJA | Almoradí aprueba un plan de 900.000 euros para impulsar la creación y modernización de empresas",
-      "extracto": "VEGA BAJA: Almoradí aprueba un plan de 900.000 euros para impulsar la creación y modernización de empresas",
-      "fecha": "2026-12-18T16:56:06Z",
-      "fuente": "Alicante Plaza",
-      "origen": "Alicante Plaza",
-      "url": "https://alicanteplaza.es/alicanteplaza/orihuela1/almoradi-aprueba-un-plan-de-900000-euros-para-impulsar-la-creacion-y-modernizacion-de-empresas",
-      "imagen": "https://alicanteplaza.es/jpg-media/articulos-1992564-social.jpg",
-      "categorias": [
-        "Modernización e inversiones"
-      ],
-      "local": true
-    },
-    {
-      "id": "dd2def68692c94d1",
-      "titulo": "VINALOPÓ | Aqualia alerta de posibles llamadas fraudulentas en Novelda en nombre de la compañía del agua",
-      "extracto": "VINALOPÓ: Aqualia alerta de posibles llamadas fraudulentas en Novelda en nombre de la compañía del agua",
-      "fecha": "2026-12-18T16:53:02Z",
-      "fuente": "Alicante Plaza",
-      "origen": "Alicante Plaza",
-      "url": "https://alicanteplaza.es/alicanteplaza/elda-vinalopo-mitja/aqualia-alerta-de-posibles-llamadas-fraudulentas-en-novelda-en-nombre-de-la-compania-del-agua",
-      "imagen": "https://alicanteplaza.es/jpg-media/articulos-165735-social.jpg",
-      "categorias": [
-        "Riego y agua"
       ],
       "local": false
     },
@@ -159,64 +89,6 @@
       ],
       "local": false,
       "imagen_buscada": true
-    },
-    {
-      "id": "ac74bdd555f52f04",
-      "titulo": "Los hogares españoles gastan 1.875 euros por persona al año en alimentación",
-      "extracto": "El gasto medio en alimentación por persona y año en España asciende a 1.874,8 euros. La carne es el producto al que se dedica un mayor…",
-      "fecha": "2026-12-18T06:00:21Z",
-      "fuente": "Revista Mercados",
-      "origen": "Revista Mercados",
-      "url": "https://revistamercados.com/los-hogares-espanoles-gastan-1-875-euros-por-persona-al-ano-en-alimentacion/",
-      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Portada-gastronomica-sobre-alimentacion-en-Espana-1-1.webp",
-      "categorias": [
-        "General"
-      ],
-      "local": false,
-      "imagen_buscada": true
-    },
-    {
-      "id": "cb4707a8676d5cf4",
-      "titulo": "La Región de Murcia abre a participación ciudadana la futura regulación de la vacunación contra la rabia",
-      "extracto": "El proyecto de orden para perros, gatos y hurones adapta la normativa de 2017 a la legislación regional y estatal de protección animal El…",
-      "fecha": "2026-12-17T23:00:00Z",
-      "fuente": "CARM - Agricultura",
-      "origen": "CARM - Agricultura",
-      "url": "http://www.carm.es/web/pagina?IDCONTENIDO=126954&IDTIPO=10&RASTRO=c$m122,70&PORCANALRSS=1",
-      "imagen": null,
-      "categorias": [
-        "General"
-      ],
-      "local": true,
-      "imagen_buscada": true
-    },
-    {
-      "id": "58cfe3f80591a674",
-      "titulo": "Alicante | El Taibilla abre paso a una segunda planta solar para abaratar el agua de la desaladora de Alicante",
-      "extracto": "Alicante: El Taibilla abre paso a una segunda planta solar para abaratar el agua de la desaladora de Alicante",
-      "fecha": "2026-12-17T05:00:06Z",
-      "fuente": "Alicante Plaza",
-      "origen": "Alicante Plaza",
-      "url": "https://alicanteplaza.es/alicanteplaza/alicante/el-taibilla-abre-paso-a-una-segunda-planta-solar-para-abaratar-el-agua-de-la-desaladora-de-alicante",
-      "imagen": "https://alicanteplaza.es/jpg-media/articulos-1991214-social.jpg",
-      "categorias": [
-        "Riego y agua"
-      ],
-      "local": true
-    },
-    {
-      "id": "8e42906f49cdea0c",
-      "titulo": "5 barricas | Bodega Teulada y la moscatel que evoluciona sin olvidar sus raíces",
-      "extracto": "5 barricas: Bodega Teulada y la moscatel que evoluciona sin olvidar sus raíces",
-      "fecha": "2026-12-17T05:00:05Z",
-      "fuente": "Alicante Plaza",
-      "origen": "Alicante Plaza",
-      "url": "https://alicanteplaza.es/alicanteplaza/5-barricas/bodega-teulada-y-la-moscatel-que-evoluciona-sin-olvidar-sus-raices-2026-12-16",
-      "imagen": "https://alicanteplaza.es/jpg-media/articulos-1990843-social.jpg",
-      "categorias": [
-        "Fitosanitarios"
-      ],
-      "local": false
     },
     {
       "id": "31e9003ee0a03500",
@@ -262,67 +134,6 @@
       "local": false
     },
     {
-      "id": "8f5514af5dd890f4",
-      "titulo": "VIP sitúa el relevo generacional y la gestión de recursos entre sus retos",
-      "extracto": "Garantizar a la gran distribución y a los socios internacionales un suministro constante durante los doce meses del año, abordando de forma…",
-      "fecha": "2026-12-16T06:46:46Z",
-      "fuente": "Revista Mercados",
-      "origen": "Revista Mercados",
-      "url": "https://revistamercados.com/vip-situa-el-relevo-generacional-y-la-gestion-de-recursos-entre-los-retos/",
-      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/VIP_Martin-Pinzger_Direttore_11zon.webp",
-      "categorias": [
-        "Jóvenes agricultores"
-      ],
-      "local": false,
-      "imagen_buscada": true
-    },
-    {
-      "id": "db7fb3a083335dc5",
-      "titulo": "La campaña #AutónomosAlFrente pone rostro a los autónomos que impulsan el relevo generacional en el campo",
-      "extracto": "El relevo generacional es uno de los grandes desafíos del campo valenciano, especialmente en las zonas rurales del interior, donde la…",
-      "fecha": "2026-12-15T10:14:47Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/la-campana-autonomosalfrente-pone-rostro-a-los-autonomos-que-impulsan-el-relevo-generacional-en-el-campo/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/PONER-CARA-A-LOS-AUTONOMOS-AL-FRENTE-AVA-ASAJA-150x150.jpg",
-      "categorias": [
-        "Jóvenes agricultores"
-      ],
-      "local": false
-    },
-    {
-      "id": "9e75335222f9115d",
-      "titulo": "NEIKER presenta los últimos avances en el manejo y conservación del cultivo de la patata",
-      "extracto": "El cambio climático y la aparición de enfermedades emergentes y reemergentes plantean nuevos desafíos para el cultivo de patata. A ello se…",
-      "fecha": "2026-12-15T07:50:00Z",
-      "fuente": "Phytoma",
-      "origen": "Phytoma",
-      "url": "https://phytoma.com/noticias/neiker-presenta-los-ultimos-avances-en-el-manejo-y-conservacion-del-cultivo-de-la-patata",
-      "imagen": "http://phytoma.com/wp-content/uploads/2026/12/Banner-Suscribete-Newsletter-800x200_041226.jpg",
-      "categorias": [
-        "Jóvenes agricultores",
-        "Fitosanitarios",
-        "Fertilización",
-        "Mercados y precios"
-      ],
-      "local": false
-    },
-    {
-      "id": "c907e001a8b517a6",
-      "titulo": "El Gobierno regional demanda que no se celebre el pleno del Consejo del Agua previsto para mañana miércoles",
-      "extracto": "El consejero de Agua mantiene un encuentro con representantes de los usuarios, empresarios, organizaciones agrarias y representantes de los…",
-      "fecha": "2026-12-14T23:00:00Z",
-      "fuente": "CARM - Agricultura",
-      "origen": "CARM - Agricultura",
-      "url": "http://www.carm.es/web/pagina?IDCONTENIDO=126904&IDTIPO=10&RASTRO=c$m122,70&PORCANALRSS=1",
-      "imagen": null,
-      "categorias": [
-        "Riego y agua"
-      ],
-      "local": false,
-      "imagen_buscada": true
-    },
-    {
       "id": "6cac803583c9c9fe",
       "titulo": "Piden al Parlamento Europeo una simplificación real sobre fitosanitarios y registros ganaderos y eximir a las pequeñas explotaciones del formato electrónico",
       "extracto": "Unión de Uniones, en el marco de la reunión que se celebra este lunes 14 de los ponentes de la comisión de Agricultura y Desarrollo Rural…",
@@ -351,36 +162,6 @@
       "local": true
     },
     {
-      "id": "3020e7900c2edd18",
-      "titulo": "La patata afronta tres grandes retos: relevo, sanidad y agua",
-      "extracto": "Para el presidente del Comité de Patata de FEPEX, el envejecimiento de los agricultores y la escasa incorporación de jóvenes representan un…",
-      "fecha": "2026-12-14T06:27:16Z",
-      "fuente": "Revista Mercados",
-      "origen": "Revista Mercados",
-      "url": "https://revistamercados.com/la-patata-afronta-tres-grandes-retos-relevo-sanidad-y-agua/",
-      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/patata_11zon.webp",
-      "categorias": [
-        "Jóvenes agricultores",
-        "Riego y agua"
-      ],
-      "local": false,
-      "imagen_buscada": true
-    },
-    {
-      "id": "ddc3fa01202cbe4d",
-      "titulo": "VEGA BAJA | El riesgo de inundación empuja el nuevo parque empresarial de Orihuela a La Matanza y marca su diseño",
-      "extracto": "VEGA BAJA: El riesgo de inundación empuja el nuevo parque empresarial de Orihuela a La Matanza y marca su diseño",
-      "fecha": "2026-12-14T05:00:06Z",
-      "fuente": "Alicante Plaza",
-      "origen": "Alicante Plaza",
-      "url": "https://alicanteplaza.es/alicanteplaza/orihuela1/el-riesgo-de-inundacion-empuja-el-nuevo-parque-empresarial-de-orihuela-a-la-matanza-y-marca-su-diseno",
-      "imagen": "https://alicanteplaza.es/jpg-media/articulos-1988633-social.jpg",
-      "categorias": [
-        "Daños y siniestros"
-      ],
-      "local": true
-    },
-    {
       "id": "d18998db6cd0d790",
       "titulo": "Sigue incrementándose las voces que exigen que se amplíen hasta 2030 los plazos para realizar el registro electrónico de fitosanitarios",
       "extracto": "COAG IR Murcia exige al Ministerio de Agricultura, Pesca y Alimentación que apruebe, antes del 1 de enero de 2027, la ampliación del plazo…",
@@ -393,20 +174,6 @@
         "Fitosanitarios"
       ],
       "local": true
-    },
-    {
-      "id": "e7626340846cc1bc",
-      "titulo": "Euskadi abona un segundo pago de más de 8,6 millones de euros de la PAC 2026 y alcanza el 89% de ejecución de los pagos",
-      "extracto": "El Departamento de Alimentación, Desarrollo Rural, Agricultura y Pesca del Gobierno vasco ha resuelto el pago de más de 8,6 millones de…",
-      "fecha": "2026-12-11T08:49:45Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/euskadi-abona-un-segundo-pago-de-mas-de-86-millones-de-euros-de-la-pac-2026-y-alcanza-el-89-de-ejecucion-de-los-pagos/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/DE-LA-PAC-2026-PAGOS-GOBIERNO-VASCO-150x150.jpg",
-      "categorias": [
-        "PAC y ayudas"
-      ],
-      "local": false
     },
     {
       "id": "6accaa8918919896",
@@ -496,20 +263,6 @@
       "imagen_buscada": true
     },
     {
-      "id": "2686739d0079f5f8",
-      "titulo": "Tierra de empresas | Aefa y Caja Rural Central impulsan la competitividad y el relevo generacional en la empresa familiar",
-      "extracto": "Tierra de empresas: Aefa y Caja Rural Central impulsan la competitividad y el relevo generacional en la empresa familiar",
-      "fecha": "2026-12-09T16:26:57Z",
-      "fuente": "Alicante Plaza",
-      "origen": "Alicante Plaza",
-      "url": "https://alicanteplaza.es/alicanteplaza/tierra-de-empresas-alicante/aefa-y-caja-rural-central-impulsan-la-competitividad-y-el-relevo-generacional-en-la-empresa-familiar",
-      "imagen": "https://alicanteplaza.es/jpg-media/articulos-1985573-social.jpg",
-      "categorias": [
-        "Jóvenes agricultores"
-      ],
-      "local": false
-    },
-    {
       "id": "1b0a91b89842ce1e",
       "titulo": "Comunicado Gripe Aviar",
       "extracto": "Tras la reunión mantenida con la Dirección General de Ganadería, informamos a todos los cazadores y sociedades que, por el momento, no se…",
@@ -538,36 +291,6 @@
         "Mercados y precios"
       ],
       "local": false
-    },
-    {
-      "id": "40f41b3e5232a5f2",
-      "titulo": "Intercitrus lanza una campaña de promoción en Reino Unido",
-      "extracto": "La interprofesional invierte más de 500.000 euros de fondos propios en una campaña de ‘choque’ en el mercado británico Valencia Fruits…",
-      "fecha": "2026-12-08T11:19:05Z",
-      "fuente": "Valencia Fruits",
-      "origen": "Valencia Fruits",
-      "url": "https://valenciafruits.com/intercitrus-lanza-una-campana-de-promocion-en-reino-unido/",
-      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/12/Intercitrus.jpg",
-      "categorias": [
-        "Mercados y precios"
-      ],
-      "local": false,
-      "imagen_buscada": true
-    },
-    {
-      "id": "18ae73d50eb35281",
-      "titulo": "La UE prolonga hasta 2036 las importaciones ecológicas sin exigir las mismas normas que a los productores europeos",
-      "extracto": "La Unió alerta de la doble vara de medir comunitaria mientras la Comunitat Valenciana pierde en un año 114 operadores ecológicos y 1.330…",
-      "fecha": "2026-12-08T06:21:00Z",
-      "fuente": "Valencia Fruits",
-      "origen": "Valencia Fruits",
-      "url": "https://valenciafruits.com/ue-prolonga-hasta-2036-importaciones-ecologicas-sin-exigir-mismas-normas-productores-europeos/",
-      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/12/Foto-AE-recurs-1-1.jpg",
-      "categorias": [
-        "Mercados y precios"
-      ],
-      "local": false,
-      "imagen_buscada": true
     },
     {
       "id": "619a1cc7e25dca31",

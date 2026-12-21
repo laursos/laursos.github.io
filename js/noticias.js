@@ -158,7 +158,7 @@
     cuerpo.appendChild(meta);
     cuerpo.appendChild(crear('p', 'nt-tit', n.titulo || ''));
     // Si el extracto viene vacío, no se muestra el bloque
-    if (n.extracto && String(n.extracto).trim()) cuerpo.appendChild(crear('p', 'nt-ext', corto(n.extracto, 140)));
+    if (n.extracto && String(n.extracto).trim()) cuerpo.appendChild(crear('p', 'nt-ext', String(n.extracto).trim()));
     const pie = crear('div', 'nt-pie');
     pie.appendChild(crear('span', 'nt-fuente', n.fuente || ''));
     pie.appendChild(crear('span', 'nt-leer', 'Seguir leyendo →'));

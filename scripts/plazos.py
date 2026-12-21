@@ -179,6 +179,30 @@ def estado(det, recepcion, hoy):
     return False, None, texto
 
 
+# Convocatorias que no sirven a los clientes: concesiones directas a una entidad concreta,
+# vino y ganadería (fuera de la especialidad)
+NO_UTIL = re.compile(
+    r"concesi[oó]n de una subvenci[oó]n a (la|el) |subvenci[oó]n nominativa|"
+    r"vinificaci|destilaci|\bvino\b|bodega|ganader|bovin|ovin|caprin|porcin|av[ií]col|ap[ií]col|cun[ií]col", re.I)
+
+
+def titulo_corto(t):
+    """Quita el encabezado administrativo («Resolución de ... por la que se convocan ...»)."""
+    t = re.sub(r"\s+", " ", t or "").strip()
+    original = t
+    m = re.search(r"\bpor (?:la|el) que se (?:convocan?|aprueban?|establecen?|regulan?|conceden?)\s+(.+)", t, re.I)
+    if m and len(m.group(1)) > 20:
+        t = m.group(1)
+    t = re.sub(r"^(?:las|los|la|el)\s+", "", t, flags=re.I)
+    t = t[:1].upper() + t[1:]
+    if len(t) > 150:  # se corta en la última coma o paréntesis antes de 150, sin puntos suspensivos
+        corte = max(t.rfind(",", 0, 150), t.rfind(" (", 0, 150), t.rfind(" de ", 60, 150))
+        t = t[:corte if corte > 60 else 150].rstrip(" ,;(")
+    if re.search(r"\bdana\b", original, re.I) and not re.search(r"\bdana\b", t, re.I):
+        t += " (DANA)"
+    return t
+
+
 def desde_bdns(anteriores, hoy):
     plazos, consultas = [], 0
     for c in candidatas():
@@ -186,7 +210,8 @@ def desde_bdns(anteriores, hoy):
         previa = anteriores.get(f"bdns-{num}")
         # Si ya la teníamos con fecha de fin, no hace falta volver a consultar
         if previa and previa.get("fecha_fin"):
-            if date.fromisoformat(previa["fecha_fin"]) >= hoy:
+            if date.fromisoformat(previa["fecha_fin"]) >= hoy and not NO_UTIL.search(previa["titulo"]):
+                previa["titulo"] = titulo_corto(previa["titulo"])
                 plazos.append(previa)
             continue
         if consultas >= MAX_DETALLES:
@@ -204,6 +229,9 @@ def desde_bdns(anteriores, hoy):
         if not abierta:
             continue
         titulo = re.sub(r"\s+", " ", det.get("descripcion") or c.get("descripcion") or "").strip()
+        if NO_UTIL.search(titulo):
+            continue
+        titulo = titulo_corto(titulo)
         organo = det.get("organo") or {}
         plazos.append({
             "id": f"bdns-{num}",
@@ -241,6 +269,7 @@ def desde_manuales(hoy):
             "fecha_fin": fin.isoformat(),
             "texto_fin": None,
             "url": p.get("url", ""),
+            "para_quien": p.get("para_quien"),
             "categorias": p.get("categorias") or _categorias(p["titulo"]),
             "origen": "manual",
             "destacado": True,

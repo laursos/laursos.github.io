@@ -44,8 +44,8 @@
 .nt-cats{display:flex;gap:6px;flex-wrap:wrap}
 .nt-cat{font-family:var(--nt-display);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:4px 10px;border-radius:999px;background:var(--nt-citrico-tinte);color:var(--nt-citrico-osc)}
 .nt-fecha{font-size:12px;color:var(--nt-texto-3)}
-.nt-tit{margin:0;font-family:var(--nt-display);font-weight:700;font-size:17px;line-height:1.3;color:var(--nt-texto);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.nt-ext{margin:0;font-size:14px;line-height:1.55;color:var(--nt-texto-2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.nt-tit{margin:0;font-family:var(--nt-display);font-weight:700;font-size:17px;line-height:1.3;color:var(--nt-texto);overflow:hidden}
+.nt-ext{margin:0;font-size:14px;line-height:1.55;color:var(--nt-texto-2);overflow:hidden}
 .nt-pie{margin-top:auto;padding-top:12px;border-top:1px solid var(--nt-fondo);display:flex;justify-content:space-between;align-items:center;gap:12px}
 .nt-fuente{font-size:12px;font-weight:600;color:var(--nt-texto-2);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .nt-leer{flex-shrink:0;font-family:var(--nt-display);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--nt-verde-osc)}
