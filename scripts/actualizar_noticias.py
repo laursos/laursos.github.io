@@ -345,6 +345,52 @@ def leer_fuente(fuente, categorias, cfg, exclusion=None):
     return noticias
 
 
+# Imágenes de la web según el tema, para noticias sin imagen propia o con una genérica del medio
+IMG_TEMA = {
+    "Daños y siniestros": ["./img/informes.jpg", "./cin-danos.jpg"],
+    "Cítricos": ["./img/agricola.jpg", "./img/maquinaria.jpg"],
+    "Frutales": ["./img/agricola.jpg"],
+    "Hortalizas": ["./hero-asesoramiento.jpg", "./img/asesoramiento-integral.jpg"],
+    "Fitosanitarios": ["./img/maquinaria.jpg", "./hero-maquinaria.jpg"],
+    "Fertilización": ["./img/planes-abonado.jpg"],
+    "Riego y agua": ["./img/planes-abonado.jpg"],
+    "Maquinaria": ["./maq-area.jpg", "./hero-maquinaria.jpg"],
+    "Caza": ["./cin-area.jpg", "./cin-hero.jpg?v=2"],
+    "Jóvenes agricultores": ["./img/asesoramiento-integral.jpg"],
+    "Modernización e inversiones": ["./img/agritech.jpg", "./norm-subvenciones.jpg"],
+    "PAC y ayudas": ["./norm-subvenciones.jpg", "./norm-pac.jpg"],
+    "Gestión de la explotación": ["./img/cuaderno-campo.jpg"],
+    "Mercados y precios": ["./img/analisis-datos.jpg"],
+}
+IMG_GENERICA = re.compile(r"banner|newsletter|suscri|subscrib|logo|placeholder|default|avatar|icono|favicon", re.I)
+
+
+def imagen_grande(url):
+    """WordPress sirve miniaturas (…-150x150.jpg): se pide la imagen original."""
+    return re.sub(r"-(\d{2,3})x(\d{2,3})(\.(?:jpe?g|png|webp))(\?.*)?$", r"\3", url, flags=re.I) if url else url
+
+
+def ajustar_imagenes(lista):
+    """Usa la imagen propia de la noticia; si no tiene o es genérica del medio
+    (un banner, un logo o la misma imagen en varias noticias), una de la web según el tema."""
+    usos = {}
+    for n in lista:
+        if n.get("imagen") and not n["imagen"].startswith("./"):
+            clave = (n.get("fuente"), n["imagen"])
+            usos[clave] = usos.get(clave, 0) + 1
+    for n in lista:
+        im = n.get("imagen")
+        if im and im.startswith("./"):
+            im = None  # se vuelve a elegir por si ha cambiado el tema
+        if im and (IMG_GENERICA.search(im) or usos.get((n.get("fuente"), im), 0) > 1):
+            im = None
+        if im:
+            n["imagen"] = imagen_grande(im)
+            continue
+        opciones = next((IMG_TEMA[c] for c in n.get("categorias", []) if c in IMG_TEMA), ["./hero-asesoramiento.jpg"])
+        n["imagen"] = opciones[int(n["id"][:6], 16) % len(opciones)]
+
+
 def main():
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     categorias = compilar_categorias(cfg["categorias"])
@@ -431,6 +477,7 @@ def main():
              if datetime.fromisoformat(n["fecha"].replace("Z", "+00:00")) >= limite]
     lista.sort(key=lambda n: n["fecha"], reverse=True)
     lista = lista[: cfg["max_noticias"]]
+    ajustar_imagenes(lista)
 
     SALIDA.parent.mkdir(parents=True, exist_ok=True)
     SALIDA.write_text(json.dumps({

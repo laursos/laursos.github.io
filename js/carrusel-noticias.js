@@ -22,7 +22,7 @@
   // Noticias de la zona (provincia de Alicante y Región de Murcia): +4 días de ventaja
   const CAZA_UTIL = /plazo|veda|orden|temporada|convocatoria|ayuda|subvenci|licencia|precinto|da[ñn]os|jabal|restricci|normativa|\bley\b|prohibici|coto|plan t[eé]cnico|reclamo|gripe aviar/i;
   // Imagen propia por tema (no se usan las fotos de los medios: evita problemas de derechos de autor)
-  const IMG_TEMA = {'Daños y siniestros':'./img/informes.jpg','Jóvenes agricultores':'./norm-subvenciones.jpg','Modernización e inversiones':'./norm-subvenciones.jpg','Cítricos':'./img/agricola.jpg','Hortalizas':'./img/planes-abonado.jpg','Frutales':'./img/informes.jpg','Fitosanitarios':'./hero-maquinaria.jpg','Fertilización':'./img/planes-abonado.jpg','Riego y agua':'./img/planes-abonado.jpg','PAC y ayudas':'./norm-pac.jpg','Maquinaria':'./maq-area.jpg','Gestión de la explotación':'./img/cuaderno-campo.jpg','Agricultura ecológica':'./img/agricola.jpg','Mercados y precios':'./img/analisis-datos.jpg','Caza':'./cin-area.jpg'};
+  const IMG_TEMA = {'Daños y siniestros':'./img/informes.jpg','Jóvenes agricultores':'./norm-subvenciones.jpg','Modernización e inversiones':'./norm-subvenciones.jpg','Cítricos':'./img/agricola.jpg','Hortalizas':'./img/planes-abonado.jpg','Frutales':'./img/agricola.jpg','Fitosanitarios':'./hero-maquinaria.jpg','Fertilización':'./img/planes-abonado.jpg','Riego y agua':'./img/planes-abonado.jpg','PAC y ayudas':'./norm-pac.jpg','Maquinaria':'./maq-area.jpg','Gestión de la explotación':'./img/cuaderno-campo.jpg','Agricultura ecológica':'./img/agricola.jpg','Mercados y precios':'./img/analisis-datos.jpg','Caza':'./cin-area.jpg'};
   function imagenTema(n){const c=(Array.isArray(n.categorias)&&n.categorias.length?n.categorias:[n.categoria||'General']);for(const x of c){if(IMG_TEMA[x])return IMG_TEMA[x];}return IMG_DEFECTO;}
   // Extracto breve (cita corta con enlace a la fuente)
   function corto(t,max){t=String(t||'').trim();if(t.length<=max)return t;return t.slice(0,max).replace(/\s+\S*$/,'').replace(/[.,;:]$/,'')+'…';}
@@ -76,8 +76,12 @@
     const img = document.createElement('img');
     img.alt = ''; img.decoding = 'async';
     img.loading = i === 0 ? 'eager' : 'lazy';
-    img.src = n._plazo ? IMG_PLAZO : imagenTema(n);
-    img.addEventListener('error', () => { if (!img.src.endsWith(IMG_DEFECTO.replace('./', ''))) img.src = IMG_DEFECTO; });
+    const tema = n._plazo ? IMG_PLAZO : imagenTema(n);
+    img.src = (!n._plazo && urlSegura(n.imagen)) || tema;
+    img.addEventListener('error', () => {
+      if (img.dataset.paso !== '1') { img.dataset.paso = '1'; img.src = tema; }
+      else if (!img.src.endsWith(IMG_DEFECTO.replace('./', ''))) img.src = IMG_DEFECTO;
+    });
     a.appendChild(img);
     const t = crear('div', 'nc-txt');
     const m = crear('div', 'nc-meta');

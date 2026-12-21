@@ -25,7 +25,7 @@
   const IMG_DEFECTO = seccion.dataset.imgDefault || './img/noticia-default.jpg';
   const POR_PAGINA = 6;
   // Imagen propia por tema (no se usan las fotos de los medios: evita problemas de derechos de autor)
-  const IMG_TEMA = {'Cítricos':'./img/agricola.jpg','Hortalizas':'./img/planes-abonado.jpg','Frutales':'./img/informes.jpg','Fitosanitarios':'./hero-maquinaria.jpg','Fertilización':'./img/planes-abonado.jpg','Riego y agua':'./img/planes-abonado.jpg','PAC y ayudas':'./norm-pac.jpg','Maquinaria':'./maq-area.jpg','Gestión de la explotación':'./img/cuaderno-campo.jpg','Agricultura ecológica':'./img/agricola.jpg','Mercados y precios':'./img/analisis-datos.jpg','Caza':'./cin-area.jpg'};
+  const IMG_TEMA = {'Cítricos':'./img/agricola.jpg','Hortalizas':'./img/planes-abonado.jpg','Frutales':'./img/agricola.jpg','Fitosanitarios':'./hero-maquinaria.jpg','Fertilización':'./img/planes-abonado.jpg','Riego y agua':'./img/planes-abonado.jpg','PAC y ayudas':'./norm-pac.jpg','Maquinaria':'./maq-area.jpg','Gestión de la explotación':'./img/cuaderno-campo.jpg','Agricultura ecológica':'./img/agricola.jpg','Mercados y precios':'./img/analisis-datos.jpg','Caza':'./cin-area.jpg'};
   function imagenTema(n){const c=(Array.isArray(n.categorias)&&n.categorias.length?n.categorias:[n.categoria||'General']);for(const x of c){if(IMG_TEMA[x])return IMG_TEMA[x];}return IMG_DEFECTO;}
   // Extracto breve (cita corta con enlace a la fuente)
   function corto(t,max){t=String(t||'').trim();if(t.length<=max)return t;return t.slice(0,max).replace(/\s+\S*$/,'').replace(/[.,;:]$/,'')+'…';}
@@ -138,9 +138,12 @@
     img.loading = 'lazy';
     img.decoding = 'async';
     img.alt = '';
-    img.src = urlSegura(n.imagen) || IMG_DEFECTO;
+    const tema = imagenTema(n);
+    img.src = urlSegura(n.imagen) || tema;
     img.addEventListener('error', function () {
-      if (!img.src.endsWith(IMG_DEFECTO.replace('./', ''))) img.src = IMG_DEFECTO;
+      // Si la imagen del medio no carga: la del tema; si tampoco, la genérica
+      if (img.dataset.paso !== '1') { img.dataset.paso = '1'; img.src = tema; }
+      else if (!img.src.endsWith(IMG_DEFECTO.replace('./', ''))) img.src = IMG_DEFECTO;
     });
     fig.appendChild(img);
     a.appendChild(fig);
