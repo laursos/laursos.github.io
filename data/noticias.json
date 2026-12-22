@@ -1,6 +1,105 @@
 {
-  "actualizado": "2026-12-22T00:37:15Z",
+  "actualizado": "2026-12-22T14:02:55Z",
   "noticias": [
+    {
+      "id": "4a705ac967bcbff1",
+      "titulo": "Begoña García Bernal: “Producir alimentos cerca de donde se consumen es una fortaleza estratégica”",
+      "extracto": "La secretaria de Estado de Agricultura y Alimentación destaca el papel del producto de kilómetro 0, la recuperación de tierras agrícolas y el relevo generacional para fortalecer el sector primario balear",
+      "extracto_revisado": true,
+      "fecha": "2026-12-22T13:57:55Z",
+      "fuente": "MAPA",
+      "origen": "MAPA",
+      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a-bernal---producir-alimentos-cerca-de-donde-se-consumen-es-una-fortaleza-estrat-gica-/afde732c-7a85-401c-82bf-2b4cb05a09a8",
+      "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/altos-cargos/begona-garcia-bernal/08-06-2026-b-garcia-baleares---1-.jpg/jcr:content/08.06.2026%20B%20Garcia%20Baleares%20%20(1).jpg",
+      "categorias": [
+        "Jóvenes agricultores"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "f59b723fc9353316",
+      "titulo": "El IMIDA presenta en Bruselas un proyecto para proteger los frutales de las heladas",
+      "extracto": "El Instituto Murciano de Investigación y Desarrollo Agrario y Medioambiental (IMIDA) presentó en el Comité Europeo de las Regiones, en Bruselas, el trabajo para reducir los daños por heladas en los frutales de la Región de Murcia.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-22T08:52:48Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/el-imida-presenta-en-bruselas-un-proyecto-para-proteger-los-frutales-de-las-heladas",
+      "imagen": "https://phytoma.com/wp-content/uploads/2026/12/FRUTALES-DE-HUESOp.jpg",
+      "categorias": [
+        "Daños y siniestros",
+        "Frutales"
+      ],
+      "local": true,
+      "imagen_buscada": true
+    },
+    {
+      "id": "f500796cc029c925",
+      "titulo": "Éxito de la tractorada respaldada por ATACA para visibilizar el rechazo del sector primario alavés al proyecto del parque eólico de Azáceta",
+      "extracto": "Decenas de agricultores y ganaderos de toda Álava y Treviño marcharon con sus tractores en la tarde del pasado domingo 20 de diciembre por la carretera A-132 que une Estella-Lizarra y Gasteiz para visibilizar la oposición del sector primario del territorio a la proliferación indiscriminada de infraestructuras de.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-22T06:56:58Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/exito-de-la-tractorada-respaldada-por-ataca-para-visibilizar-el-rechazo-del-sector-primario-alaves-al-proyecto-del-parque-eolico-de-azaceta/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/PARQUE-EOLICO-DE-AZACETA-ATA-TRACTORADA.jpg",
+      "categorias": [
+        "Maquinaria"
+      ],
+      "local": false
+    },
+    {
+      "id": "49f7cb8cf0e92026",
+      "titulo": "El consumo de frutas y hortalizas cae 34 kilos por persona en diez años",
+      "extracto": "La evolución de los datos del MAPA, analizados por FEPEX, refleja una tendencia descendente sostenida del consumo doméstico de productos frescos, a pesar de las campañas de promoción y de las recomendaciones nutricionales que aconsejan incrementar la presencia de frutas y hortalizas en la dieta.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-22T06:20:27Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/el-consumo-de-frutas-y-hortalizas-cae-34-kilos-por-persona-en-diez-anos/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Corte-Fresco-de-Pepino-en-Cocina-1_11zon.webp",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "118782650c71c8aa",
+      "titulo": "Formación y asesoramiento para cultivar mango con éxito",
+      "extracto": "El doctor Víctor Galán Saúco, referente internacional en la investigación de cultivos tropicales y subtropicales, considera que la industria mundial del mango atraviesa una etapa de grandes oportunidades, aunque también afronta importantes desafíos agronómicos, tecnológicos y comerciales.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-22T06:03:32Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/formacion-y-asesoramiento-para-cultivar-mango-con-exito/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/mango_11zon.webp",
+      "categorias": [
+        "Gestión de la explotación",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "6d6a9b228297d61b",
+      "titulo": "Piojo rojo de California: nuevas generaciones, nuevos retos en su control",
+      "extracto": "La evolución de la plaga y las condiciones climáticas de las últimas campañas refuerzan la importancia del seguimiento y de nuevas herramientas para su gestión en cítricos.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-22T04:00:39Z",
+      "fuente": "Agroauténtico",
+      "origen": "Agroauténtico",
+      "url": "https://agroautentico.com/2026/12/piojo-rojo-de-california-nuevas-generaciones-nuevos-retos-en-su-control/",
+      "imagen": "https://agroautentico.com/wp-content/uploads/2026/12/Piojo-rojo-de-California.webp",
+      "categorias": [
+        "Cítricos",
+        "Fitosanitarios",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
@@ -13,6 +112,22 @@
       "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/21-10-2026-ministro-consultivos---4-.jpg/jcr:content/21.10.2026%20Ministro%20Consultivos%20%20(4).JPG",
       "categorias": [
         "Fertilización",
+        "PAC y ayudas"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "8a36d04b28300c89",
+      "titulo": "La Comunidad incrementa más de un 42% las ayudas a criadores de razas ganaderas autóctonas",
+      "extracto": "La Consejería de  destina casi 50.000 euros para apoyar la cría y conservación de estas especies El IMIDA lleva más de tres décadas trabajando con los criadores para conservar las razas ganaderas propias de la Región",
+      "extracto_revisado": true,
+      "fecha": "2026-12-21T23:00:00Z",
+      "fuente": "CARM - Agricultura",
+      "origen": "CARM - Agricultura",
+      "url": "http://www.carm.es/web/pagina?IDCONTENIDO=126975&IDTIPO=10&RASTRO=c$m122,70&PORCANALRSS=1",
+      "imagen": "./norm-subvenciones.jpg",
+      "categorias": [
         "PAC y ayudas"
       ],
       "local": false,
@@ -65,21 +180,6 @@
       "local": false
     },
     {
-      "id": "b6a425fb06bb652e",
-      "titulo": "La C. Valenciana impulsa las quemas prescritas como herramienta de prevención de incendios forestales y gestión sostenible de los montes",
-      "extracto": "La Generalitat valenciana avanza en el uso de las quemas prescritas como herramienta de gestión forestal para prevenir incendios de alta intensidad, mejorar la resiliencia de los ecosistemas y favorecer la biodiversidad con la ejecución de trabajos en Morella, Caudiel, Buñol, Castell de Castells, Biar y el Parque.",
-      "extracto_revisado": true,
-      "fecha": "2026-12-21T10:02:32Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/la-c-valenciana-impulsa-las-quemas-prescritas-como-herramienta-de-prevencion-de-incendios-forestales-y-gestion-sostenible-de-los-montes/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LAS-QUEMAS-PRESCIPTAS-GENERALITAT-VALENCIANA.jpg",
-      "categorias": [
-        "Daños y siniestros"
-      ],
-      "local": false
-    },
-    {
       "id": "0861b33df5272dd3",
       "titulo": "Un proyecto investiga nuevas soluciones biológicas contra las podredumbres de poscosecha",
       "extracto": "Un consorcio de empresas y centros de investigación valencianos trabaja en el desarrollo de un tratamiento biológico basado en una levadura para proteger los cítricos frente a los hongos responsables de las podredumbres de poscosecha.",
@@ -92,22 +192,6 @@
       "categorias": [
         "Cítricos",
         "Fitosanitarios"
-      ],
-      "local": false
-    },
-    {
-      "id": "723fd786e147123f",
-      "titulo": "Octavius afianza su presencia en el campo de Níjar",
-      "extracto": "Yuksel Seeds ha organizado una jornada de campo en Níjar para presentar Octavius, su tomate tipo pera orientado a la exportación, y mostrar su comportamiento en condiciones reales de cultivo.",
-      "extracto_revisado": true,
-      "fecha": "2026-12-21T05:43:38Z",
-      "fuente": "Revista Mercados",
-      "origen": "Revista Mercados",
-      "url": "https://revistamercados.com/octavius-afianza-su-presencia-en-el-campo-de-nijar/",
-      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/IMG_1077_11zon.webp",
-      "categorias": [
-        "Hortalizas",
-        "Mercados y precios"
       ],
       "local": false
     },
@@ -142,38 +226,6 @@
       "extracto_revisado": true
     },
     {
-      "id": "211cee10bcdf1fbf",
-      "titulo": "«La escasez de producto dificulta la fidelización y frena la penetración en mercados emergentes»",
-      "extracto": "Cirilo Arnandis, presidente de la DOP Kaki Ribera del Xúquer, repasa las claves agronómicas y comerciales para superar los retos climáticos y sanitarios, apostando por la innovación, la rentabilidad y el valor estratégico del sector",
-      "fecha": "2026-12-18T07:01:51Z",
-      "fuente": "Revista Mercados",
-      "origen": "Revista Mercados",
-      "url": "https://revistamercados.com/la-escasez-de-producto-dificulta-la-fidelizacion-y-frena-la-penetracion-en-mercados-emergentes/",
-      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Cirirlo-Arnandis-presidente-de-la-DOP-Kaki-Ribera-del-Xuquer-1.webp",
-      "categorias": [
-        "Fitosanitarios",
-        "Mercados y precios"
-      ],
-      "local": false,
-      "imagen_buscada": true,
-      "extracto_revisado": true
-    },
-    {
-      "id": "31e9003ee0a03500",
-      "titulo": "Las indemnizaciones previstas por daños caen un 25% hasta noviembre pese al aumentar un 4% la superficie afectada y los daños en ganadería",
-      "extracto": "Las indemnizaciones previstas por daños caen un 25% hasta noviembre pese al aumentar un 4% la superficie afectada y los daños en ganadería",
-      "fecha": "2026-12-16T11:33:27Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/las-indemnizaciones-previstas-por-danos-caen-un-25-hasta-noviembre-pese-al-aumentar-un-4-la-superficie-afectada-y-los-danos-en-ganaderia/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/INDEMNIZACIONES-PREVISTAS-EN-EL-CAMPO-BAJAN.jpg",
-      "categorias": [
-        "General"
-      ],
-      "local": false,
-      "extracto_revisado": true
-    },
-    {
       "id": "68ade6f85891d67e",
       "titulo": "El IVIA activa una plataforma digital que ofrece recomendaciones de riego adaptadas a cada usuario",
       "extracto": "El Instituto Valenciano de Investigaciones Agrarias (IVIA), a través de su Grupo de Riegos, ha puesto en marcha la nueva Plataforma para la Eficiencia Hídrica, una herramienta digital renovada que permite obtener información agroclimática y recomendaciones de riego adaptadas a cada usuario.",
@@ -199,8 +251,7 @@
       "url": "https://phytoma.com/noticias/univalle-desarrolla-tres-soluciones-tecnologicas-para-optimizar-el-agua-de-riego-en-el-valle-del-cauca",
       "imagen": "./img/planes-abonado.jpg",
       "categorias": [
-        "Riego y agua",
-        "PAC y ayudas"
+        "Riego y agua"
       ],
       "local": false
     },
@@ -220,21 +271,6 @@
       "extracto_revisado": true
     },
     {
-      "id": "4f82ca2c82ebb89c",
-      "titulo": "Murcia defiende el uso excepcional de drones para los tratamientos fitosanitarios",
-      "extracto": "Propone autorizar su uso en terrenos de difícil acceso, como el coto arrocero de Calasparra, ante los primeros focos de plagas",
-      "fecha": "2026-12-14T09:16:02Z",
-      "fuente": "Phytoma",
-      "origen": "Phytoma",
-      "url": "https://phytoma.com/noticias/murcia-defiende-el-uso-excepcional-de-drones-para-los-tratamientos-fitosanitarios",
-      "imagen": "./img/maquinaria.jpg",
-      "categorias": [
-        "Fitosanitarios"
-      ],
-      "local": true,
-      "extracto_revisado": true
-    },
-    {
       "id": "d18998db6cd0d790",
       "titulo": "Sigue incrementándose las voces que exigen que se amplíen hasta 2030 los plazos para realizar el registro electrónico de fitosanitarios",
       "extracto": "Sigue incrementándose las voces que exigen que se amplíen hasta 2030 los plazos para realizar el registro electrónico de fitosanitarios",
@@ -246,7 +282,7 @@
       "categorias": [
         "Fitosanitarios"
       ],
-      "local": true,
+      "local": false,
       "extracto_revisado": true
     },
     {
@@ -295,38 +331,6 @@
       "extracto_revisado": true
     },
     {
-      "id": "51ea06dece338432",
-      "titulo": "Syngenta presenta Dédalo ND, su nueva apuesta en calabacín resistente a oídio y Nueva Delhi",
-      "extracto": "La variedad destaca por su planta, con un pedúnculo algo más desarrollado que su predecesor Fausto ND, que facilita un mejor manejo y recolección",
-      "fecha": "2026-12-10T07:00:31Z",
-      "fuente": "Revista Mercados",
-      "origen": "Revista Mercados",
-      "url": "https://revistamercados.com/syngenta-presenta-dedalo-nd-su-nueva-apuesta-en-calabacin-resistente-a-oidio-y-nueva-delhi/",
-      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/fausto1_11zon.webp",
-      "categorias": [
-        "Fitosanitarios"
-      ],
-      "local": false,
-      "extracto_revisado": true
-    },
-    {
-      "id": "ee50d7eec577abee",
-      "titulo": "La naranja egipcia gana terreno en la UE con un 25,7% más de importaciones",
-      "extracto": "La UNIÓ pide al nuevo Gobierno que solicite una cláusula de salvaguardia ante la entrada de naranja egipcia a una media de 0,54 €/kg y que la UE actualice el sistema de precios de entrada de los cítricos.",
-      "fecha": "2026-12-10T06:50:36Z",
-      "fuente": "Revista Mercados",
-      "origen": "Revista Mercados",
-      "url": "https://revistamercados.com/la-naranja-egipcia-gana-terreno-en-la-ue-con-un-257-mas-de-importaciones/",
-      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Foto-recurso-naranjas-importadas_11zon.webp",
-      "categorias": [
-        "Cítricos",
-        "Mercados y precios"
-      ],
-      "local": false,
-      "imagen_buscada": true,
-      "extracto_revisado": true
-    },
-    {
       "id": "f840c950b86987e2",
       "titulo": "El Imida presenta en Bruselas un proyecto para proteger los frutales de las heladas",
       "extracto": "Analiza 25 años de datos para identificar qué zonas tienen más riesgo y en qué semanas son más vulnerables los cultivos La Comunidad",
@@ -357,22 +361,6 @@
       ],
       "local": true,
       "imagen_buscada": true
-    },
-    {
-      "id": "a677da666c5563e1",
-      "titulo": "Las cuentas no cuadran: las importaciones de naranja egipcia en la UE crecen un 25,7% mientras su valor por kilo cae un 13,2%",
-      "extracto": "Las cuentas no cuadran: las importaciones de naranja egipcia en la UE crecen un 25,7% mientras su valor por kilo cae un 13,2%",
-      "fecha": "2026-12-09T10:41:25Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/las-cuentas-no-cuadran-las-importaciones-de-naranja-egipcia-en-la-ue-crecen-un-257-mientras-su-valor-por-kilo-cae-un-132/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/NARANJA-EGIPCIA-HUNDE-PRECIO-NACIONAL-LA-UNIO.jpg",
-      "categorias": [
-        "Cítricos",
-        "Mercados y precios"
-      ],
-      "local": false,
-      "extracto_revisado": true
     },
     {
       "id": "619a1cc7e25dca31",
@@ -525,7 +513,6 @@
       "url": "https://agroinformacion.com/elevan-los-danos-agrarios-de-la-dana-adam-a-45-millones-y-critica-las-insuficientes-y-ridiculas-ayudas-en-comparacion-con-las-de-2024/",
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/DANOS-AGRARIOS-DE-LA-DANA-ADAM-ACA-ASAJA.jpg",
       "categorias": [
-        "Daños y siniestros",
         "PAC y ayudas"
       ],
       "local": false,
@@ -575,7 +562,6 @@
       "imagen": "./img/agricola.jpg",
       "categorias": [
         "Frutales",
-        "Fertilización",
         "Gestión de la explotación"
       ],
       "local": false,
@@ -662,21 +648,6 @@
       "extracto_revisado": true
     },
     {
-      "id": "3b47fbe0a2176bb5",
-      "titulo": "El daño por Parvispinus deja al campo «en carne viva»",
-      "extracto": "El daño por Parvispinus no es un número de invernaderos arrancados. Son agricultores, familias, testimonios. ‘Nechite’ pone voz a todos ellos",
-      "fecha": "2026-11-28T06:00:22Z",
-      "fuente": "Agroauténtico",
-      "origen": "Agroauténtico",
-      "url": "https://agroautentico.com/2026/11/el-dano-por-parvispinus-deja-al-campo-en-carne-viva/",
-      "imagen": "https://agroautentico.com/wp-content/uploads/2026/11/Jose-Luis-Martin-apodado-‘Nechite-agricultor-afectado-por-Parvispinus.webp",
-      "categorias": [
-        "General"
-      ],
-      "local": false,
-      "extracto_revisado": true
-    },
-    {
       "id": "ee47d96ff7ebb5af",
       "titulo": "Para no perder fondos: exigen a la Generalitat que active antes de final de año los 500.000 euros previstos para promocionar los cítricos valencianos",
       "extracto": "Para no perder fondos: exigen a la Generalitat que active antes de final de año los 500.000€ previstos para promocionar los cítricos valencianos",
@@ -703,21 +674,6 @@
       "categorias": [
         "Cítricos",
         "Fitosanitarios"
-      ],
-      "local": false,
-      "extracto_revisado": true
-    },
-    {
-      "id": "5caf977b60d6382e",
-      "titulo": "Publicada una nueva relación de 1.433 beneficiarios de la ayuda por daños de las borrascas no cubiertos por los seguros por 10,7 millones",
-      "extracto": "Publicada una nueva relación de 1.433 beneficiarios de la ayuda por daños de las borrascas no cubiertos por los seguros por 10,7 millones",
-      "fecha": "2026-11-27T09:06:59Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/publicada-una-nueva-relacion-de-1-433-beneficiarios-de-la-ayuda-por-danos-de-las-borrascas-no-cubiertos-por-los-seguros-por-107-millones/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/11/DANOS-POR-LAS-BORRASCAS-AYUDAS-MAPA.jpg",
-      "categorias": [
-        "PAC y ayudas"
       ],
       "local": false,
       "extracto_revisado": true
@@ -764,7 +720,8 @@
       "url": "https://phytoma.com/noticias/el-encalado-rojo-reduce-la-poblacion-de-thrips-parvispinus",
       "imagen": "https://phytoma.com/wp-content/uploads/2026/11/encalado-rojo.jpg",
       "categorias": [
-        "Hortalizas"
+        "Hortalizas",
+        "Fitosanitarios"
       ],
       "local": false,
       "imagen_buscada": true,
@@ -852,6 +809,7 @@
       "id": "3dcabc35a8bc4937",
       "titulo": "Los agricultores de Murcia han recibido 8,4 millones de euros de las ayudas para la compra de fertilizantes",
       "extracto": "Los agricultores de Murcia han recibido 8,4 millones de euros de las ayudas para la compra de fertilizantes",
+      "extracto_revisado": true,
       "fecha": "2026-11-23T00:44:10Z",
       "fuente": "MAPA",
       "origen": "MAPA",
@@ -862,8 +820,7 @@
         "PAC y ayudas"
       ],
       "local": true,
-      "imagen_buscada": true,
-      "extracto_revisado": true
+      "imagen_buscada": true
     },
     {
       "id": "646eee6761da9f6b",
