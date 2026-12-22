@@ -1,40 +1,6 @@
 {
-  "actualizado": "2026-12-21T23:35:16Z",
+  "actualizado": "2026-12-22T00:40:33Z",
   "plazos": [
-    {
-      "id": "bdns-890274",
-      "titulo": "Reafianzamiento de avales para pymes agrarias 2026",
-      "organismo": "Ministerio de Agricultura",
-      "ambito": "España",
-      "publicada": null,
-      "fecha_inicio": null,
-      "fecha_fin": "2026-12-31",
-      "texto_fin": null,
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/890274",
-      "para_quien": "Pymes y autónomos agrarios",
-      "categorias": [
-        "Modernización"
-      ],
-      "origen": "manual",
-      "destacado": true
-    },
-    {
-      "id": "bdns-939415",
-      "titulo": "Rehabilitación de balsas de riego (seguridad)",
-      "organismo": "Generalitat Valenciana",
-      "ambito": "Comunitat Valenciana",
-      "publicada": null,
-      "fecha_inicio": "2026-11-07",
-      "fecha_fin": "2027-01-06",
-      "texto_fin": null,
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939415",
-      "para_quien": "Comunidades de regantes y entidades de riego titulares de balsas registradas",
-      "categorias": [
-        "Riego"
-      ],
-      "origen": "manual",
-      "destacado": true
-    },
     {
       "id": "bdns-946581",
       "titulo": "Indemnización por arranque obligatorio de cítricos con CYVCV",
@@ -48,23 +14,6 @@
       "para_quien": "Explotaciones de la CV con parcelas declaradas infectadas",
       "categorias": [
         "Daños y siniestros"
-      ],
-      "origen": "manual",
-      "destacado": true
-    },
-    {
-      "id": "bdns-948168",
-      "titulo": "Modernización de infraestructuras y sistemas de riego",
-      "organismo": "Generalitat Valenciana",
-      "ambito": "Comunitat Valenciana",
-      "publicada": null,
-      "fecha_inicio": "2026-12-18",
-      "fecha_fin": "2027-03-17",
-      "texto_fin": null,
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948168",
-      "para_quien": "Comunidades de regantes con superficie en la CV",
-      "categorias": [
-        "Modernización"
       ],
       "origen": "manual",
       "destacado": true
@@ -87,35 +36,35 @@
       "destacado": true
     },
     {
-      "id": "bdns-886334",
-      "titulo": "Seguros agrarios: 47.º Plan (subvención estatal)",
+      "id": "bdns-890274",
+      "titulo": "Reafianzamiento de avales para pymes agrarias 2026",
       "organismo": "Ministerio de Agricultura",
       "ambito": "España",
       "publicada": null,
       "fecha_inicio": null,
-      "fecha_fin": "2027-07-31",
+      "fecha_fin": "2026-12-31",
       "texto_fin": null,
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/886334",
-      "para_quien": "Agricultores que contratan un seguro agrario",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/890274",
+      "para_quien": "Pymes y autónomos agrarios",
       "categorias": [
-        "Seguros agrarios"
+        "Modernización"
       ],
       "origen": "manual",
       "destacado": true
     },
     {
-      "id": "bdns-950064",
-      "titulo": "Seguros agrarios: Plan 2027 (ayuda autonómica)",
+      "id": "bdns-948168",
+      "titulo": "Modernización de infraestructuras y sistemas de riego",
       "organismo": "Generalitat Valenciana",
       "ambito": "Comunitat Valenciana",
       "publicada": null,
-      "fecha_inicio": "2027-01-01",
-      "fecha_fin": "2027-12-31",
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2027-03-17",
       "texto_fin": null,
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950064",
-      "para_quien": "Agricultores que contratan un seguro agrario en la CV",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/948168",
+      "para_quien": "Comunidades de regantes con superficie en la CV",
       "categorias": [
-        "Seguros agrarios"
+        "Modernización"
       ],
       "origen": "manual",
       "destacado": true
@@ -184,6 +133,57 @@
       "para_quien": "Pymes y autónomos agrarios",
       "categorias": [
         "Modernización"
+      ],
+      "origen": "manual",
+      "destacado": true
+    },
+    {
+      "id": "bdns-939415",
+      "titulo": "Rehabilitación de balsas de riego (seguridad)",
+      "organismo": "Generalitat Valenciana",
+      "ambito": "Comunitat Valenciana",
+      "publicada": null,
+      "fecha_inicio": "2026-11-07",
+      "fecha_fin": "2027-01-06",
+      "texto_fin": null,
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939415",
+      "para_quien": "Comunidades de regantes y entidades de riego titulares de balsas registradas",
+      "categorias": [
+        "Riego"
+      ],
+      "origen": "manual",
+      "destacado": true
+    },
+    {
+      "id": "bdns-886334",
+      "titulo": "Seguros agrarios: 47.º Plan (subvención estatal)",
+      "organismo": "Ministerio de Agricultura",
+      "ambito": "España",
+      "publicada": null,
+      "fecha_inicio": null,
+      "fecha_fin": "2027-07-31",
+      "texto_fin": null,
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/886334",
+      "para_quien": "Agricultores que contratan un seguro agrario",
+      "categorias": [
+        "Seguros agrarios"
+      ],
+      "origen": "manual",
+      "destacado": true
+    },
+    {
+      "id": "bdns-950064",
+      "titulo": "Seguros agrarios: Plan 2027 (ayuda autonómica)",
+      "organismo": "Generalitat Valenciana",
+      "ambito": "Comunitat Valenciana",
+      "publicada": null,
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-12-31",
+      "texto_fin": null,
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/950064",
+      "para_quien": "Agricultores que contratan un seguro agrario en la CV",
+      "categorias": [
+        "Seguros agrarios"
       ],
       "origen": "manual",
       "destacado": true

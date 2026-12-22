@@ -1,11 +1,12 @@
 {
-  "actualizado": "2026-12-21T15:25:05Z",
+  "actualizado": "2026-12-22T00:37:15Z",
   "noticias": [
     {
       "id": "59e947d8c4511ef7",
       "titulo": "El Gobierno distribuye entre las comunidades autónomas fondos agrarios por 69,2 millones de euros",
-      "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España…",
-      "fecha": "2026-12-21T15:25:05Z",
+      "extracto": "El Ministerio de Agricultura, Pesca y Alimentación distribuye entre las comunidades autónomas los 50,1 millones de euros asignados a España de la reserva agrícola europea para que refuercen las ayudas por el encarecimiento de los fertilizantes",
+      "extracto_revisado": true,
+      "fecha": "2026-12-22T00:37:15Z",
       "fuente": "MAPA",
       "origen": "MAPA",
       "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-gobierno-distribuye-entre-las-comunidades-aut-nomas-fondos-agrarios-por-69-2-millones-de-euros/784b0d6d-be95-4c12-8a7f-b9915407c8bb",
@@ -18,9 +19,25 @@
       "imagen_buscada": true
     },
     {
+      "id": "9ec43308b13abe55",
+      "titulo": "Elche | Último pleno ordinario en Elche: acuerdos unánimes y conflicto por el palmeral, el riego y la prioridad nacional",
+      "extracto": "ELCHE. Último pleno ordinario del año en el Ayuntamiento de Elche, aunque aún queda uno extraordinario en el penúltimo día del año para rechazar",
+      "extracto_revisado": true,
+      "fecha": "2026-12-21T16:26:41Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/elcheplaza/ultimo-pleno-ordinario-en-elche-acuerdos-unanimes-y-conflicto-por-el-palmeral-el-riego-y-la-prioridad-nacional",
+      "imagen": "https://alicanteplaza.es/jpg-media/articulos-1993817-social.jpg",
+      "categorias": [
+        "Riego y agua"
+      ],
+      "local": true
+    },
+    {
       "id": "641b553535ec406d",
       "titulo": "Aphidius, crisopas y plantas reservorio: claves para frenar el pulgón en invierno",
-      "extracto": "Koppert recomienda prevenir los focos de esta plaga en invierno para evitar problemas en primavera Valencia Fruits. Redacción. Durante los…",
+      "extracto": "Koppert recomienda prevenir los focos de esta plaga en invierno para evitar problemas en primavera Valencia Fruits. Redacción. Durante los últimos meses del año, el...",
+      "extracto_revisado": true,
       "fecha": "2026-12-21T13:15:30Z",
       "fuente": "Valencia Fruits",
       "origen": "Valencia Fruits",
@@ -35,7 +52,8 @@
     {
       "id": "75e4bd0652b2ff94",
       "titulo": "Una sentencia del Supremo obliga al Gobierno a elaborar, en dos meses, la norma para articular los 370 millones en ayudas al olivar y viñedo",
-      "extracto": "Unión de Uniones ha mostrado su satisfacción por el fallo del Tribunal Supremo que, tras el recurso contencioso-administrativo interpuesto…",
+      "extracto": "Unión de Uniones ha mostrado su satisfacción por el fallo del Tribunal Supremo que, tras el recurso contencioso-administrativo interpuesto por la organización en diciembre de 2025 contra la inactividad del Gobierno, obliga a éste a elaborar, en el plazo de dos meses, la norma que permita articular los 370 millones de.",
+      "extracto_revisado": true,
       "fecha": "2026-12-21T10:40:18Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -47,9 +65,57 @@
       "local": false
     },
     {
+      "id": "b6a425fb06bb652e",
+      "titulo": "La C. Valenciana impulsa las quemas prescritas como herramienta de prevención de incendios forestales y gestión sostenible de los montes",
+      "extracto": "La Generalitat valenciana avanza en el uso de las quemas prescritas como herramienta de gestión forestal para prevenir incendios de alta intensidad, mejorar la resiliencia de los ecosistemas y favorecer la biodiversidad con la ejecución de trabajos en Morella, Caudiel, Buñol, Castell de Castells, Biar y el Parque.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-21T10:02:32Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/la-c-valenciana-impulsa-las-quemas-prescritas-como-herramienta-de-prevencion-de-incendios-forestales-y-gestion-sostenible-de-los-montes/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LAS-QUEMAS-PRESCIPTAS-GENERALITAT-VALENCIANA.jpg",
+      "categorias": [
+        "Daños y siniestros"
+      ],
+      "local": false
+    },
+    {
+      "id": "0861b33df5272dd3",
+      "titulo": "Un proyecto investiga nuevas soluciones biológicas contra las podredumbres de poscosecha",
+      "extracto": "Un consorcio de empresas y centros de investigación valencianos trabaja en el desarrollo de un tratamiento biológico basado en una levadura para proteger los cítricos frente a los hongos responsables de las podredumbres de poscosecha.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-21T08:44:37Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/un-proyecto-investiga-nuevas-soluciones-biologicas-contra-las-podredumbres-de-poscosecha",
+      "imagen": "./img/maquinaria.jpg",
+      "categorias": [
+        "Cítricos",
+        "Fitosanitarios"
+      ],
+      "local": false
+    },
+    {
+      "id": "723fd786e147123f",
+      "titulo": "Octavius afianza su presencia en el campo de Níjar",
+      "extracto": "Yuksel Seeds ha organizado una jornada de campo en Níjar para presentar Octavius, su tomate tipo pera orientado a la exportación, y mostrar su comportamiento en condiciones reales de cultivo.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-21T05:43:38Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/octavius-afianza-su-presencia-en-el-campo-de-nijar/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/IMG_1077_11zon.webp",
+      "categorias": [
+        "Hortalizas",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
       "id": "04020f78fe0aebb2",
       "titulo": "Ampliado hasta el 26 de diciembre el plazo de contratación de los seguros de cultivos herbáceos y la uva de vinificación",
-      "extracto": "La Entidad Estatal de Seguros Agrarios (Enesa ) ha ampliado hasta el 26 de diciembre de 2026 el plazo de suscripción de determinados…",
+      "extracto": "La Entidad Estatal de Seguros Agrarios (Enesa ) ha ampliado hasta el 26 de diciembre de 2026 el plazo de suscripción de determinados seguros agrarios correspondientes al 47.º Plan de Seguros Agrarios Combinados, mediante dos resoluciones de 18 de diciembre.",
+      "extracto_revisado": true,
       "fecha": "2026-12-19T06:54:22Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -63,7 +129,7 @@
     {
       "id": "4a9878530d0d8104",
       "titulo": "Europa propone cambios en la actual PAC para flexibilizar y utilizar sus fondos para amortiguar el aumento de los costes energéticos",
-      "extracto": "La Comisión Europea propuso este jueves 18 una serie de cambios en el marco de la actual PAC para ayudar a los agricultores ante la subida…",
+      "extracto": "Europa propone cambios en la actual PAC para flexibilizar y utilizar sus fondos para amortiguar el aumento de los costes energéticos",
       "fecha": "2026-12-18T09:21:48Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -72,12 +138,13 @@
       "categorias": [
         "PAC y ayudas"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "211cee10bcdf1fbf",
       "titulo": "«La escasez de producto dificulta la fidelización y frena la penetración en mercados emergentes»",
-      "extracto": "Adaptación técnica y alivio a la presión fitosanitaria Tras unos inicios condicionados por las tormentas meteorológicas, las previsiones…",
+      "extracto": "Cirilo Arnandis, presidente de la DOP Kaki Ribera del Xúquer, repasa las claves agronómicas y comerciales para superar los retos climáticos y sanitarios, apostando por la innovación, la rentabilidad y el valor estratégico del sector",
       "fecha": "2026-12-18T07:01:51Z",
       "fuente": "Revista Mercados",
       "origen": "Revista Mercados",
@@ -88,12 +155,13 @@
         "Mercados y precios"
       ],
       "local": false,
-      "imagen_buscada": true
+      "imagen_buscada": true,
+      "extracto_revisado": true
     },
     {
       "id": "31e9003ee0a03500",
       "titulo": "Las indemnizaciones previstas por daños caen un 25% hasta noviembre pese al aumentar un 4% la superficie afectada y los daños en ganadería",
-      "extracto": "Los siniestros agrarios dejan hasta noviembre un 25% menos de indemnizaciones que en el mismo periodo del año pasado, al quedarse en 535…",
+      "extracto": "Las indemnizaciones previstas por daños caen un 25% hasta noviembre pese al aumentar un 4% la superficie afectada y los daños en ganadería",
       "fecha": "2026-12-16T11:33:27Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -102,12 +170,14 @@
       "categorias": [
         "General"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "68ade6f85891d67e",
       "titulo": "El IVIA activa una plataforma digital que ofrece recomendaciones de riego adaptadas a cada usuario",
-      "extracto": "El Instituto Valenciano de Investigaciones Agrarias (IVIA), a través de su Grupo de Riegos, ha puesto en marcha la nueva Plataforma para la…",
+      "extracto": "El Instituto Valenciano de Investigaciones Agrarias (IVIA), a través de su Grupo de Riegos, ha puesto en marcha la nueva Plataforma para la Eficiencia Hídrica, una herramienta digital renovada que permite obtener información agroclimática y recomendaciones de riego adaptadas a cada usuario.",
+      "extracto_revisado": true,
       "fecha": "2026-12-16T08:36:00Z",
       "fuente": "Phytoma",
       "origen": "Phytoma",
@@ -121,7 +191,8 @@
     {
       "id": "965dd99e36cfb57e",
       "titulo": "Univalle desarrolla tres soluciones tecnológicas para optimizar el agua de riego en el Valle del Cauca",
-      "extracto": "La Universidad del Valle (Univalle), en Colombia, ha puesto en marcha una iniciativa científica y tecnológica orientada a fortalecer la…",
+      "extracto": "La Universidad del Valle (Univalle), en Colombia, ha puesto en marcha una iniciativa científica y tecnológica orientada a fortalecer la gestión hídrica de los pequeños productores del Distrito de Adecuación de Tierras de Roldanillo, La Unión y Toro (Distrito RUT), en el departamento del Valle del Cauca.",
+      "extracto_revisado": true,
       "fecha": "2026-12-16T07:23:00Z",
       "fuente": "Phytoma",
       "origen": "Phytoma",
@@ -136,7 +207,7 @@
     {
       "id": "6cac803583c9c9fe",
       "titulo": "Piden al Parlamento Europeo una simplificación real sobre fitosanitarios y registros ganaderos y eximir a las pequeñas explotaciones del formato electrónico",
-      "extracto": "Unión de Uniones, en el marco de la reunión que se celebra este lunes 14 de los ponentes de la comisión de Agricultura y Desarrollo Rural…",
+      "extracto": "Piden al Parlamento Europeo una simplificación real sobre fitosanitarios y registros ganaderos y eximir a las pequeñas explotaciones del formato electrónico",
       "fecha": "2026-12-14T11:13:57Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -145,12 +216,13 @@
       "categorias": [
         "Fitosanitarios"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "4f82ca2c82ebb89c",
       "titulo": "Murcia defiende el uso excepcional de drones para los tratamientos fitosanitarios",
-      "extracto": "La Región de Murcia defiende que se autorice de forma excepcional el uso de drones para aplicar tratamientos fitosanitarios cuando la…",
+      "extracto": "Propone autorizar su uso en terrenos de difícil acceso, como el coto arrocero de Calasparra, ante los primeros focos de plagas",
       "fecha": "2026-12-14T09:16:02Z",
       "fuente": "Phytoma",
       "origen": "Phytoma",
@@ -159,12 +231,13 @@
       "categorias": [
         "Fitosanitarios"
       ],
-      "local": true
+      "local": true,
+      "extracto_revisado": true
     },
     {
       "id": "d18998db6cd0d790",
       "titulo": "Sigue incrementándose las voces que exigen que se amplíen hasta 2030 los plazos para realizar el registro electrónico de fitosanitarios",
-      "extracto": "COAG IR Murcia exige al Ministerio de Agricultura, Pesca y Alimentación que apruebe, antes del 1 de enero de 2027, la ampliación del plazo…",
+      "extracto": "Sigue incrementándose las voces que exigen que se amplíen hasta 2030 los plazos para realizar el registro electrónico de fitosanitarios",
       "fecha": "2026-12-11T11:07:22Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -173,12 +246,13 @@
       "categorias": [
         "Fitosanitarios"
       ],
-      "local": true
+      "local": true,
+      "extracto_revisado": true
     },
     {
       "id": "6accaa8918919896",
       "titulo": "La justicia europea reconoce que el titular de una explotación no pierde la condición de agricultor activo ni el derecho a recibir ayudas directas",
-      "extracto": "El Tribunal de Justicia de la Unión Europea dictaminó este jueves 10 que el titular de una explotación no pierde la condición de…",
+      "extracto": "La justicia europea reconoce que el titular de una explotación no pierde la condición de agricultor activo ni el derecho a recibir ayudas directas",
       "fecha": "2026-12-10T12:57:30Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -187,12 +261,13 @@
       "categorias": [
         "PAC y ayudas"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "1b48eaf6b69606f2",
       "titulo": "Sobrecoste de los fertilizantes y fin de las jaulas: más razones para manifestarse el próximo 17 de diciembre en Bruselas",
-      "extracto": "ASAJA nacional ha sido clara ante lo que está pasando en Europa y ha dejado claro que las últimas decisiones sobre los sobrecostes de los…",
+      "extracto": "Sobrecoste de los fertilizantes y fin de las jaulas: más razones para manifestarse el próximo 17 de diciembre en Bruselas",
       "fecha": "2026-12-10T12:44:18Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -201,12 +276,13 @@
       "categorias": [
         "Fertilización"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "8f8b3eea43c50cc9",
       "titulo": "Los agricultores españoles recibieron casi 10.000 millones entre las ayudas de la PAC y las ayudas extraordinarias en el año fiscal 2026",
-      "extracto": "Los agricultores y ganaderos españoles cobraron entre el 16 de octubre de 2025 y el 15 de octubre de 2026 un total de 9.971,76 millones de…",
+      "extracto": "Los agricultores españoles recibieron casi 10.000 millones entre las ayudas de la PAC y las ayudas extraordinarias en el año fiscal 2026",
       "fecha": "2026-12-10T10:44:31Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -215,12 +291,13 @@
       "categorias": [
         "PAC y ayudas"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "51ea06dece338432",
       "titulo": "Syngenta presenta Dédalo ND, su nueva apuesta en calabacín resistente a oídio y Nueva Delhi",
-      "extracto": "Guada Quesada El oídio y el virus Nueva Delhi (ToLCNDV) son dos de los principales problemas fitosanitarios que condicionan el desarrollo…",
+      "extracto": "La variedad destaca por su planta, con un pedúnculo algo más desarrollado que su predecesor Fausto ND, que facilita un mejor manejo y recolección",
       "fecha": "2026-12-10T07:00:31Z",
       "fuente": "Revista Mercados",
       "origen": "Revista Mercados",
@@ -229,12 +306,13 @@
       "categorias": [
         "Fitosanitarios"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "ee50d7eec577abee",
       "titulo": "La naranja egipcia gana terreno en la UE con un 25,7% más de importaciones",
-      "extracto": "La Unió Llauradora alerta de la evolución de las importaciones de naranja egipcia en la Unión Europea, que están aumentando de forma…",
+      "extracto": "La UNIÓ pide al nuevo Gobierno que solicite una cláusula de salvaguardia ante la entrada de naranja egipcia a una media de 0,54 €/kg y que la UE actualice el sistema de precios de entrada de los cítricos.",
       "fecha": "2026-12-10T06:50:36Z",
       "fuente": "Revista Mercados",
       "origen": "Revista Mercados",
@@ -245,12 +323,13 @@
         "Mercados y precios"
       ],
       "local": false,
-      "imagen_buscada": true
+      "imagen_buscada": true,
+      "extracto_revisado": true
     },
     {
       "id": "f840c950b86987e2",
       "titulo": "El Imida presenta en Bruselas un proyecto para proteger los frutales de las heladas",
-      "extracto": "Analiza 25 años de datos para identificar qué zonas tienen más riesgo y en qué semanas son más vulnerables los cultivos La Comunidad…",
+      "extracto": "Analiza 25 años de datos para identificar qué zonas tienen más riesgo y en qué semanas son más vulnerables los cultivos La Comunidad",
       "fecha": "2026-12-09T23:00:00Z",
       "fuente": "CARM - Agricultura",
       "origen": "CARM - Agricultura",
@@ -260,12 +339,14 @@
         "Frutales"
       ],
       "local": false,
-      "imagen_buscada": true
+      "imagen_buscada": true,
+      "extracto_revisado": true
     },
     {
       "id": "1b0a91b89842ce1e",
       "titulo": "Comunicado Gripe Aviar",
-      "extracto": "Tras la reunión mantenida con la Dirección General de Ganadería, informamos a todos los cazadores y sociedades que, por el momento, no se…",
+      "extracto": "Tras la reunión mantenida con la Dirección General de Ganadería, informamos a todos los cazadores y sociedades que, por el momento, no se ha establecido ninguna medida que modifique o limite el normal desarrollo de la actividad cinegética y de las competiciones deportivas.",
+      "extracto_revisado": true,
       "fecha": "2026-12-09T11:00:59Z",
       "fuente": "Federación de Caza Región de Murcia",
       "origen": "Federación de Caza Región de Murcia",
@@ -280,7 +361,7 @@
     {
       "id": "a677da666c5563e1",
       "titulo": "Las cuentas no cuadran: las importaciones de naranja egipcia en la UE crecen un 25,7% mientras su valor por kilo cae un 13,2%",
-      "extracto": "LA UNIÓ Llauradora alerta de la evolución de las importaciones de naranja egipcia en la Unión Europea, que están aumentando de forma…",
+      "extracto": "Las cuentas no cuadran: las importaciones de naranja egipcia en la UE crecen un 25,7% mientras su valor por kilo cae un 13,2%",
       "fecha": "2026-12-09T10:41:25Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -290,12 +371,14 @@
         "Cítricos",
         "Mercados y precios"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "619a1cc7e25dca31",
       "titulo": "España solicita mayor ambición en el plan de fertilizantes de la Unión Europea",
-      "extracto": "La secretaria general de Recursos Agrarios y Seguridad Alimentaria, Ana Rodríguez, que ha asistido al Consejo de Ministros de Agricultura…",
+      "extracto": "La secretaria general de Recursos Agrarios y Seguridad Alimentaria, Ana Rodríguez, que ha asistido al Consejo de Ministros de Agricultura, señala que el documento adolece de financiación y concreción",
+      "extracto_revisado": true,
       "fecha": "2026-12-06T07:30:50Z",
       "fuente": "MAPA",
       "origen": "MAPA",
@@ -311,6 +394,7 @@
       "id": "9be32dddbf7ac569",
       "titulo": "El VI Encuentro Nacional de Cazadores de Perdiz con Reclamo se celebra en El Ejido",
       "extracto": "",
+      "extracto_revisado": true,
       "fecha": "2026-12-06T03:05:56Z",
       "fuente": "ANACPER (perdiz con reclamo)",
       "origen": "ANACPER (perdiz con reclamo)",
@@ -325,7 +409,7 @@
     {
       "id": "f478f5af59a42a64",
       "titulo": "AVA-Asaja cifra los daños agrarios de la DANA Adam a 45 millones",
-      "extracto": "Los desperfectos en infraestructuras agrarias suponen el capítulo principal de pérdidas económicas con 30 millones Valencia Fruits…",
+      "extracto": "Los desperfectos en infraestructuras agrarias suponen el capítulo principal de pérdidas económicas con 30 millones",
       "fecha": "2026-12-05T06:45:00Z",
       "fuente": "Valencia Fruits",
       "origen": "Valencia Fruits",
@@ -335,12 +419,14 @@
         "General"
       ],
       "local": false,
-      "imagen_buscada": true
+      "imagen_buscada": true,
+      "extracto_revisado": true
     },
     {
       "id": "fe084d04d8e53e9d",
       "titulo": "📢 Comunicado Oficial | Federación de Caza de la Región de Murcia",
-      "extracto": "The post 📢 Comunicado Oficial | Federación de Caza de la Región de Murcia appeared first on Federación de Caza de la Región de Murcia .",
+      "extracto": "",
+      "extracto_revisado": true,
       "fecha": "2026-12-03T10:56:43Z",
       "fuente": "Federación de Caza Región de Murcia",
       "origen": "Federación de Caza Región de Murcia",
@@ -355,7 +441,7 @@
     {
       "id": "995bd31f98c2bea0",
       "titulo": "El Ministerio abona 21,4 millones de la ayuda para la compra de fertilizantes a 8.661 agricultores: 92,5€ por hectárea en regadío y a 38,33 en secano",
-      "extracto": "El Ministerio de Agricultura, Pesca y Alimentación inicia a partir de este jueves 3 un nuevo pago de la ayuda extraordinaria para la compra…",
+      "extracto": "El Ministerio abona 21,4 millones de la ayuda para la compra de fertilizantes a 8.661 agricultores: 92,5€ por hectárea en regadío y a 38,33 en secano",
       "fecha": "2026-12-03T10:28:51Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -365,12 +451,13 @@
         "Fertilización",
         "PAC y ayudas"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "cdab7f9744e30faa",
       "titulo": "Varapalo europeo: denuncian que el acuerdo sobre el CBAM deja sin protección real a los agricultores frente al encarecimiento de los fertilizantes",
-      "extracto": "ASAJA lamenta el resultado de la reunión final del trílogo sobre la revisión del Mecanismo de Ajuste en Frontera por Carbono (CBAM )…",
+      "extracto": "Varapalo europeo: denuncian que el acuerdo sobre el CBAM deja sin protección real a los agricultores frente al encarecimiento de los fertilizantes",
       "fecha": "2026-12-03T09:27:21Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -379,12 +466,13 @@
       "categorias": [
         "Fertilización"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "2e207426d92e4395",
       "titulo": "Programas de actuación para zonas vulnerables a la contaminación por nitratos de origen agrario en Murcia",
-      "extracto": "La tramitación finaliza con esta orden tras obtener el visto bueno de los consejos consultivos y los dictámenes del Consejo Económico y…",
+      "extracto": "El Boletín Oficial de la Región de Murcia (BORM) publicó ayer la orden que establece los programas de actuación para zonas vulnerables a la contaminación por nitratos de origen agrario en la Región de Murcia",
       "fecha": "2026-12-03T09:11:25Z",
       "fuente": "Valencia Fruits",
       "origen": "Valencia Fruits",
@@ -394,12 +482,13 @@
         "Fertilización"
       ],
       "local": true,
-      "imagen_buscada": true
+      "imagen_buscada": true,
+      "extracto_revisado": true
     },
     {
       "id": "d0d32e356dd0ea0c",
       "titulo": "Solicitan a la Confederación Hidrográfica del Segura el levantamiento de las medidas cautelares en el Campo de Cartagena",
-      "extracto": "COAG Murcia ha solicitado por escrito al presidente de la Confederación Hidrográfica del Segura (CHS), Mario Urrea, el levantamiento de las…",
+      "extracto": "Solicitan a la Confederación Hidrográfica del Segura el levantamiento de las medidas cautelares en el Campo de Cartagena",
       "fecha": "2026-12-03T08:59:42Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -408,12 +497,13 @@
       "categorias": [
         "General"
       ],
-      "local": true
+      "local": true,
+      "extracto_revisado": true
     },
     {
       "id": "024ee7e42285d898",
       "titulo": "El consejo de la UE aprueba la simplificación normativa para fertilizantes",
-      "extracto": "El Consejo de la Unión Europea ha aprobado el nuevo reglamento que simplifica y agiliza la normativa aplicable a los productos…",
+      "extracto": "El paquete Ómnibus VI introduce el mecanismo de pausa temporal para la aplicación de la norma de 2019 y flexibiliza los trámites administrativos",
       "fecha": "2026-12-03T07:39:00Z",
       "fuente": "Phytoma",
       "origen": "Phytoma",
@@ -422,12 +512,13 @@
       "categorias": [
         "Fertilización"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "f1e5515756b20bd8",
       "titulo": "Elevan los daños agrarios de la DANA Adam a 45 millones y critica las «insuficientes y ridículas» ayudas en comparación con las de 2024",
-      "extracto": "La Asociación Valenciana de Agricultores (AVA-ASAJA) cuantifica en 45 millones de euros las pérdidas estimadas en el sector agrario a causa…",
+      "extracto": "Elevan los daños agrarios de la DANA Adam a 45 millones y critica las \"insuficientes y ridículas\" ayudas en comparación con las de 2024",
       "fecha": "2026-12-02T10:56:36Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -437,12 +528,13 @@
         "Daños y siniestros",
         "PAC y ayudas"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "9fd031a72e4a97da",
       "titulo": "Agroseguro indemniza con 20 millones de euros a los productores de caqui por los siniestros de 2026",
-      "extracto": "Agroseguro abona esta semana 20,1 millones de euros en indemnizaciones a los productores de caqui asegurados por los siniestros registrados…",
+      "extracto": "Las tormentas de pedrisco registradas entre agosto y octubre han dañado cerca de 5.000 hectáreas, principalmente en Valencia. El seguro de caqui mantiene una implantación del 80 %, con más de 320.000 toneladas aseguradas y un valor de producción de 137 millones de euros",
       "fecha": "2026-12-02T06:25:58Z",
       "fuente": "Revista Mercados",
       "origen": "Revista Mercados",
@@ -453,12 +545,13 @@
         "Gestión de la explotación"
       ],
       "local": false,
-      "imagen_buscada": true
+      "imagen_buscada": true,
+      "extracto_revisado": true
     },
     {
       "id": "1ec785983fb5e577",
       "titulo": "El BORM publica los programas de actuación para zonas vulnerables a la contaminación por nitratos de origen agrario en la Región",
-      "extracto": "Finaliza con esta orden la tramitación tras obtener el visto bueno de los consejos consultivos y los dictámenes del Consejo Económico y…",
+      "extracto": "Finaliza con esta orden la tramitación tras obtener el visto bueno de los consejos consultivos y los dictámenes del Consejo Económico y",
       "fecha": "2026-12-01T23:00:00Z",
       "fuente": "CARM - Agricultura",
       "origen": "CARM - Agricultura",
@@ -468,12 +561,13 @@
         "Fertilización"
       ],
       "local": false,
-      "imagen_buscada": true
+      "imagen_buscada": true,
+      "extracto_revisado": true
     },
     {
       "id": "a9bf1195625fd143",
       "titulo": "Agroseguro abona 20 millones de euros a los productores de caqui",
-      "extracto": "Agroseguro ha abonado 20,1 millones de euros en indemnizaciones a los productores de caqui asegurados por los siniestros registrados…",
+      "extracto": "Las tormentas de pedrisco entre agosto y octubre provocaron daños en casi 5.000 hectáreas de cultivo",
       "fecha": "2026-12-01T16:05:37Z",
       "fuente": "Phytoma",
       "origen": "Phytoma",
@@ -484,12 +578,13 @@
         "Fertilización",
         "Gestión de la explotación"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "2d0bb69365a1fff3",
       "titulo": "“Las plagas y las enfermedades no piden visado para pasar de un país a otro”",
-      "extracto": "El simposio internacional Retos del control fitosanitario y oportunidades de colaboración en la región mediterránea, organizado por el…",
+      "extracto": "La FAO advierte de que el cambio climático y la intensificación del comercio y de la circulación de vegetales agravan la situación fitosanitaria en el Mediterráneo",
       "fecha": "2026-12-01T09:43:07Z",
       "fuente": "Phytoma",
       "origen": "Phytoma",
@@ -498,12 +593,13 @@
       "categorias": [
         "Fitosanitarios"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "c9a18a7a5d3688dd",
       "titulo": "Primeros deberes antes de entrar: exigen al nuevo Gobierno que active las ayudas al gasóleo y a los fertilizantes que Bruselas ha prorrogado",
-      "extracto": "La Comisión Europea ha prorrogado seis meses, hasta el 30 de junio de 2027, el marco temporal de ayudas de Estado por la crisis de Oriente…",
+      "extracto": "Primeros deberes antes de entrar: exigen al nuevo Gobierno que active las ayudas al gasóleo y a los fertilizantes que Bruselas ha prorrogado",
       "fecha": "2026-12-01T09:12:02Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -514,12 +610,13 @@
         "PAC y ayudas",
         "Mercados y precios"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "fbae2a8789b6e7ae",
       "titulo": "El ministerio aprueba un plan de actuación contra el virus de la clorosis nervial amarilla de los cítricos",
-      "extracto": "El Comité Fitosanitario Nacional, órgano de coordinación entre la Administración General del Estado y las comunidades autónomas en materia…",
+      "extracto": "El Comité Fitosanitario Nacional, órgano de coordinación entre la Administración General del Estado y las comunidades autónomas en materia",
       "fecha": "2026-11-30T14:35:29Z",
       "fuente": "Phytoma",
       "origen": "Phytoma",
@@ -529,12 +626,13 @@
         "Cítricos",
         "Fitosanitarios"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "a054b55239ab9c73",
       "titulo": "El trasvase Tajo-Segura alcanza los 22 m3/s tras consolidar la buena respuesta del canal tras su reapertura el pasado 23 de noviembre",
-      "extracto": "El Trasvase Tajo-Segura está funcionando actualmente con un caudal de 22 m³/s, una cifra que consolida la recuperación gradual de la…",
+      "extracto": "El trasvase Tajo-Segura alcanza los 22 m3/s tras consolidar la buena respuesta del canal tras su reapertura el pasado 23 de noviembre",
       "fecha": "2026-11-30T10:26:41Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -543,12 +641,13 @@
       "categorias": [
         "Riego y agua"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "e2aa5dbe081a54c7",
       "titulo": "Intercitrus y el IVIA: un contrato para impulsar el futuro de la citricultura española",
-      "extracto": "Ambas entidades pretenden obtener y evaluar material vegetal y mejorar la respuesta frente al HLB, el cambio climático y las plagas…",
+      "extracto": "Intercitrus e IVIA pretenden obtener y evaluar material vegetal y mejorar la respuesta frente al HLB, el cambio climático y las plagas",
       "fecha": "2026-11-30T07:07:03Z",
       "fuente": "Valencia Fruits",
       "origen": "Valencia Fruits",
@@ -559,12 +658,13 @@
         "Fitosanitarios"
       ],
       "local": false,
-      "imagen_buscada": true
+      "imagen_buscada": true,
+      "extracto_revisado": true
     },
     {
       "id": "3b47fbe0a2176bb5",
       "titulo": "El daño por Parvispinus deja al campo «en carne viva»",
-      "extracto": "El daño por Parvispinus deja al campo «en carne viva» El daño por Parvispinus no es un número de invernaderos arrancados. Son agricultores…",
+      "extracto": "El daño por Parvispinus no es un número de invernaderos arrancados. Son agricultores, familias, testimonios. ‘Nechite’ pone voz a todos ellos",
       "fecha": "2026-11-28T06:00:22Z",
       "fuente": "Agroauténtico",
       "origen": "Agroauténtico",
@@ -573,12 +673,13 @@
       "categorias": [
         "General"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "ee47d96ff7ebb5af",
       "titulo": "Para no perder fondos: exigen a la Generalitat que active antes de final de año los 500.000 euros previstos para promocionar los cítricos valencianos",
-      "extracto": "LA UNIÓ Llauradora exige a la Conselleria de Agricultura que destine íntegramente a la promoción de los cítricos valencianos los 500.000…",
+      "extracto": "Para no perder fondos: exigen a la Generalitat que active antes de final de año los 500.000€ previstos para promocionar los cítricos valencianos",
       "fecha": "2026-11-27T11:09:06Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -587,12 +688,13 @@
       "categorias": [
         "Cítricos"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "e021dcbe9f00ba00",
       "titulo": "El Ministerio de Agricultura, Pesca y Alimentación acuerda un plan de actuación contra el virus de la clorosis de los cítricos",
-      "extracto": "El Comité Fitosanitario Nacional, órgano de coordinación entre la Administración General del Estado y las comunidades autónomas en materia…",
+      "extracto": "El Ministerio de Agricultura, Pesca y Alimentación acuerda un plan de actuación contra el virus de la clorosis de los cítricos",
       "fecha": "2026-11-27T09:42:20Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -602,12 +704,13 @@
         "Cítricos",
         "Fitosanitarios"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "5caf977b60d6382e",
       "titulo": "Publicada una nueva relación de 1.433 beneficiarios de la ayuda por daños de las borrascas no cubiertos por los seguros por 10,7 millones",
-      "extracto": "El Ministerio de Agricultura, Pesca y Alimentación ha publicado en su sede electrónica la resolución definitiva de concesión de 10,7…",
+      "extracto": "Publicada una nueva relación de 1.433 beneficiarios de la ayuda por daños de las borrascas no cubiertos por los seguros por 10,7 millones",
       "fecha": "2026-11-27T09:06:59Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -616,12 +719,13 @@
       "categorias": [
         "PAC y ayudas"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "e33f0749f70ea723",
       "titulo": "Agroseguro abona 20,1 millones por los daños del pedrisco en el kaki valenciano",
-      "extracto": "Las tormentas registradas entre agosto y octubre afectaron a más de 4.800 hectáreas, principalmente en la provincia de Valencia Valencia…",
+      "extracto": "Las tormentas registradas entre agosto y octubre afectaron a más de 4.800 hectáreas, principalmente en la provincia de Valencia.",
       "fecha": "2026-11-26T10:16:33Z",
       "fuente": "Valencia Fruits",
       "origen": "Valencia Fruits",
@@ -632,12 +736,13 @@
         "Gestión de la explotación"
       ],
       "local": false,
-      "imagen_buscada": true
+      "imagen_buscada": true,
+      "extracto_revisado": true
     },
     {
       "id": "5db412127b45fed9",
       "titulo": "El trasvase Tajo-Segura alcanza los 12 m3/sg y proseguirá su incremento gradual hasta los 18 m3/sg este jueves",
-      "extracto": "El Trasvase Tajo-Segura funciona actualmente con un caudal de 12 m³/s, después de que el pasado 23 de noviembre se reanudara el envío de…",
+      "extracto": "El trasvase Tajo-Segura alcanza los 12 m3/sg y proseguirá su incremento gradual hasta los 18 m3/sg este jueves",
       "fecha": "2026-11-26T09:58:50Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -646,12 +751,13 @@
       "categorias": [
         "Riego y agua"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "2efef3a8b9d88176",
       "titulo": "El encalado rojo reduce la población de Thrips parvispinus",
-      "extracto": "La presión continuada de Thrips parvispinus sobre las plantaciones de pimiento en el sureste peninsular exige explorar alternativas…",
+      "extracto": "Un ensayo revela que el invernadero con esta cubierta registró niveles de la plaga un 84% más bajos durante los primeros 76 días de cultivo de pimiento",
       "fecha": "2026-11-25T09:13:05Z",
       "fuente": "Phytoma",
       "origen": "Phytoma",
@@ -661,12 +767,13 @@
         "Hortalizas"
       ],
       "local": false,
-      "imagen_buscada": true
+      "imagen_buscada": true,
+      "extracto_revisado": true
     },
     {
       "id": "51a566f7862ac2d9",
       "titulo": "Aprobado el plan de seguros agrarios combinados para 2027 con una dotación de 315 millones, la misma que el pasado año",
-      "extracto": "El Consejo de Ministros ha aprobado este martes 24, a propuesta del Ministerio de Agricultura, Pesca y Alimentación, el 48º Plan de Seguros…",
+      "extracto": "Aprobado el plan de seguros agrarios combinados para 2027 con una dotación de 315 millones, la misma que el pasado año",
       "fecha": "2026-11-24T15:36:16Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -675,7 +782,8 @@
       "categorias": [
         "Gestión de la explotación"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "2ef2783c542446d8",
@@ -690,12 +798,13 @@
         "Riego y agua"
       ],
       "local": true,
-      "imagen_buscada": true
+      "imagen_buscada": true,
+      "extracto_revisado": true
     },
     {
       "id": "00ef8ab98645a4b3",
       "titulo": "Más voces exigen la derogación del reglamento europeo que a partir del 1 de enero obligará a realizar el registro fitosanitario digital",
-      "extracto": "LA UNIÓ Llauradora, al igual que otras organizaciones agrarias, se opone frontalmente a la obligatoriedad del registro electrónico de los…",
+      "extracto": "Más voces exigen la derogación del reglamento europeo que a partir del 1 de enero obligará a realizar el registro fitosanitario digital",
       "fecha": "2026-11-23T10:55:27Z",
       "fuente": "Agroinformación",
       "origen": "Agroinformación",
@@ -704,12 +813,14 @@
       "categorias": [
         "Fitosanitarios"
       ],
-      "local": false
+      "local": false,
+      "extracto_revisado": true
     },
     {
       "id": "95a25e49e0181191",
       "titulo": "Comunicado de ANACPER: “Manifiesto de defensa de la participación de menores como acompañantes en el Arte de la caza de la perdiz con reclamo”",
       "extracto": "",
+      "extracto_revisado": true,
       "fecha": "2026-11-23T07:38:25Z",
       "fuente": "ANACPER (perdiz con reclamo)",
       "origen": "ANACPER (perdiz con reclamo)",
@@ -725,6 +836,7 @@
       "id": "6c1c6196bcd30d3d",
       "titulo": "Comunicado sobre “gripe aviar”",
       "extracto": "",
+      "extracto_revisado": true,
       "fecha": "2026-11-23T00:47:02Z",
       "fuente": "ANACPER (perdiz con reclamo)",
       "origen": "ANACPER (perdiz con reclamo)",
@@ -739,7 +851,7 @@
     {
       "id": "3dcabc35a8bc4937",
       "titulo": "Los agricultores de Murcia han recibido 8,4 millones de euros de las ayudas para la compra de fertilizantes",
-      "extracto": "",
+      "extracto": "Los agricultores de Murcia han recibido 8,4 millones de euros de las ayudas para la compra de fertilizantes",
       "fecha": "2026-11-23T00:44:10Z",
       "fuente": "MAPA",
       "origen": "MAPA",
@@ -750,12 +862,14 @@
         "PAC y ayudas"
       ],
       "local": true,
-      "imagen_buscada": true
+      "imagen_buscada": true,
+      "extracto_revisado": true
     },
     {
       "id": "646eee6761da9f6b",
       "titulo": "El Ministerio de Agricultura, Pesca y Alimentación publica el segundo listado provisional de beneficiarios de las ayudas a los fertilizantes por unos 10 millones de euros",
       "extracto": "La lista incluye 6.473 titulares de explotaciones, que disponen de plazo hasta el 26 de octubre para formalizar la aceptación de la ayuda",
+      "extracto_revisado": true,
       "fecha": "2026-11-23T00:37:35Z",
       "fuente": "MAPA",
       "origen": "MAPA",
@@ -771,7 +885,8 @@
     {
       "id": "f85af07bf2950316",
       "titulo": "Begoña García Bernal: “La próxima PAC blindará dinero para la juventud y obligará a todos los países a apoyar su incorporación al campo”",
-      "extracto": "La secretaria de Estado de Agricultura y Alimentación defiende que la juventud participe en la decisión del futuro de la alimentación y…",
+      "extracto": "La secretaria de Estado de Agricultura y Alimentación defiende que la juventud participe en la decisión del futuro de la alimentación y destaca que las propuestas de este foro llegarán en octubre a la FAO",
+      "extracto_revisado": true,
       "fecha": "2026-11-23T00:36:35Z",
       "fuente": "MAPA",
       "origen": "MAPA",
@@ -787,7 +902,8 @@
     {
       "id": "7f1cb591b9735da7",
       "titulo": "España valora la propuesta de la Comisión Europea sobre los fertilizantes y reclama que cuente con financiación adicional",
-      "extracto": " El Gobierno de España fue uno de los primeros países en responder con un paquete de ayudas de 500 millones de euros por el sobrecoste de…",
+      "extracto": " El Gobierno de España fue uno de los primeros países en responder con un paquete de ayudas de 500 millones de euros por el sobrecoste de fertilizantes",
+      "extracto_revisado": true,
       "fecha": "2026-11-23T00:34:35Z",
       "fuente": "MAPA",
       "origen": "MAPA",
@@ -803,7 +919,8 @@
     {
       "id": "590b071347b51d58",
       "titulo": "Begoña García: “Las políticas públicas son imprescindibles para impulsar la incorporación y el liderazgo de las mujeres en el sector agroalimentario”",
-      "extracto": "En la actualidad, las mujeres representan el 26,2 % del empleo agrario en España, una cifra que refleja la persistente masculinización del…",
+      "extracto": "En la actualidad, las mujeres representan el 26,2 % del empleo agrario en España, una cifra que refleja la persistente masculinización del sector",
+      "extracto_revisado": true,
       "fecha": "2026-11-23T00:33:35Z",
       "fuente": "MAPA",
       "origen": "MAPA",
