@@ -1,6 +1,22 @@
 {
-  "actualizado": "2026-12-23T13:50:32Z",
+  "actualizado": "2026-12-23T22:57:32Z",
   "noticias": [
+    {
+      "id": "95a25e49e0181191",
+      "titulo": "Comunicado de ANACPER: “Manifiesto de defensa de la participación de menores como acompañantes en el Arte de la caza de la perdiz con reclamo”",
+      "extracto": "",
+      "extracto_revisado": true,
+      "fecha": "2026-12-23T22:56:32Z",
+      "fuente": "ANACPER (perdiz con reclamo)",
+      "origen": "ANACPER (perdiz con reclamo)",
+      "url": "https://www.anacper.es/index.php/noticias/10-noticias/173-comunicado-de-anacper-manifiesto-de-defensa-de-la-participacion-de-menores-como-acompanantes-en-el-arte-de-la-caza-de-la-perdiz-con-reclamo",
+      "imagen": "./cin-area.jpg",
+      "categorias": [
+        "Caza"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
     {
       "id": "6c1c6196bcd30d3d",
       "titulo": "Comunicado sobre “gripe aviar”",
@@ -888,22 +904,6 @@
         "Gestión de la explotación"
       ],
       "local": false,
-      "extracto_revisado": true
-    },
-    {
-      "id": "2ef2783c542446d8",
-      "titulo": "VEGA BAJA | La Generalitat invertirá 7,7 millones para llevar agua del Júcar directamente a más de 1.000 regantes de Albatera y Hondón",
-      "extracto": "VEGA BAJA: La Generalitat invertirá 7,7 millones para llevar agua del Júcar directamente a más de 1.000 regantes de Albatera y Hondón",
-      "fecha": "2026-11-23T15:48:31Z",
-      "fuente": "Alicante Plaza",
-      "origen": "Alicante Plaza",
-      "url": "https://alicanteplaza.es/alicanteplaza/orihuela1/la-generalitat-invertira-77-millones-para-llevar-agua-del-jucar-directamente-a-mas-de-1000-regantes-de-albatera-y-hondon",
-      "imagen": "https://d31u1w5651ly23.cloudfront.net/articulos/articulos-1972945.jpg",
-      "categorias": [
-        "Riego y agua"
-      ],
-      "local": true,
-      "imagen_buscada": true,
       "extracto_revisado": true
     }
   ]
