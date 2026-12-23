@@ -1,6 +1,169 @@
 {
-  "actualizado": "2026-12-23T06:01:36Z",
+  "actualizado": "2026-12-23T13:50:32Z",
   "noticias": [
+    {
+      "id": "6c1c6196bcd30d3d",
+      "titulo": "Comunicado sobre “gripe aviar”",
+      "extracto": "",
+      "extracto_revisado": true,
+      "fecha": "2026-12-23T13:50:32Z",
+      "fuente": "ANACPER (perdiz con reclamo)",
+      "origen": "ANACPER (perdiz con reclamo)",
+      "url": "https://www.anacper.es/index.php/noticias/10-noticias/174-comunicado-sobre-gripe-aviar",
+      "imagen": "./cin-hero.jpg?v=2",
+      "categorias": [
+        "Caza"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "f85af07bf2950316",
+      "titulo": "Begoña García Bernal: “La próxima PAC blindará dinero para la juventud y obligará a todos los países a apoyar su incorporación al campo”",
+      "extracto": "La secretaria de Estado de Agricultura y Alimentación defiende que la juventud participe en la decisión del futuro de la alimentación y destaca que las propuestas de este foro llegarán en octubre a la FAO",
+      "extracto_revisado": true,
+      "fecha": "2026-12-23T13:49:32Z",
+      "fuente": "MAPA",
+      "origen": "MAPA",
+      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a-bernal---la-pr-xima-pac-blindar--dinero-para-la-juventud-y-obligar--a-todos-los-pa-ses-a-apoyar-su-incorporaci-n-al-campo-/eb323c69-3f51-46b1-a0fb-5ce2a02ee42d",
+      "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/altos-cargos/begona-garcia-bernal/30-09-2026-seaa-juventud--1-.jpeg/jcr:content/30.09.2026%20SEAA%20Juventud%20(1).jpeg",
+      "categorias": [
+        "Jóvenes agricultores",
+        "PAC y ayudas"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "3dcabc35a8bc4937",
+      "titulo": "Los agricultores de Murcia han recibido 8,4 millones de euros de las ayudas para la compra de fertilizantes",
+      "extracto": "Los agricultores de Murcia han recibido 8,4 millones de euros de las ayudas para la compra de fertilizantes",
+      "extracto_revisado": true,
+      "fecha": "2026-12-23T13:48:32Z",
+      "fuente": "MAPA",
+      "origen": "MAPA",
+      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/los-agricultores-de-murcia-han-recibido-8-4-millones-de-euros-de-las-ayudas-para-la-compra-de-fertilizantes-/3b065048-1610-4b75-a96d-0aea62d0c73e",
+      "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/altos-cargos/ministro-luis-planas/2026/consejero-murcia_-2.jpg/jcr:content/Consejero%20Murcia_-2.jpg",
+      "categorias": [
+        "Fertilización",
+        "PAC y ayudas"
+      ],
+      "local": true,
+      "imagen_buscada": true
+    },
+    {
+      "id": "7f1cb591b9735da7",
+      "titulo": "España valora la propuesta de la Comisión Europea sobre los fertilizantes y reclama que cuente con financiación adicional",
+      "extracto": " El Gobierno de España fue uno de los primeros países en responder con un paquete de ayudas de 500 millones de euros por el sobrecoste de fertilizantes",
+      "extracto_revisado": true,
+      "fecha": "2026-12-23T13:47:32Z",
+      "fuente": "MAPA",
+      "origen": "MAPA",
+      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/espa-a-valora-la-propuesta-de-la-comisi-n-europea-sobre-los-fertilizantes-y-reclama-que-cuente-con-financiaci-n-adicional/da1c0228-3317-4c10-abfa-859a7ed9f162",
+      "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/altos-cargos/ministro-luis-planas/2026/16-06-2026-ministro-sectorial-y-consultivos---4-.jpg/jcr:content/16.06.2026%20Ministro%20Sectorial%20y%20Consultivos%20%20(4).JPG",
+      "categorias": [
+        "Fertilización",
+        "PAC y ayudas"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "590b071347b51d58",
+      "titulo": "Begoña García: “Las políticas públicas son imprescindibles para impulsar la incorporación y el liderazgo de las mujeres en el sector agroalimentario”",
+      "extracto": "En la actualidad, las mujeres representan el 26,2 % del empleo agrario en España, una cifra que refleja la persistente masculinización del sector",
+      "extracto_revisado": true,
+      "fecha": "2026-12-23T13:46:32Z",
+      "fuente": "MAPA",
+      "origen": "MAPA",
+      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a---las-pol-ticas-p-blicas-son-imprescindibles-para-impulsar-la-incorporaci-n-y-el-liderazgo-de-las-mujeres-en-el-sector-agroalimentario-/24db3e4a-a43e-4361-8f0f-545167bd52eb",
+      "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/altos-cargos/begona-garcia-bernal/10-06-2026-seaa-foro-mujeres--1-.jpg/jcr:content/10.06.2026%20SEAA%20Foro%20Mujeres%20(1).jpg",
+      "categorias": [
+        "Jóvenes agricultores"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "0e07378705ed1c33",
+      "titulo": "Mucho listado pero mucha más demora y numerosos errores en la resolución de las ayudas extraordinarias por las borrascas",
+      "extracto": "Unión de Uniones denuncia la demora en la resolución de las ayudas extraordinarias destinadas a compensar la pérdida de renta derivada de los daños ocasionados por las borrascas, así como los errores detectados en el tercer listado de potenciales beneficiarios, y reclama al Ministerio de Agricultura, Pesca y.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-23T10:46:01Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/mucho-listado-pero-mucha-mas-demora-y-numerosos-errores-en-la-resolucion-de-las-ayudas-extraordinarias-por-las-borrascas/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/RESOLUCION-DE-LAS-AYUDAS-BORRASCAS-DEMOARA-UNION-UNIONES.jpg",
+      "categorias": [
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "be27d05763e8afd7",
+      "titulo": "Contarinia sp., nueva plaga de los cítricos",
+      "extracto": "A principios de 2026, se detectó en la Región de Murcia y el sur de Alicante una nueva plaga en el cultivo del limón: Contarinia sp.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-23T10:20:14Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/contarinia-sp-nueva-plaga-de-los-citricos",
+      "imagen": "http://phytoma.com/wp-content/uploads/2026/01/portada_sola_guia_citricos_2_edicion_210622.jpg",
+      "categorias": [
+        "Cítricos",
+        "Fitosanitarios"
+      ],
+      "local": true
+    },
+    {
+      "id": "0801525a0e5b8f46",
+      "titulo": "La Comisión Europea recaba información para preparar un plan para toda la UE contra las olas de calor y adoptar nuevas medidas",
+      "extracto": "La Comisión Europea ha puesto en marcha una convocatoria de datos para apoyar la preparación del plan europeo contra las olas de calor.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-23T08:07:21Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/la-comision-europea-recaba-informacion-para-preparar-un-plan-para-toda-la-ue-contra-las-olas-de-calor-y-adoptar-nuevas-medidas/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2023/08/LA-OLA-DE-CALOR-EXTREMA-ARRANCA-ESTE-LUNES.jpg",
+      "categorias": [
+        "PAC y ayudas"
+      ],
+      "local": false
+    },
+    {
+      "id": "5314f8c97092a2ab",
+      "titulo": "El pedrisco merma la producción de kaki valenciano esta campaña",
+      "extracto": "Este año las incidencias climatológicas en el cultivo del kaki están siendo algo habitual. A la menor producción por cuaje que se esperaba, se han sumado varios pedriscos que han mermado hasta más de un 40% el volumen.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-23T06:58:41Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/el-pedrisco-merma-la-produccion-de-kaki-valenciano-esta-campana/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/AEkaki-Pascual-presidente.webp",
+      "categorias": [
+        "Daños y siniestros",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "669c37d631ac1c37",
+      "titulo": "Más de 300 solicitudes para ayudas a nuevos agricultores en la Comunitat Valenciana",
+      "extracto": "Del total de solicitudes registradas tras finalizar el plazo de presentación, 250 corresponden a jóvenes agricultores de entre 18 y 40 años y 56 a...",
+      "extracto_revisado": true,
+      "fecha": "2026-12-23T06:27:00Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/mas-300-solicitudes-ayudas-nuevos-agricultores-comunitat-valenciana/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2018/01/Regadio.jpg",
+      "categorias": [
+        "Jóvenes agricultores",
+        "PAC y ayudas"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
     {
       "id": "4a705ac967bcbff1",
       "titulo": "Begoña García Bernal: “Producir alimentos cerca de donde se consumen es una fortaleza estratégica”",
@@ -33,21 +196,6 @@
       ],
       "local": true,
       "imagen_buscada": true
-    },
-    {
-      "id": "f500796cc029c925",
-      "titulo": "Éxito de la tractorada respaldada por ATACA para visibilizar el rechazo del sector primario alavés al proyecto del parque eólico de Azáceta",
-      "extracto": "Decenas de agricultores y ganaderos de toda Álava y Treviño marcharon con sus tractores en la tarde del pasado domingo 20 de diciembre por la carretera A-132 que une Estella-Lizarra y Gasteiz para visibilizar la oposición del sector primario del territorio a la proliferación indiscriminada de infraestructuras de.",
-      "extracto_revisado": true,
-      "fecha": "2026-12-22T06:56:58Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/exito-de-la-tractorada-respaldada-por-ataca-para-visibilizar-el-rechazo-del-sector-primario-alaves-al-proyecto-del-parque-eolico-de-azaceta/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/PARQUE-EOLICO-DE-AZACETA-ATA-TRACTORADA.jpg",
-      "categorias": [
-        "Maquinaria"
-      ],
-      "local": false
     },
     {
       "id": "49f7cb8cf0e92026",
@@ -757,37 +905,6 @@
       "local": true,
       "imagen_buscada": true,
       "extracto_revisado": true
-    },
-    {
-      "id": "00ef8ab98645a4b3",
-      "titulo": "Más voces exigen la derogación del reglamento europeo que a partir del 1 de enero obligará a realizar el registro fitosanitario digital",
-      "extracto": "Más voces exigen la derogación del reglamento europeo que a partir del 1 de enero obligará a realizar el registro fitosanitario digital",
-      "fecha": "2026-11-23T10:55:27Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/mas-voces-exigen-la-derogacion-del-reglamento-europeo-que-a-partir-del-1-de-enero-obligara-a-realizar-el-registro-fitosanitario-digital/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/11/REGISTRO-SANITARIO-DIGITAL-DEROGACION-LA-UNIO.jpg",
-      "categorias": [
-        "Fitosanitarios"
-      ],
-      "local": false,
-      "extracto_revisado": true
-    },
-    {
-      "id": "95a25e49e0181191",
-      "titulo": "Comunicado de ANACPER: “Manifiesto de defensa de la participación de menores como acompañantes en el Arte de la caza de la perdiz con reclamo”",
-      "extracto": "",
-      "extracto_revisado": true,
-      "fecha": "2026-11-23T07:38:25Z",
-      "fuente": "ANACPER (perdiz con reclamo)",
-      "origen": "ANACPER (perdiz con reclamo)",
-      "url": "https://www.anacper.es/index.php/noticias/10-noticias/173-comunicado-de-anacper-manifiesto-de-defensa-de-la-participacion-de-menores-como-acompanantes-en-el-arte-de-la-caza-de-la-perdiz-con-reclamo",
-      "imagen": "./cin-area.jpg",
-      "categorias": [
-        "Caza"
-      ],
-      "local": false,
-      "imagen_buscada": true
     }
   ]
 }
