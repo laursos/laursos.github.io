@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T23:08:26Z",
+  "actualizado": "2026-12-23T06:01:36Z",
   "noticias": [
     {
       "id": "4a705ac967bcbff1",
@@ -785,106 +785,6 @@
       "imagen": "./cin-area.jpg",
       "categorias": [
         "Caza"
-      ],
-      "local": false,
-      "imagen_buscada": true
-    },
-    {
-      "id": "6c1c6196bcd30d3d",
-      "titulo": "Comunicado sobre “gripe aviar”",
-      "extracto": "",
-      "extracto_revisado": true,
-      "fecha": "2026-11-23T00:47:02Z",
-      "fuente": "ANACPER (perdiz con reclamo)",
-      "origen": "ANACPER (perdiz con reclamo)",
-      "url": "https://www.anacper.es/index.php/noticias/10-noticias/174-comunicado-sobre-gripe-aviar",
-      "imagen": "./cin-hero.jpg?v=2",
-      "categorias": [
-        "Caza"
-      ],
-      "local": false,
-      "imagen_buscada": true
-    },
-    {
-      "id": "3dcabc35a8bc4937",
-      "titulo": "Los agricultores de Murcia han recibido 8,4 millones de euros de las ayudas para la compra de fertilizantes",
-      "extracto": "Los agricultores de Murcia han recibido 8,4 millones de euros de las ayudas para la compra de fertilizantes",
-      "extracto_revisado": true,
-      "fecha": "2026-11-23T00:44:10Z",
-      "fuente": "MAPA",
-      "origen": "MAPA",
-      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/los-agricultores-de-murcia-han-recibido-8-4-millones-de-euros-de-las-ayudas-para-la-compra-de-fertilizantes-/3b065048-1610-4b75-a96d-0aea62d0c73e",
-      "imagen": "./img/planes-abonado.jpg",
-      "categorias": [
-        "Fertilización",
-        "PAC y ayudas"
-      ],
-      "local": true,
-      "imagen_buscada": true
-    },
-    {
-      "id": "646eee6761da9f6b",
-      "titulo": "El Ministerio de Agricultura, Pesca y Alimentación publica el segundo listado provisional de beneficiarios de las ayudas a los fertilizantes por unos 10 millones de euros",
-      "extracto": "La lista incluye 6.473 titulares de explotaciones, que disponen de plazo hasta el 26 de octubre para formalizar la aceptación de la ayuda",
-      "extracto_revisado": true,
-      "fecha": "2026-11-23T00:37:35Z",
-      "fuente": "MAPA",
-      "origen": "MAPA",
-      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-ministerio-de-agricultura--pesca-y-alimentaci-n-publica-el-segundo-listado-provisional-de-beneficiarios-de-las-ayudas-a-los-fertilizantes-por-unos-10-millones-de-euros/fafa3ed2-2fd2-42ed-ab5a-4ff97c6451bc",
-      "imagen": "./img/planes-abonado.jpg",
-      "categorias": [
-        "Fertilización",
-        "PAC y ayudas"
-      ],
-      "local": false,
-      "imagen_buscada": true
-    },
-    {
-      "id": "f85af07bf2950316",
-      "titulo": "Begoña García Bernal: “La próxima PAC blindará dinero para la juventud y obligará a todos los países a apoyar su incorporación al campo”",
-      "extracto": "La secretaria de Estado de Agricultura y Alimentación defiende que la juventud participe en la decisión del futuro de la alimentación y destaca que las propuestas de este foro llegarán en octubre a la FAO",
-      "extracto_revisado": true,
-      "fecha": "2026-11-23T00:36:35Z",
-      "fuente": "MAPA",
-      "origen": "MAPA",
-      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a-bernal---la-pr-xima-pac-blindar--dinero-para-la-juventud-y-obligar--a-todos-los-pa-ses-a-apoyar-su-incorporaci-n-al-campo-/eb323c69-3f51-46b1-a0fb-5ce2a02ee42d",
-      "imagen": "./img/asesoramiento-integral.jpg",
-      "categorias": [
-        "Jóvenes agricultores",
-        "PAC y ayudas"
-      ],
-      "local": false,
-      "imagen_buscada": true
-    },
-    {
-      "id": "7f1cb591b9735da7",
-      "titulo": "España valora la propuesta de la Comisión Europea sobre los fertilizantes y reclama que cuente con financiación adicional",
-      "extracto": " El Gobierno de España fue uno de los primeros países en responder con un paquete de ayudas de 500 millones de euros por el sobrecoste de fertilizantes",
-      "extracto_revisado": true,
-      "fecha": "2026-11-23T00:34:35Z",
-      "fuente": "MAPA",
-      "origen": "MAPA",
-      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/espa-a-valora-la-propuesta-de-la-comisi-n-europea-sobre-los-fertilizantes-y-reclama-que-cuente-con-financiaci-n-adicional/da1c0228-3317-4c10-abfa-859a7ed9f162",
-      "imagen": "./img/planes-abonado.jpg",
-      "categorias": [
-        "Fertilización",
-        "PAC y ayudas"
-      ],
-      "local": false,
-      "imagen_buscada": true
-    },
-    {
-      "id": "590b071347b51d58",
-      "titulo": "Begoña García: “Las políticas públicas son imprescindibles para impulsar la incorporación y el liderazgo de las mujeres en el sector agroalimentario”",
-      "extracto": "En la actualidad, las mujeres representan el 26,2 % del empleo agrario en España, una cifra que refleja la persistente masculinización del sector",
-      "extracto_revisado": true,
-      "fecha": "2026-11-23T00:33:35Z",
-      "fuente": "MAPA",
-      "origen": "MAPA",
-      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/bego-a-garc-a---las-pol-ticas-p-blicas-son-imprescindibles-para-impulsar-la-incorporaci-n-y-el-liderazgo-de-las-mujeres-en-el-sector-agroalimentario-/24db3e4a-a43e-4361-8f0f-545167bd52eb",
-      "imagen": "./img/asesoramiento-integral.jpg",
-      "categorias": [
-        "Jóvenes agricultores"
       ],
       "local": false,
       "imagen_buscada": true
