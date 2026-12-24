@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T13:54:43Z",
+  "actualizado": "2026-12-24T22:56:20Z",
   "noticias": [
     {
       "id": "15d24351603078b6",
@@ -940,21 +940,6 @@
       ],
       "local": false,
       "imagen_buscada": true,
-      "extracto_revisado": true
-    },
-    {
-      "id": "51a566f7862ac2d9",
-      "titulo": "Aprobado el plan de seguros agrarios combinados para 2027 con una dotación de 315 millones, la misma que el pasado año",
-      "extracto": "Aprobado el plan de seguros agrarios combinados para 2027 con una dotación de 315 millones, la misma que el pasado año",
-      "fecha": "2026-11-24T15:36:16Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/aprobado-el-plan-de-seguros-agrarios-combinados-para-2027-con-una-dotacion-de-315-millones-el-mismo-que-el-pasado-ano/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/11/PLAN-DE-SEGUROS-AGRARIOS-COMBINADOS-2027.jpg",
-      "categorias": [
-        "Gestión de la explotación"
-      ],
-      "local": false,
       "extracto_revisado": true
     }
   ]
