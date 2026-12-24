@@ -1,6 +1,72 @@
 {
-  "actualizado": "2026-12-24T06:06:46Z",
+  "actualizado": "2026-12-24T13:54:43Z",
   "noticias": [
+    {
+      "id": "15d24351603078b6",
+      "titulo": "VEGA BAJA | Autorizado un trasvase de 81 hm3 en el Tajo-Segura hasta febrero",
+      "extracto": "Se distribuyen en 27 hm3 para el mes de diciembre, 27 hm3 para enero y 27 hm3 para febrero de 2027.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-24T09:59:36Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/orihuela1/autorizado-un-trasvase-de-81-hm3-en-el-tajo-segura-hasta-febrero",
+      "imagen": "https://alicanteplaza.es/jpg-media/articulos-1995534-social.jpg",
+      "categorias": [
+        "Riego y agua"
+      ],
+      "local": true
+    },
+    {
+      "id": "05b2135b99a9cc57",
+      "titulo": "Registro electrónico de fitosanitarios desde el 1 de enero: quién está obligado, qué hay que anotar y qué plazos hay",
+      "extracto": "Desde el 1 de enero de 2027, los usuarios profesionales de productos fitosanitarios deberán llevar en formato electrónico el registro de cada tratamiento. Quien lo anote primero en papel tendrá 30 días desde la aplicación para pasarlo a digital. El cuaderno digital de explotación completo sigue siendo voluntario.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-24T07:54:40Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/registro-electronico-de-fitosanitarios-desde-el-1-de-enero-quien-esta-obligado-que-hay-que-anotar-y-que-plazos-hay/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/REGISTRO-ELECTRONICO-DE-FITOSANITARIOS-CORTIJAL.jpg",
+      "categorias": [
+        "Fitosanitarios",
+        "Gestión de la explotación"
+      ],
+      "local": false
+    },
+    {
+      "id": "79289585d36ba5d5",
+      "titulo": "“La escasez de kaki dificulta la fidelización y frena la penetración en mercados emergentes”",
+      "extracto": "Adaptación técnica y alivio a la presión fitosanitaria Tras unos inicios condicionados por las tormentas meteorológicas, las previsiones confirman una merma mínima del 35% en la cosecha general.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-24T07:01:27Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/la-escasez-de-kaki-dificulta-la-fidelizacion-y-frena-la-penetracion-en-mercados-emergentes/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Cirirlo-Arnandis-presidente-de-la-DOP-Kaki-Ribera-del-Xuquer-1.webp",
+      "categorias": [
+        "Fitosanitarios",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "b4b0e8b92ea62887",
+      "titulo": "La necesidad de rediseñar el ADN del brócoli. Rijk Zwaan",
+      "extracto": "Menos masa foliar y mayor densidad Las campañas agrícolas afrontan un creciente estrés climático por calor, sequía y variaciones bruscas de temperatura.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-24T07:00:11Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/la-necesidad-de-redisenar-el-adn-del-brocoli-rijk-zwaan/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Denflux-RZ.webp",
+      "categorias": [
+        "Hortalizas",
+        "Riego y agua",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
     {
       "id": "95a25e49e0181191",
       "titulo": "Comunicado de ANACPER: “Manifiesto de defensa de la participación de menores como acompañantes en el Arte de la caza de la perdiz con reclamo”",
@@ -130,21 +196,6 @@
         "Fitosanitarios"
       ],
       "local": true
-    },
-    {
-      "id": "0801525a0e5b8f46",
-      "titulo": "La Comisión Europea recaba información para preparar un plan para toda la UE contra las olas de calor y adoptar nuevas medidas",
-      "extracto": "La Comisión Europea ha puesto en marcha una convocatoria de datos para apoyar la preparación del plan europeo contra las olas de calor.",
-      "extracto_revisado": true,
-      "fecha": "2026-12-23T08:07:21Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/la-comision-europea-recaba-informacion-para-preparar-un-plan-para-toda-la-ue-contra-las-olas-de-calor-y-adoptar-nuevas-medidas/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2023/08/LA-OLA-DE-CALOR-EXTREMA-ARRANCA-ESTE-LUNES.jpg",
-      "categorias": [
-        "PAC y ayudas"
-      ],
-      "local": false
     },
     {
       "id": "5314f8c97092a2ab",
