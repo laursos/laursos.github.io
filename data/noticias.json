@@ -1,6 +1,23 @@
 {
-  "actualizado": "2026-12-25T13:49:06Z",
+  "actualizado": "2026-12-25T22:56:35Z",
   "noticias": [
+    {
+      "id": "646eee6761da9f6b",
+      "titulo": "El Ministerio de Agricultura, Pesca y Alimentación publica el segundo listado provisional de beneficiarios de las ayudas a los fertilizantes por unos 10 millones de euros",
+      "extracto": "La lista incluye 6.473 titulares de explotaciones, que disponen de plazo hasta el 26 de octubre para formalizar la aceptación de la ayuda",
+      "extracto_revisado": true,
+      "fecha": "2026-12-25T22:55:35Z",
+      "fuente": "MAPA",
+      "origen": "MAPA",
+      "url": "https://www.mapa.gob.es/es/prensa/ultimas-noticias/detalle_noticias/el-ministerio-de-agricultura--pesca-y-alimentaci-n-publica-el-segundo-listado-provisional-de-beneficiarios-de-las-ayudas-a-los-fertilizantes-por-unos-10-millones-de-euros/fafa3ed2-2fd2-42ed-ab5a-4ff97c6451bc",
+      "imagen": "https://www.mapa.gob.es/.imaging/mte/mapaTheme/1200x630/dam/mapa/contenido/prensa/notas-de-prensa/imagenes/agricultura/fertilizantestrigo.jpg/jcr:content/fertilizantestrigo.jpg",
+      "categorias": [
+        "Fertilización",
+        "PAC y ayudas"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
     {
       "id": "15d24351603078b6",
       "titulo": "VEGA BAJA | Autorizado un trasvase de 81 hm3 en el Tajo-Segura hasta febrero",
@@ -574,7 +591,7 @@
       "categorias": [
         "Caza"
       ],
-      "local": false,
+      "local": true,
       "imagen_buscada": true
     },
     {
