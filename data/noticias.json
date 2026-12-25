@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T06:01:36Z",
+  "actualizado": "2026-12-25T13:49:06Z",
   "noticias": [
     {
       "id": "15d24351603078b6",
@@ -574,7 +574,7 @@
       "categorias": [
         "Caza"
       ],
-      "local": true,
+      "local": false,
       "imagen_buscada": true
     },
     {
@@ -923,23 +923,6 @@
         "Riego y agua"
       ],
       "local": false,
-      "extracto_revisado": true
-    },
-    {
-      "id": "2efef3a8b9d88176",
-      "titulo": "El encalado rojo reduce la población de Thrips parvispinus",
-      "extracto": "Un ensayo revela que el invernadero con esta cubierta registró niveles de la plaga un 84% más bajos durante los primeros 76 días de cultivo de pimiento",
-      "fecha": "2026-11-25T09:13:05Z",
-      "fuente": "Phytoma",
-      "origen": "Phytoma",
-      "url": "https://phytoma.com/noticias/el-encalado-rojo-reduce-la-poblacion-de-thrips-parvispinus",
-      "imagen": "https://phytoma.com/wp-content/uploads/2026/11/encalado-rojo.jpg",
-      "categorias": [
-        "Hortalizas",
-        "Fitosanitarios"
-      ],
-      "local": false,
-      "imagen_buscada": true,
       "extracto_revisado": true
     }
   ]
