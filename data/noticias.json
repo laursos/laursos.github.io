@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T05:54:45Z",
+  "actualizado": "2026-12-26T13:05:38Z",
   "noticias": [
     {
       "id": "646eee6761da9f6b",
@@ -906,38 +906,6 @@
       "categorias": [
         "Cítricos",
         "Fitosanitarios"
-      ],
-      "local": false,
-      "extracto_revisado": true
-    },
-    {
-      "id": "e33f0749f70ea723",
-      "titulo": "Agroseguro abona 20,1 millones por los daños del pedrisco en el kaki valenciano",
-      "extracto": "Las tormentas registradas entre agosto y octubre afectaron a más de 4.800 hectáreas, principalmente en la provincia de Valencia.",
-      "fecha": "2026-11-26T10:16:33Z",
-      "fuente": "Valencia Fruits",
-      "origen": "Valencia Fruits",
-      "url": "https://valenciafruits.com/agroseguro-abona-201-millones-por-los-danos-del-pedrisco-en-el-kaki-valenciano/",
-      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/11/08.Agosto_Caqui-Valencia_20-08-26-4.jpeg",
-      "categorias": [
-        "Daños y siniestros",
-        "Gestión de la explotación"
-      ],
-      "local": false,
-      "imagen_buscada": true,
-      "extracto_revisado": true
-    },
-    {
-      "id": "5db412127b45fed9",
-      "titulo": "El trasvase Tajo-Segura alcanza los 12 m3/sg y proseguirá su incremento gradual hasta los 18 m3/sg este jueves",
-      "extracto": "El trasvase Tajo-Segura alcanza los 12 m3/sg y proseguirá su incremento gradual hasta los 18 m3/sg este jueves",
-      "fecha": "2026-11-26T09:58:50Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/el-trasvase-tajo-segura-alcanza-los-12-m3-sg-y-proseguira-su-incremento-gradual-hasta-los-18-m3-sg-este-jueves/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/11/EL-TRASVASE-TAJO-SEGUR-ALCANZA-LOS-12M3-SG.jpg",
-      "categorias": [
-        "Riego y agua"
       ],
       "local": false,
       "extracto_revisado": true
