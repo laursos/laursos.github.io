@@ -1,6 +1,36 @@
 {
-  "actualizado": "2026-12-27T05:47:17Z",
+  "actualizado": "2026-12-27T13:19:23Z",
   "noticias": [
+    {
+      "id": "f8a7c46bfc055067",
+      "titulo": "Pese al rechazo mayoritario del sector, llega en 2027 el registro electrónico obligatorio para el uso de pesticidas en la agricultura",
+      "extracto": "Pese a un rechazo mayoritario del sector, que reclama más tiempo para adaptarse, los agricultores estarán obligados a registrar electrónicamente sus tratamientos fitosanitarios desde el 1 de enero y a dejar de anotarlos en papel, porque se aplicará una norma de la Unión Europea (UE) sobre el uso de pesticidas en la.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-27T09:39:36Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/pese-al-rechazo-mayoritario-del-sector-llega-en-2027-el-registro-electronico-obligatorio-para-el-uso-de-pesticidas-en-la-agricultura/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/EL-USO-DE-PESTICIAS-EN-LA-AGRICULTURA.jpg",
+      "categorias": [
+        "Fitosanitarios"
+      ],
+      "local": false
+    },
+    {
+      "id": "1787ccf4f8783ff9",
+      "titulo": "Las DO del aceite de oliva también llaman a defender el valor del aceite virgen extra ante la presión a la baja de los precios en origen",
+      "extracto": "La Fundación Certióleo, que agrupa a las denominaciones de origen y otras figuras de calidad del aceite de oliva, ha hecho un llamamiento a la prudencia y a la responsabilidad de cooperativas, almazaras y comercializadoras ante la presión sobre los precios en origen del aceite de oliva virgen extra.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-27T07:28:33Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/las-do-del-aceite-de-oliva-tambien-llaman-a-defender-el-valor-del-aceite-virgen-extra-ante-la-presion-a-la-baja-de-los-precios-en-origen/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/PRESION-A-LA-BAJA-EN-EL-ACEITE-DE-OLIBVA-CERTIOLEO.png",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false
+    },
     {
       "id": "646eee6761da9f6b",
       "titulo": "El Ministerio de Agricultura, Pesca y Alimentación publica el segundo listado provisional de beneficiarios de las ayudas a los fertilizantes por unos 10 millones de euros",
@@ -182,21 +212,6 @@
       ],
       "local": false,
       "imagen_buscada": true
-    },
-    {
-      "id": "0e07378705ed1c33",
-      "titulo": "Mucho listado pero mucha más demora y numerosos errores en la resolución de las ayudas extraordinarias por las borrascas",
-      "extracto": "Unión de Uniones denuncia la demora en la resolución de las ayudas extraordinarias destinadas a compensar la pérdida de renta derivada de los daños ocasionados por las borrascas, así como los errores detectados en el tercer listado de potenciales beneficiarios, y reclama al Ministerio de Agricultura, Pesca y.",
-      "extracto_revisado": true,
-      "fecha": "2026-12-23T10:46:01Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/mucho-listado-pero-mucha-mas-demora-y-numerosos-errores-en-la-resolucion-de-las-ayudas-extraordinarias-por-las-borrascas/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/RESOLUCION-DE-LAS-AYUDAS-BORRASCAS-DEMOARA-UNION-UNIONES.jpg",
-      "categorias": [
-        "PAC y ayudas"
-      ],
-      "local": false
     },
     {
       "id": "be27d05763e8afd7",
@@ -877,37 +892,6 @@
       ],
       "local": false,
       "imagen_buscada": true,
-      "extracto_revisado": true
-    },
-    {
-      "id": "ee47d96ff7ebb5af",
-      "titulo": "Para no perder fondos: exigen a la Generalitat que active antes de final de año los 500.000 euros previstos para promocionar los cítricos valencianos",
-      "extracto": "Para no perder fondos: exigen a la Generalitat que active antes de final de año los 500.000€ previstos para promocionar los cítricos valencianos",
-      "fecha": "2026-11-27T11:09:06Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/para-no-perder-fondos-exigen-a-la-generalitat-que-active-antes-de-final-de-ano-los-500-000-euros-previstos-para-promocionar-los-citricos-valencianos/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/11/PROMOCIONAR-LOS-CITRICOS-VALENCIANOS-LA-UNIO.jpg",
-      "categorias": [
-        "Cítricos"
-      ],
-      "local": false,
-      "extracto_revisado": true
-    },
-    {
-      "id": "e021dcbe9f00ba00",
-      "titulo": "El Ministerio de Agricultura, Pesca y Alimentación acuerda un plan de actuación contra el virus de la clorosis de los cítricos",
-      "extracto": "El Ministerio de Agricultura, Pesca y Alimentación acuerda un plan de actuación contra el virus de la clorosis de los cítricos",
-      "fecha": "2026-11-27T09:42:20Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/el-ministerio-de-agricultura-pesca-y-alimentacion-acuerda-un-plan-de-actuacion-contra-el-virus-de-la-clorosis-de-los-citricos/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/11/PLAN-DE-ACTUACION-CONTRA-LA-CLOROSIS.jpg",
-      "categorias": [
-        "Cítricos",
-        "Fitosanitarios"
-      ],
-      "local": false,
       "extracto_revisado": true
     }
   ]
