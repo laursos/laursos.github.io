@@ -1,6 +1,23 @@
 {
-  "actualizado": "2026-12-27T22:17:05Z",
+  "actualizado": "2026-12-28T06:37:20Z",
   "noticias": [
+    {
+      "id": "022de617a42f0e81",
+      "titulo": "El gasóleo agrícola baja un 4,15% en una semana, pero sigue un 38,75% más caro que antes de la guerra",
+      "extracto": "El precio medio se situó en 1,339 euros por litro el 21 de diciembre, frente a los 0,965 euros registrados el 23 de febrero Efeagro....",
+      "extracto_revisado": true,
+      "fecha": "2026-12-28T06:28:00Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/el-gasoleo-agricola-baja-un-415-en-una-semana-pero-sigue-un-3875-mas-caro-que-antes-de-la-guerra/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2025/03/074fab75-1197-43d9-a9e8-0c7ba8358d0d.jpg",
+      "categorias": [
+        "PAC y ayudas",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
     {
       "id": "f8a7c46bfc055067",
       "titulo": "Pese al rechazo mayoritario del sector, llega en 2027 el registro electrónico obligatorio para el uso de pesticidas en la agricultura",
