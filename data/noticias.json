@@ -1,6 +1,87 @@
 {
-  "actualizado": "2026-12-29T07:09:27Z",
+  "actualizado": "2026-12-29T19:58:28Z",
   "noticias": [
+    {
+      "id": "9f76febe07a1ad72",
+      "titulo": "2027 inaugura el registro electrónico de fitosanitarios obligatorio",
+      "extracto": "A partir del 1 de enero, el registro electrónico de las aplicaciones de productos fitosanitarios por parte de los usuarios profesionales pasará a ser obligatorio en la Unión Europea. De este modo, el periodo en el que las anotaciones de fitosanitarios podían realizarse en soporte de papel tiene los días contados.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-29T12:23:05Z",
+      "fuente": "Phytoma",
+      "origen": "Phytoma",
+      "url": "https://phytoma.com/noticias/2027-inaugura-el-registro-electronico-de-fitosanitarios-obligatorio",
+      "imagen": "https://phytoma.com/wp-content/uploads/2026/01/digitalizacion2_tcm30-649709_1.jpg",
+      "categorias": [
+        "Fitosanitarios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
+    {
+      "id": "16fd1014264deed3",
+      "titulo": "UPA aclara con una guía práctica todas las dudas con el cuaderno de campo: ¿Qué cambia el 1 de enero de 2027?",
+      "extracto": "La organización agraria UPA ha elaborado una guía práctica para ayudar a los agricultores y ganaderos a conocer las obligaciones de registro que afectan a sus explotaciones y, especialmente, los cambios que entrarán en vigor el próximo 1 de enero de 2027.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-29T11:47:46Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/upa-aclara-con-una-guia-practica-todas-las-dudas-con-el-cuaderno-de-campo-que-cambia-el-1-de-enero-de-2027/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/UNA-GUIA-PRACTICA-CUADERNO-DE-CAMPO-UPA.jpg",
+      "categorias": [
+        "PAC y ayudas",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "f2c9f35ab046e964",
+      "titulo": "La UE empieza a aplicar su ley contra la deforestación: muchos años de retrasos y recortes por las exigencias de las empresas",
+      "extracto": "La Unión Europea comienza a aplicar este miércoles su pionera legislación para impedir que el consumo europeo contribuya a la destrucción de bosques en el mundo, tras dos años de aplazamientos y sucesivas rebajas de las exigencias a las empresas ante las presiones políticas y comerciales.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-29T10:57:54Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/la-ue-empieza-a-aplicar-su-ley-contra-la-deforestacion-muchos-anos-de-retrasos-y-recortes-por-las-exigencias-de-las-empresas/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LEY-CONTRA-LA-DEFORESTACION-ENTRADA-EN-VIGOR.jpg",
+      "categorias": [
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "196506adc72e457d",
+      "titulo": "Los costes agrícolas han subido un 36% desde 2020, con fertilizantes y gasóleo por encima del 100%, frente al 32% de los precios en origen",
+      "extracto": "Los costes de producción o precios pagados por los agricultores y ganaderos para su actividad han subido un 36,79% desde 2020 mientras que los precios en origen que estos han percibido por sus productos lo han hecho un 32,52%, según el Ministerio de Agricultura, Pesca y Alimentación (MAPA).",
+      "extracto_revisado": true,
+      "fecha": "2026-12-29T08:01:10Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/los-costes-agricolas-han-subido-un-36-desde-2020-con-fertilizantes-y-gasoleo-por-encima-del-100-frente-al-32-de-los-precios-en-origen/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LOS-COSTES-AGRICOLAS-SUBEN-EL-PRECIO-EN-ORIGEN-BAJA.jpg",
+      "categorias": [
+        "Fertilización",
+        "PAC y ayudas",
+        "Mercados y precios"
+      ],
+      "local": false
+    },
+    {
+      "id": "d51315c2b5481939",
+      "titulo": "El IVIA desarrolla tratamientos postcosecha con huesos de aguacate y manzanas de aclareo",
+      "extracto": "Los extractos naturales han permitido reducir hasta un 70% algunas de las principales podredumbres que afectan a cítricos y ciruelas Valencia Fruits. Redacción. El Instituto...",
+      "extracto_revisado": true,
+      "fecha": "2026-12-29T07:26:00Z",
+      "fuente": "Valencia Fruits",
+      "origen": "Valencia Fruits",
+      "url": "https://valenciafruits.com/el-ivia-desarrolla-tratamientos-postcosecha-con-huesos-de-aguacate-y-manzanas-de-aclareo/",
+      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/03/Aguacate.jpg",
+      "categorias": [
+        "Cítricos",
+        "Frutales"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
     {
       "id": "450a8e18f6df99e5",
       "titulo": "Entre la reconversión y la presión climática",
@@ -48,21 +129,6 @@
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/EL-USO-DE-PESTICIAS-EN-LA-AGRICULTURA.jpg",
       "categorias": [
         "Fitosanitarios"
-      ],
-      "local": false
-    },
-    {
-      "id": "1787ccf4f8783ff9",
-      "titulo": "Las DO del aceite de oliva también llaman a defender el valor del aceite virgen extra ante la presión a la baja de los precios en origen",
-      "extracto": "La Fundación Certióleo, que agrupa a las denominaciones de origen y otras figuras de calidad del aceite de oliva, ha hecho un llamamiento a la prudencia y a la responsabilidad de cooperativas, almazaras y comercializadoras ante la presión sobre los precios en origen del aceite de oliva virgen extra.",
-      "extracto_revisado": true,
-      "fecha": "2026-12-27T07:28:33Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/las-do-del-aceite-de-oliva-tambien-llaman-a-defender-el-valor-del-aceite-virgen-extra-ante-la-presion-a-la-baja-de-los-precios-en-origen/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/PRESION-A-LA-BAJA-EN-EL-ACEITE-DE-OLIBVA-CERTIOLEO.png",
-      "categorias": [
-        "Mercados y precios"
       ],
       "local": false
     },
@@ -143,8 +209,7 @@
       "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/Denflux-RZ.webp",
       "categorias": [
         "Hortalizas",
-        "Riego y agua",
-        "Mercados y precios"
+        "Riego y agua"
       ],
       "local": false,
       "imagen_buscada": true
@@ -640,7 +705,7 @@
       "categorias": [
         "Caza"
       ],
-      "local": false,
+      "local": true,
       "imagen_buscada": true
     },
     {

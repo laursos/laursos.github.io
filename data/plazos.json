@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T07:11:00Z",
+  "actualizado": "2026-12-29T20:00:34Z",
   "plazos": [
     {
       "id": "bdns-946581",
@@ -20,11 +20,11 @@
     },
     {
       "id": "bdns-947387",
-      "titulo": "Ayudas por medidas voluntarias frente al CYVCV en cítricos",
+      "titulo": "Medidas voluntarias frente a CYVCV en cítricos",
       "organismo": "Comunidad Autónoma de la Región de Murcia",
       "ambito": "Región de Murcia",
       "publicada": null,
-      "fecha_inicio": null,
+      "fecha_inicio": "2026-11-12",
       "fecha_fin": "2027-04-15",
       "texto_fin": null,
       "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947387",
@@ -37,11 +37,11 @@
     },
     {
       "id": "bdns-890274",
-      "titulo": "Reafianzamiento de avales para pymes agrarias 2026",
+      "titulo": "Reafianzamiento de avales para pymes 2026 (minimis agrícola)",
       "organismo": "Ministerio de Agricultura",
       "ambito": "España",
       "publicada": null,
-      "fecha_inicio": null,
+      "fecha_inicio": "2026-01-01",
       "fecha_fin": "2026-12-31",
       "texto_fin": null,
       "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/890274",
@@ -71,7 +71,7 @@
     },
     {
       "id": "bdns-883338",
-      "titulo": "Línea ICO Crecimiento para explotaciones agrarias",
+      "titulo": "ICO Crecimiento (minimis agricultura)",
       "organismo": "Ministerio de Agricultura",
       "ambito": "España",
       "publicada": null,
@@ -88,7 +88,7 @@
     },
     {
       "id": "bdns-915198",
-      "titulo": "Subvención de intereses de préstamos a explotaciones",
+      "titulo": "Subvención del principal de créditos a explotaciones (Oriente Medio)",
       "organismo": "Ministerio de Agricultura",
       "ambito": "España",
       "publicada": null,
@@ -122,7 +122,7 @@
     },
     {
       "id": "bdns-941154",
-      "titulo": "Línea ICO Agri Crecimiento y Expansión",
+      "titulo": "España Crece, ICO Agri Crecimiento y Expansión",
       "organismo": "Ministerio de Agricultura",
       "ambito": "España",
       "publicada": null,
@@ -156,7 +156,7 @@
     },
     {
       "id": "bdns-886334",
-      "titulo": "Seguros agrarios: 47.º Plan (subvención estatal)",
+      "titulo": "Seguros agrarios, 47.º Plan (subvención estatal)",
       "organismo": "Ministerio de Agricultura",
       "ambito": "España",
       "publicada": null,
@@ -173,7 +173,7 @@
     },
     {
       "id": "bdns-950064",
-      "titulo": "Seguros agrarios: Plan 2027 (ayuda autonómica)",
+      "titulo": "Seguros agrarios, Plan 2027 (ayuda autonómica)",
       "organismo": "Generalitat Valenciana",
       "ambito": "Comunitat Valenciana",
       "publicada": null,
