@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-28T22:29:08Z",
+  "actualizado": "2026-12-29T07:09:27Z",
   "noticias": [
+    {
+      "id": "450a8e18f6df99e5",
+      "titulo": "Entre la reconversión y la presión climática",
+      "extracto": "El modelo productivo, concentrado mayoritariamente en la Ribera del Xúquer, enfrenta la presión del estrés climático y de los costes al alza. Sequías, altas temperaturas y granizo merman la cosecha, mientras la mano de obra y los insumos incrementan los gastos de explotación.",
+      "extracto_revisado": true,
+      "fecha": "2026-12-29T06:58:32Z",
+      "fuente": "Revista Mercados",
+      "origen": "Revista Mercados",
+      "url": "https://revistamercados.com/entre-la-reconversion-y-la-presion-climatica/",
+      "imagen": "https://revistamercados.com/wp-content/uploads/2026/09/AsocKaki.webp",
+      "categorias": [
+        "Modernización e inversiones",
+        "Riego y agua",
+        "Mercados y precios"
+      ],
+      "local": false,
+      "imagen_buscada": true
+    },
     {
       "id": "022de617a42f0e81",
       "titulo": "El gasóleo agrícola baja un 4,15% en una semana, pero sigue un 38,75% más caro que antes de la guerra",
@@ -622,7 +640,7 @@
       "categorias": [
         "Caza"
       ],
-      "local": true,
+      "local": false,
       "imagen_buscada": true
     },
     {
