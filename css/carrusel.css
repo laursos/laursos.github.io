@@ -40,3 +40,17 @@
   
 }
 @media (prefers-reduced-motion:reduce){.nc-track,.nc-slide img{transition:none}.nc-skel{animation:none}}
+
+/* Texto del carrusel siempre legible, sea cual sea la foto */
+@media (min-width:641px){
+  .nc-slide{background:#0A3B2B}
+  .nc-slide img{left:42%;width:58%;object-position:center 25%}
+  .nc-slide::after{background:linear-gradient(90deg,#0A3B2B 0%,#0A3B2B 43%,rgba(10,59,43,.85) 58%,rgba(10,59,43,0) 85%)}
+  .nc-txt{max-width:60%}
+}
+@media (max-width:640px){
+  .nc-slide{flex-direction:column;align-items:stretch;justify-content:flex-start;background:#0A3B2B}
+  .nc-slide img{position:static;height:210px;flex:none;object-position:center 25%}
+  .nc-slide.activa img{transform:none}
+  .nc-slide::after{display:none}
+}
