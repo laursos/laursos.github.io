@@ -1,6 +1,22 @@
 {
-  "actualizado": "2026-12-30T06:30:51Z",
+  "actualizado": "2026-12-30T23:37:42Z",
   "noticias": [
+    {
+      "id": "0582896a20d6c8e0",
+      "titulo": "El CGC alerta de que cada 15 meses entra una nueva plaga citrícola foránea: la última es la ‘Mosca blanca espinosa’ y España ya lleva 20 este siglo",
+      "extracto": "En lo que llevamos de este siglo se han identificado en España hasta 20 plagas citrícolas foráneas. A punto de acabar 2026, se puede concluir que cada 15,6 meses se detecta en nuestro país un nuevo organismo nocivo que ataca a naranjas, mandarinas, limones y pomelos (y normalmente, a otros tantos cultivos).",
+      "extracto_revisado": true,
+      "fecha": "2026-12-30T11:31:29Z",
+      "fuente": "Agroinformación",
+      "origen": "Agroinformación",
+      "url": "https://agroinformacion.com/el-cgc-alerta-de-que-cada-15-meses-entra-una-nueva-plaga-citricola-foranea-la-ultima-es-la-mosca-blanca-espinosa-y-espana-ya-lleva-20-este-siglo/",
+      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/MOSCA-BLANCA-ESPINOSA-CGC-ULTIMA-PLAGA-CITRICOS.jpg",
+      "categorias": [
+        "Cítricos",
+        "Fitosanitarios"
+      ],
+      "local": false
+    },
     {
       "id": "9f76febe07a1ad72",
       "titulo": "2027 inaugura el registro electrónico de fitosanitarios obligatorio",
@@ -29,21 +45,6 @@
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/UNA-GUIA-PRACTICA-CUADERNO-DE-CAMPO-UPA.jpg",
       "categorias": [
         "PAC y ayudas",
-        "Mercados y precios"
-      ],
-      "local": false
-    },
-    {
-      "id": "f2c9f35ab046e964",
-      "titulo": "La UE empieza a aplicar su ley contra la deforestación: muchos años de retrasos y recortes por las exigencias de las empresas",
-      "extracto": "La Unión Europea comienza a aplicar este miércoles su pionera legislación para impedir que el consumo europeo contribuya a la destrucción de bosques en el mundo, tras dos años de aplazamientos y sucesivas rebajas de las exigencias a las empresas ante las presiones políticas y comerciales.",
-      "extracto_revisado": true,
-      "fecha": "2026-12-29T10:57:54Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/la-ue-empieza-a-aplicar-su-ley-contra-la-deforestacion-muchos-anos-de-retrasos-y-recortes-por-las-exigencias-de-las-empresas/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/LEY-CONTRA-LA-DEFORESTACION-ENTRADA-EN-VIGOR.jpg",
-      "categorias": [
         "Mercados y precios"
       ],
       "local": false
@@ -942,54 +943,6 @@
         "Mercados y precios"
       ],
       "local": false,
-      "extracto_revisado": true
-    },
-    {
-      "id": "fbae2a8789b6e7ae",
-      "titulo": "El ministerio aprueba un plan de actuación contra el virus de la clorosis nervial amarilla de los cítricos",
-      "extracto": "El Comité Fitosanitario Nacional, órgano de coordinación entre la Administración General del Estado y las comunidades autónomas en materia",
-      "fecha": "2026-11-30T14:35:29Z",
-      "fuente": "Phytoma",
-      "origen": "Phytoma",
-      "url": "https://phytoma.com/noticias/el-ministerio-aprueba-un-plan-de-actuacion-contra-el-virus-de-la-clorosis-nervial-amarilla-de-los-citricos",
-      "imagen": "./img/agricola.jpg",
-      "categorias": [
-        "Cítricos",
-        "Fitosanitarios"
-      ],
-      "local": false,
-      "extracto_revisado": true
-    },
-    {
-      "id": "a054b55239ab9c73",
-      "titulo": "El trasvase Tajo-Segura alcanza los 22 m3/s tras consolidar la buena respuesta del canal tras su reapertura el pasado 23 de noviembre",
-      "extracto": "El trasvase Tajo-Segura alcanza los 22 m3/s tras consolidar la buena respuesta del canal tras su reapertura el pasado 23 de noviembre",
-      "fecha": "2026-11-30T10:26:41Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/el-trasvase-tajo-segura-alcanza-los-22-m3-s-tras-consolidar-la-buena-respuesta-del-canal-tras-su-reapertura-el-pasado-23-de-noviembre/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/11/TRASVASE-TAJO-SEGURA-ALCANZA-LOS-22-M3-S-.jpg",
-      "categorias": [
-        "Riego y agua"
-      ],
-      "local": false,
-      "extracto_revisado": true
-    },
-    {
-      "id": "e2aa5dbe081a54c7",
-      "titulo": "Intercitrus y el IVIA: un contrato para impulsar el futuro de la citricultura española",
-      "extracto": "Intercitrus e IVIA pretenden obtener y evaluar material vegetal y mejorar la respuesta frente al HLB, el cambio climático y las plagas",
-      "fecha": "2026-11-30T07:07:03Z",
-      "fuente": "Valencia Fruits",
-      "origen": "Valencia Fruits",
-      "url": "https://valenciafruits.com/intercitrus-y-el-ivia-un-contrato-para-impulsar-el-futuro-de-la-citricultura-espanola/",
-      "imagen": "https://valenciafruits.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-16.36.27.jpeg",
-      "categorias": [
-        "Cítricos",
-        "Fitosanitarios"
-      ],
-      "local": false,
-      "imagen_buscada": true,
       "extracto_revisado": true
     }
   ]
