@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T06:23:49Z",
+  "actualizado": "2026-12-31T19:51:43Z",
   "noticias": [
     {
       "id": "0582896a20d6c8e0",
@@ -44,8 +44,7 @@
       "url": "https://agroinformacion.com/upa-aclara-con-una-guia-practica-todas-las-dudas-con-el-cuaderno-de-campo-que-cambia-el-1-de-enero-de-2027/",
       "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/UNA-GUIA-PRACTICA-CUADERNO-DE-CAMPO-UPA.jpg",
       "categorias": [
-        "PAC y ayudas",
-        "Mercados y precios"
+        "PAC y ayudas"
       ],
       "local": false
     },
@@ -895,54 +894,6 @@
       ],
       "local": false,
       "imagen_buscada": true,
-      "extracto_revisado": true
-    },
-    {
-      "id": "a9bf1195625fd143",
-      "titulo": "Agroseguro abona 20 millones de euros a los productores de caqui",
-      "extracto": "Las tormentas de pedrisco entre agosto y octubre provocaron daños en casi 5.000 hectáreas de cultivo",
-      "fecha": "2026-12-01T16:05:37Z",
-      "fuente": "Phytoma",
-      "origen": "Phytoma",
-      "url": "https://phytoma.com/noticias/agroseguro-abona-20-millones-de-euros-a-los-productores-de-caqui",
-      "imagen": "./img/agricola.jpg",
-      "categorias": [
-        "Frutales",
-        "Gestión de la explotación"
-      ],
-      "local": false,
-      "extracto_revisado": true
-    },
-    {
-      "id": "2d0bb69365a1fff3",
-      "titulo": "“Las plagas y las enfermedades no piden visado para pasar de un país a otro”",
-      "extracto": "La FAO advierte de que el cambio climático y la intensificación del comercio y de la circulación de vegetales agravan la situación fitosanitaria en el Mediterráneo",
-      "fecha": "2026-12-01T09:43:07Z",
-      "fuente": "Phytoma",
-      "origen": "Phytoma",
-      "url": "https://phytoma.com/noticias/las-plagas-y-las-enfermedades-no-piden-visado-para-pasar-de-un-pais-a-otro",
-      "imagen": "https://phytoma.com/wp-content/uploads/2026/12/CIHEAM-Mesa.jpg",
-      "categorias": [
-        "Fitosanitarios"
-      ],
-      "local": false,
-      "extracto_revisado": true
-    },
-    {
-      "id": "c9a18a7a5d3688dd",
-      "titulo": "Primeros deberes antes de entrar: exigen al nuevo Gobierno que active las ayudas al gasóleo y a los fertilizantes que Bruselas ha prorrogado",
-      "extracto": "Primeros deberes antes de entrar: exigen al nuevo Gobierno que active las ayudas al gasóleo y a los fertilizantes que Bruselas ha prorrogado",
-      "fecha": "2026-12-01T09:12:02Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/primeros-deberes-antes-de-entrar-exigen-al-nuevo-gobierno-que-active-las-ayudas-al-gasoleo-y-a-los-fertilizantes-que-bruselas-ha-prorrogado/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/NUEVO-GOBIERNO-AYUDAS-GASOLEO-FERTILIZANTES-ASAJA.jpg",
-      "categorias": [
-        "Fertilización",
-        "PAC y ayudas",
-        "Mercados y precios"
-      ],
-      "local": false,
       "extracto_revisado": true
     }
   ]
