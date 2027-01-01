@@ -1,6 +1,21 @@
 {
-  "actualizado": "2026-12-31T19:51:43Z",
+  "actualizado": "2027-01-01T06:56:40Z",
   "noticias": [
+    {
+      "id": "361048331b26801a",
+      "titulo": "El mar de plástico podría ser rojo en unos años",
+      "extracto": "Arrancamos 2027 y en el primer capítulo del nuevo año queremos hablar de T. parvispinus – sin lugar a dudas el monotema del pasado año – aunque presentamos esta primera noticia del año con un enfoque positivo.",
+      "extracto_revisado": true,
+      "fecha": "2027-01-01T06:00:23Z",
+      "fuente": "Agroauténtico",
+      "origen": "Agroauténtico",
+      "url": "https://agroautentico.com/2027/01/el-mar-de-plastico-podria-ser-rojo-en-unos-anos/",
+      "imagen": "https://agroautentico.com/wp-content/uploads/2026/12/Mar-de-plastico-rojo.webp",
+      "categorias": [
+        "Fitosanitarios"
+      ],
+      "local": false
+    },
     {
       "id": "0582896a20d6c8e0",
       "titulo": "El CGC alerta de que cada 15 meses entra una nueva plaga citrícola foránea: la última es la ‘Mosca blanca espinosa’ y España ya lleva 20 este siglo",
@@ -861,39 +876,6 @@
         "PAC y ayudas"
       ],
       "local": false,
-      "extracto_revisado": true
-    },
-    {
-      "id": "9fd031a72e4a97da",
-      "titulo": "Agroseguro indemniza con 20 millones de euros a los productores de caqui por los siniestros de 2026",
-      "extracto": "Las tormentas de pedrisco registradas entre agosto y octubre han dañado cerca de 5.000 hectáreas, principalmente en Valencia. El seguro de caqui mantiene una implantación del 80 %, con más de 320.000 toneladas aseguradas y un valor de producción de 137 millones de euros",
-      "fecha": "2026-12-02T06:25:58Z",
-      "fuente": "Revista Mercados",
-      "origen": "Revista Mercados",
-      "url": "https://revistamercados.com/agroseguro-indemniza-con-20-millones-de-euros-a-los-productores-de-caqui-por-los-siniestros-de-2026/",
-      "imagen": "https://revistamercados.com/wp-content/uploads/2026/12/08.Agosto_Caqui-Valencia_20-08-26-4_11zon.webp",
-      "categorias": [
-        "Frutales",
-        "Gestión de la explotación"
-      ],
-      "local": false,
-      "imagen_buscada": true,
-      "extracto_revisado": true
-    },
-    {
-      "id": "1ec785983fb5e577",
-      "titulo": "El BORM publica los programas de actuación para zonas vulnerables a la contaminación por nitratos de origen agrario en la Región",
-      "extracto": "Finaliza con esta orden la tramitación tras obtener el visto bueno de los consejos consultivos y los dictámenes del Consejo Económico y",
-      "fecha": "2026-12-01T23:00:00Z",
-      "fuente": "CARM - Agricultura",
-      "origen": "CARM - Agricultura",
-      "url": "http://www.carm.es/web/pagina?IDCONTENIDO=126767&IDTIPO=10&RASTRO=c$m122,70&PORCANALRSS=1",
-      "imagen": "./img/planes-abonado.jpg",
-      "categorias": [
-        "Fertilización"
-      ],
-      "local": false,
-      "imagen_buscada": true,
       "extracto_revisado": true
     }
   ]
