@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T06:58:42Z",
+  "actualizado": "2027-01-01T19:56:09Z",
   "plazos": [
     {
       "id": "bdns-946581",
@@ -31,23 +31,6 @@
       "para_quien": "Titulares de explotaciones de cítricos afectadas",
       "categorias": [
         "Daños y siniestros"
-      ],
-      "origen": "manual",
-      "destacado": true
-    },
-    {
-      "id": "bdns-890274",
-      "titulo": "Reafianzamiento de avales para pymes 2026 (minimis agrícola)",
-      "organismo": "Ministerio de Agricultura",
-      "ambito": "España",
-      "publicada": null,
-      "fecha_inicio": "2026-01-01",
-      "fecha_fin": "2026-12-31",
-      "texto_fin": null,
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/890274",
-      "para_quien": "Pymes y autónomos agrarios",
-      "categorias": [
-        "Modernización"
       ],
       "origen": "manual",
       "destacado": true

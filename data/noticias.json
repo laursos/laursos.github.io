@@ -1,6 +1,21 @@
 {
-  "actualizado": "2027-01-01T06:56:40Z",
+  "actualizado": "2027-01-01T19:53:28Z",
   "noticias": [
+    {
+      "id": "7893c1b97371de49",
+      "titulo": "COMUNITAT VALENCIANA | La provincia de Alicante, en alerta naranja por rachas de viento de hasta 90 kilómetros por hora",
+      "extracto": "Emergencias pide evitar desplazamientos innecesarios ante un episodio que se prolongará durante el sábado 2 de enero; los municipios de la provincia alicantina anuncian cierres y suspensiones de actividades",
+      "extracto_revisado": true,
+      "fecha": "2027-01-01T17:03:19Z",
+      "fuente": "Alicante Plaza",
+      "origen": "Alicante Plaza",
+      "url": "https://alicanteplaza.es/alicanteplaza/comunitat-valenciana/la-provincia-de-alicante-en-alerta-naranja-por-rachas-de-viento-de-hasta-90-kilometros-por-hora",
+      "imagen": "https://alicanteplaza.es/jpg-media/articulos-1992215-social.jpg",
+      "categorias": [
+        "Cítricos"
+      ],
+      "local": true
+    },
     {
       "id": "361048331b26801a",
       "titulo": "El mar de plástico podría ser rojo en unos años",
@@ -719,7 +734,7 @@
       "categorias": [
         "Caza"
       ],
-      "local": true,
+      "local": false,
       "imagen_buscada": true
     },
     {
@@ -859,21 +874,6 @@
       "imagen": "./img/planes-abonado.jpg",
       "categorias": [
         "Fertilización"
-      ],
-      "local": false,
-      "extracto_revisado": true
-    },
-    {
-      "id": "f1e5515756b20bd8",
-      "titulo": "Elevan los daños agrarios de la DANA Adam a 45 millones y critica las «insuficientes y ridículas» ayudas en comparación con las de 2024",
-      "extracto": "Elevan los daños agrarios de la DANA Adam a 45 millones y critica las \"insuficientes y ridículas\" ayudas en comparación con las de 2024",
-      "fecha": "2026-12-02T10:56:36Z",
-      "fuente": "Agroinformación",
-      "origen": "Agroinformación",
-      "url": "https://agroinformacion.com/elevan-los-danos-agrarios-de-la-dana-adam-a-45-millones-y-critica-las-insuficientes-y-ridiculas-ayudas-en-comparacion-con-las-de-2024/",
-      "imagen": "https://agroinformacion.com/wp-content/uploads/2026/12/DANOS-AGRARIOS-DE-LA-DANA-ADAM-ACA-ASAJA.jpg",
-      "categorias": [
-        "PAC y ayudas"
       ],
       "local": false,
       "extracto_revisado": true
