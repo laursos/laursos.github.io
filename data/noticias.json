@@ -1,10 +1,10 @@
 {
-  "actualizado": "2027-01-01T19:53:28Z",
+  "actualizado": "2027-01-02T06:18:44Z",
   "noticias": [
     {
       "id": "7893c1b97371de49",
-      "titulo": "COMUNITAT VALENCIANA | La provincia de Alicante, en alerta naranja por rachas de viento de hasta 90 kilómetros por hora",
-      "extracto": "Emergencias pide evitar desplazamientos innecesarios ante un episodio que se prolongará durante el sábado 2 de enero; los municipios de la provincia alicantina anuncian cierres y suspensiones de actividades",
+      "titulo": "COMUNITAT VALENCIANA | La provincia de Alicante, en alerta naranja por vientos de hasta 90 km/h: cierres de parques y suspensión de actos",
+      "extracto": "COMUNITAT VALENCIANA: La provincia de Alicante, en alerta naranja por vientos de hasta 90 km/h: cierres de parques y suspensión de actos",
       "extracto_revisado": true,
       "fecha": "2027-01-01T17:03:19Z",
       "fuente": "Alicante Plaza",
@@ -734,7 +734,7 @@
       "categorias": [
         "Caza"
       ],
-      "local": false,
+      "local": true,
       "imagen_buscada": true
     },
     {
